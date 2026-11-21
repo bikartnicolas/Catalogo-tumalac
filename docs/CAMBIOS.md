@@ -363,3 +363,10 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v2.34 — Contraportada quitada
 - Pedido de Nico: se quita la hoja final de contacto. Queda desactivada (`CONTRAPORTADA = False`) por si se quiere volver a activar. Páginas: 169. El pie de cada hoja mantiene el contacto.
+
+## v2.35 — Descripción del sistema (sin la marca)
+- Pedido de Nico: colocar la descripción que trae el sistema, p.ej. "TOMATE LATA X 8K CAYFAR" → "TOMATE LATA X 8K" (se quita **solo la marca**; el resto queda tal cual).
+- Fuente: columna Descripción del Excel de Chess (`data/fuentes/plantillaPreciosCompleta.xlsx`, campo `desc_excel` en `data/productos.json`, cargado por `src/aplicar_marcas.py`). Sin Excel: descripción del catálogo viejo. `src/descripcion.py` quita la marca del final (la propia del producto y, si el Excel trae otra marca al final, cualquier marca conocida).
+- Sin cambios de texto: mayúsculas, abreviaturas ("LIMP", "COND") y unidades ("(24U X 180GR)", "X 8K") quedan como en el sistema. Se probó antes una versión con mayúscula inicial y abreviaturas expandidas y se descartó por pedido.
+- Las descripciones ocupan hasta 2 líneas; el código Chess queda abajo a la derecha. Ya no hay línea de presentación.
+- Captura: `docs/capturas/descripcion_v2.35.png`.

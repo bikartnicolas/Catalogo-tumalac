@@ -8,6 +8,8 @@ Uso: python3 src/build_catalogo.py  ->  output/Catalogo_TUMALAC_v2.pdf
 import json, sys
 from itertools import groupby
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import descripcion
 from PIL import Image
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.utils import ImageReader
@@ -48,6 +50,7 @@ def dibujar_logo(c, x, y, w, h, alpha=1.0):
 LW, LH = Image.open(ROOT / 'assets/logo/logo_tumalac.png').size
 
 datos = json.loads((ROOT / 'data/productos.json').read_text(encoding='utf-8'))
+descripcion.MARCAS = {(p.get('marca') or '').strip().upper() for p in datos if p.get('marca')}
 
 # Fotos cortadas de origen: se reemplazan por un placeholder hasta tener foto completa.
 # Grupo A = cortadas a los costados (certeza alta). Grupo B = borde inferior/superior.
@@ -418,22 +421,8 @@ def tarjeta(c, x, y, p, CARD_W=CARD_W, CARD_H=CARD_H):
     c.setStrokeColor(LINEA); c.setLineWidth(0.5); c.line(x if RECUADRO else x + pad, py_, x + CARD_W - (0 if RECUADRO else pad), py_)
     # acento verde azulado sobre el panel
     c.setFillColor(TEAL); c.rect(x + pad, py_ - 0.2, 16, 1.6, stroke=0, fill=1)
-    # nombre (principal) + presentación (gris, línea aparte)
-    import re as _re
-    toks = p['nombre'].split()
-    kk = next((i for i, t in enumerate(toks) if i > 0 and (t.upper() == 'X' or _re.search(r'\d', t))), len(toks))
-    princ, pres = ' '.join(toks[:kk]), ' '.join(toks[kk:])
-    marca = (p.get('marca') or '').strip()
-    # quitar la cantidad por bulto: "(24U X 180GR)" -> "180GR"
-    pres = _re.sub(r'\(\s*\d+\s*(?:U|UN|UNID)?\.?\s*X\s*([^)]+?)\s*\)', r'\1', pres, flags=_re.I)
-    if marca:
-        for campo in ('pres', 'princ'):
-            v = pres if campo == 'pres' else princ
-            if v.upper().endswith(marca.upper()):
-                v = v[:len(v) - len(marca)].rstrip()
-                if campo == 'pres': pres = v
-                else: princ = v
-                break
+    # descripción: la que trae el sistema (Excel de Chess), sin la marca (src/descripcion.py)
+    princ, pres = descripcion.partes(p)
     # nombre: una línea si entra (8,2 → 7,2 pt); si no, dos líneas de 7,4 pt (texto lo más bajo posible)
     anchoN = CARD_W - 2 * pad
     size = 8.2 * k
