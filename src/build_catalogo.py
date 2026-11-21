@@ -289,13 +289,14 @@ def placeholder(c, x, y, w, h):
     c.setFillColor(HexColor('#9AA0A3')); c.setFont('Inter-Medium', 6.8)
     c.drawCentredString(cx, cy - 17, 'IMAGEN NO DISPONIBLE')
 
-def tarjeta(c, x, y, p):
+def tarjeta(c, x, y, p, CARD_W=CARD_W, CARD_H=CARD_H):
+    k = CARD_W / globals()['CARD_W']   # 1 = tarjeta estándar; >1 = tarjeta grande (marcas con 1–2 productos)
     # y = base de la tarjeta. Diseño: panel de imagen gris muy claro arriba, texto alineado a la izquierda,
     # pie con código. Borde negro fino.
-    R, pad = 5, 9
+    R, pad = 5, 9 * k
     c.setFillColor(white); c.setStrokeColor(black); c.setLineWidth(0.8)
     c.roundRect(x, y, CARD_W, CARD_H, R, stroke=0, fill=1)
-    ph = CARD_H * 0.67                                  # alto del panel de imagen
+    ph = CARD_H * (0.71 if k == 1 else 0.74)                                  # alto del panel de imagen
     py_ = y + CARD_H - ph
     c.saveState()
     pth = c.beginPath(); pth.roundRect(x, y, CARD_W, CARD_H, R); c.clipPath(pth, stroke=0, fill=0)
@@ -316,8 +317,8 @@ def tarjeta(c, x, y, p):
     # nombre (principal) + presentación (gris, línea aparte)
     import re as _re
     toks = p['nombre'].split()
-    k = next((i for i, t in enumerate(toks) if i > 0 and (t.upper() == 'X' or _re.search(r'\d', t))), len(toks))
-    princ, pres = ' '.join(toks[:k]), ' '.join(toks[k:])
+    kk = next((i for i, t in enumerate(toks) if i > 0 and (t.upper() == 'X' or _re.search(r'\d', t))), len(toks))
+    princ, pres = ' '.join(toks[:kk]), ' '.join(toks[kk:])
     marca = (p.get('marca') or '').strip()
     # quitar la cantidad por bulto: "(24U X 180GR)" -> "180GR"
     pres = _re.sub(r'\(\s*\d+\s*(?:U|UN|UNID)?\.?\s*X\s*([^)]+?)\s*\)', r'\1', pres, flags=_re.I)
@@ -329,26 +330,30 @@ def tarjeta(c, x, y, p):
                 if campo == 'pres': pres = v
                 else: princ = v
                 break
-    size, lead = 8.6, 10
+    size, lead = 8.4 * k, 9.4 * k
     lineas = texto_envuelto(c, princ, 'Inter-Bold', size, CARD_W - 2 * pad, 2)
-    ty = py_ - 13
+    ty = py_ - 12 * k
     c.setFillColor(CARBON); c.setFont('Inter-Bold', size)
     for i, l in enumerate(lineas):
         c.drawString(x + pad, ty - i * lead, l)
     if pres:
-        pl = texto_envuelto(c, pres, 'Inter', 7.6, CARD_W - 2 * pad, 1)[0]
-        c.setFillColor(GREY); c.setFont('Inter', 7.6)
+        pl = texto_envuelto(c, pres, 'Inter', 7.6 * k, CARD_W - 2 * pad, 1)[0]
+        c.setFillColor(GREY); c.setFont('Inter', 7.6 * k)
         c.drawString(x + pad, ty - len(lineas) * lead + 0.5, pl)
     # pie: línea fina + código
-    c.setStrokeColor(LINEA); c.setLineWidth(0.5); c.line(x + pad, y + 17, x + CARD_W - pad, y + 17)
+    c.setStrokeColor(LINEA); c.setLineWidth(0.5); c.line(x + pad, y + 12.3 * k, x + CARD_W - pad, y + 12.3 * k)
     cod = p['codigo']
-    c.setFillColor(GREY); c.setFont('Inter-Medium', 6.3)
-    if cod.upper().startswith('NUEVO'):
-        c.setFillColor(TEAL_DARK); c.setFont('Inter-Bold', 6.8); c.drawString(x + pad, y + 6.2, 'NUEVO INGRESO')
+    if not cod.upper().startswith('NUEVO'):
+        c.setFillColor(GREY); c.setFont('Inter-Medium', 6.3 * k)
+        c.drawString(x + pad, y + 4.2 * k, 'CÓD.')
+        c.setFillColor(CARBON); c.setFont('Inter-Bold', 7.6 * k)
+        c.drawString(x + pad + 19 * k, y + 4 * k, cod)
     else:
-        c.drawString(x + pad, y + 6.2, 'CÓD.')
-        c.setFillColor(CARBON); c.setFont('Inter-Bold', 7.6)
-        c.drawString(x + pad + 19, y + 6, cod)
+        # cinta "NUEVO" (producto nuevo ingreso, sin código aún)
+        tw = pdfmetrics.stringWidth('NUEVO', 'Inter-Bold', 6.8 * k) + 12 * k
+        c.setFillColor(TEAL); c.roundRect(x + pad, py_ + ph - 6 * k - 13 * k, tw, 13 * k, 3, stroke=0, fill=1)
+        c.setFillColor(white); c.setFont('Inter-Bold', 6.8 * k)
+        c.drawString(x + pad + 6 * k, py_ + ph - 6 * k - 9.3 * k, 'NUEVO')
     # borde negro final por encima del panel
     c.setStrokeColor(black); c.setLineWidth(0.8)
     c.roundRect(x, y, CARD_W, CARD_H, R, stroke=1, fill=0)
@@ -368,10 +373,14 @@ def main():
                 for m_, e, ch in fila:
                     if e: banda(c, y, m_, 'continuación' in e)
                 y -= BAND_H + GAP
-            col = 0
+            m_ = fila[0][0]
+            esc = 1.4 if CUENTA.get(m_, 99) <= 2 else 1.0           # marcas con 1–2 productos: tarjetas grandes
+            cw, chh = CARD_W * esc, CARD_H * esc
             for _, _, ch in fila:
-                for p in ch:
-                    tarjeta(c, M + col * (CARD_W + GAP), y - CARD_H, p); col += 1
+                x0 = (W - (len(ch) * cw + (len(ch) - 1) * GAP)) / 2 if esc > 1 else M
+                for col, p in enumerate(ch):
+                    tarjeta(c, x0 + col * (cw + GAP), y - chh, p, cw, chh)
+            y -= chh - CARD_H
             y -= CARD_H + GAP
         pie(c, marca_pag)
         c.showPage()

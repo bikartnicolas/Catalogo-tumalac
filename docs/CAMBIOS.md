@@ -314,3 +314,10 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 ## v2.26 — Cabecera sin "Productos sin precios"
 - Pedido de Nico: se quita la leyenda "Productos sin precios" de la esquina superior derecha. Queda solo "CATÁLOGO COMERCIAL".
 - Captura: `docs/capturas/cabecera_v2.26.png`.
+
+## v2.27 — Recuadros: mejoras 1, 2 y 5
+1. Marcas con 1–2 productos: tarjetas grandes (×1,4), centradas en la hoja. Tope ×1,4 porque las fotos de origen miden ~225 px de ancho: agrandar más las deja borrosas.
+2. Foto más protagonista: panel de imagen 67 % → 71 % (74 % en tarjeta grande). Nombre 8,4 pt (2 líneas máx.), presentación debajo, pie con código.
+5. Producto "NUEVO INGRESO": cinta verde azulada "NUEVO" sobre la foto (sin texto de código en el pie).
+- Se corrigió un error: la variable de escala se pisaba con la del parseo del nombre (texto gigante en algunas tarjetas).
+- Capturas: `docs/capturas/tarjetas_v2.27.png`, `docs/capturas/tarjetas_v2.27_nuevo.png`.
