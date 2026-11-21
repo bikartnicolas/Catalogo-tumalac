@@ -2,6 +2,15 @@
 
 > **Regla del proyecto:** todo cambio (diseño, datos, imágenes, scripts) se anota acá y en el `.md` que corresponda (`DISENO.md`, `MARCA_Y_LOGO.md`, `MEJORAS.md`, `IMAGENES_A_REVISAR.md`).
 
+## v2.12 — Noviembre 2026 (rebalanceo de portada + rombo separador)
+
+**Pedido:** aplicar mejoras 1 y 2 de la propuesta.
+
+**Hecho**
+1. **Rebalanceo vertical:** el bloque logo + título + contacto se subió y se distribuyó de forma pareja (margen superior ≈ inferior, ~ 180 pt cada uno). El contacto ya no queda pegado al borde inferior; se eliminó el hueco entre título y contacto. Logo 470 → 490 pt de ancho.
+2. **Rombo separador:** la línea verde azulada bajo la frase se reemplazó por rombo carbón con núcleo verde azulado, con una línea fina a cada lado (mismo motivo que las esquinas del marco). Nueva función `rombo()` en `src/build_catalogo.py`.
+- Captura: `docs/capturas/portada_v2.12.png`.
+
 ## v2.11 — Noviembre 2026 (sin marca de agua, contacto más grande)
 
 **Pedido:** quitar la marca de agua; aumentar el tamaño de las letras de contacto.
