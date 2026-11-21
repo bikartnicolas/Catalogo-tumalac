@@ -2,6 +2,16 @@
 
 > **Regla del proyecto:** todo cambio (diseño, datos, imágenes, scripts) se anota acá y en el `.md` que corresponda (`DISENO.md`, `MARCA_Y_LOGO.md`, `MEJORAS.md`, `IMAGENES_A_REVISAR.md`).
 
+## v2.11 — Noviembre 2026 (sin marca de agua, contacto más grande)
+
+**Pedido:** quitar la marca de agua; aumentar el tamaño de las letras de contacto.
+
+**Hecho**
+- Marca de agua eliminada (código y archivo `isotipo_marca_agua.png` borrados). Portada vuelve a v2.9 + contacto ampliado. La prueba v2.10 queda registrada abajo.
+- Contacto: números de WhatsApp 10,5 → **14 pt**; e-mail, Instagram y dirección 9,5 → **11,5 pt** (e-mail e Instagram se ajustan solos para entrar en una línea, ≈ 10,8 pt); rótulos 7 → **8,5 pt**; "CONTACTO" 8,5 → **10 pt**; íconos 12 → 14 pt de radio.
+- Franja de contacto ensanchada (margen lateral 62 → 48 pt) para dar aire a las columnas.
+- Captura: `docs/capturas/portada_v2.11.png`.
+
 ## v2.10 — Noviembre 2026 (prueba: marca de agua en portada)
 
 **Pedido:** aplicar la opción 2 (faceta del logo como marca de agua) para evaluar.
