@@ -327,3 +327,8 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - Se quitaron el ícono de foto y el texto "IMAGEN NO DISPONIBLE".
 - Al llegar la foto completa de un producto, el monograma se reemplaza solo (según `bordes_cortados` / `imagen_limpia`).
 - Captura: `docs/capturas/monograma_v2.28.png`.
+
+## v2.29 — Tarjetas sin recuadro
+- Pedido de Nico: quitar los recuadros de los productos. Se quita el borde negro de la tarjeta; quedan foto, línea fina, nombre, presentación y código.
+- Nota: el pedido original pedía recuadros con línea negra. Se revierte poniendo `RECUADRO = True` en `src/build_catalogo.py`.
+- Captura: `docs/capturas/sin_recuadro_v2.29.png`.

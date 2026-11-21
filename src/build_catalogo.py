@@ -278,6 +278,7 @@ def pie(c, n):
     c.setFillColor(CARBON); c.setFont('Inter-SemiBold', 8)
     c.drawRightString(W - M, 34, n)
 
+RECUADRO = False        # True = tarjeta con borde negro (versión anterior)
 PANEL = white
 LINEA = HexColor('#E2E5E5')
 
@@ -321,7 +322,7 @@ def tarjeta(c, x, y, p, CARD_W=CARD_W, CARD_H=CARD_H):
         esc = min(bw / iw, bh / ih)
         dw, dh = iw * esc, ih * esc
         c.drawImage(str(ROOT / p['imagen_limpia']), bx + (bw - dw) / 2, by + (bh - dh) / 2, dw, dh)
-    c.setStrokeColor(LINEA); c.setLineWidth(0.5); c.line(x, py_, x + CARD_W, py_)
+    c.setStrokeColor(LINEA); c.setLineWidth(0.5); c.line(x if RECUADRO else x + pad, py_, x + CARD_W - (0 if RECUADRO else pad), py_)
     # acento verde azulado sobre el panel
     c.setFillColor(TEAL); c.rect(x + pad, py_ - 0.2, 16, 1.6, stroke=0, fill=1)
     # nombre (principal) + presentación (gris, línea aparte)
@@ -365,8 +366,9 @@ def tarjeta(c, x, y, p, CARD_W=CARD_W, CARD_H=CARD_H):
         c.setFillColor(white); c.setFont('Inter-Bold', 6.8 * k)
         c.drawString(x + pad + 6 * k, py_ + ph - 6 * k - 9.3 * k, 'NUEVO')
     # borde negro final por encima del panel
-    c.setStrokeColor(black); c.setLineWidth(0.8)
-    c.roundRect(x, y, CARD_W, CARD_H, R, stroke=1, fill=0)
+    if RECUADRO:
+        c.setStrokeColor(black); c.setLineWidth(0.8)
+        c.roundRect(x, y, CARD_W, CARD_H, R, stroke=1, fill=0)
 
 def main():
     OUT.parent.mkdir(exist_ok=True)
