@@ -192,6 +192,8 @@ def franja_contacto(c):
     for i in (1, 2, 3):
         c.line(48 + ancho * i, 84, 48 + ancho * i, 182)
 
+CONTRAPORTADA = False      # hoja final de contacto (quitada a pedido de Nico)
+
 def contraportada(c):
     marco(c)
     lw = 330; lh = lw * LH / LW
@@ -540,7 +542,7 @@ def main():
         pie(c, marca_pag)
         if PESTANIAS: pestania(c, marca_pag)
         c.showPage()
-    contraportada(c)
+    if CONTRAPORTADA: contraportada(c)
     c.save()
     informe_calidad()
     print('OK', OUT, TOTAL, 'páginas')

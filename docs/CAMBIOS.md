@@ -360,3 +360,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 4. **Contraportada** (última hoja): logo, "GRACIAS POR ELEGIRNOS" y la franja de contacto de la portada. Sin numeración. Páginas: 170.
 - Fotos nuevas: se agregó la carpeta `assets/fotos_nuevas/` (guardar `CÓDIGO.jpg`; reemplaza solo al monograma o a la foto cortada, con recorte automático). Las fotos del catálogo original que no están cortadas siguen activas (`FOTOS_ORIGINALES = True`). Prioridades: `docs/FOTOS_FALTANTES.md`.
 - Quedaron sin aplicar: línea entre filas (5) y contacto de la vendedora (6).
+
+## v2.34 — Contraportada quitada
+- Pedido de Nico: se quita la hoja final de contacto. Queda desactivada (`CONTRAPORTADA = False`) por si se quiere volver a activar. Páginas: 169. El pie de cada hoja mantiene el contacto.
