@@ -2,6 +2,21 @@
 
 > **Regla del proyecto:** todo cambio (diseño, datos, imágenes, scripts) se anota acá y en el `.md` que corresponda (`DISENO.md`, `MARCA_Y_LOGO.md`, `MEJORAS.md`, `IMAGENES_A_REVISAR.md`).
 
+## v2.3 — Noviembre 2026 (rediseño de portada)
+
+**Pedido:** resaltar contacto y dirección, modificar frases.
+
+**Hecho**
+- Bloque de contacto destacado: panel carbón con cabecera verde azulada "HACÉ TU PEDIDO".
+- WhatsApp **2284 716374** en tamaño grande (32 pt) con ícono.
+- Dirección **Av. Pellegrini 4900, Olavarría, Buenos Aires, Argentina** con ícono de ubicación.
+- Frases nuevas: "Todo para tu negocio, en un solo lugar" · "Venta mayorista y minorista · Distribución regional" · "Comprando por cantidad, hacemos el mejor precio." · "Edición Noviembre 2026".
+- Rubros en pastillas con borde negro (17 rubros) bajo el rótulo "NUESTROS RUBROS".
+- Logo más grande (400 pt) y con transparencia real (sin caja gris).
+- Captura: `docs/capturas/portada_v2.3.png`.
+
+**Regla:** cada mejora se entrega con captura (carpeta `docs/capturas/`).
+
 ## v2.2 — Noviembre 2026 (placeholder para fotos cortadas)
 
 **Decisión del cliente:** reemplazar por un placeholder las fotos cortadas hasta tener una foto completa.

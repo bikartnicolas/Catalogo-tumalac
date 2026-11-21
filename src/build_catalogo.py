@@ -83,34 +83,93 @@ def texto_envuelto(c, txt, font, size, ancho, max_lineas):
     return lineas
 
 # ── Portada ─────────────────────────────────────────────────────────────
+RUBROS = ['Lácteos', 'Fiambres y embutidos', 'Pastas', 'Dulces', 'Frutos secos', 'Aderezos y aceites',
+          'Almacén', 'Aceitunas', 'Snacks', 'Café, té y yerba', 'Bebidas', 'Condimentos',
+          'Golosinas', 'Mascotas', 'Papel', 'Higiene', 'Limpieza']
+
+def icono_whatsapp(c, cx, cy, r):
+    c.setFillColor(TEAL); c.circle(cx, cy, r, stroke=0, fill=1)
+    c.setStrokeColor(white); c.setFillColor(white); c.setLineWidth(1.6)
+    c.circle(cx, cy + 0.5, r * 0.52, stroke=1, fill=0)
+    p = c.beginPath(); p.moveTo(cx - r * 0.5, cy - r * 0.62); p.lineTo(cx - r * 0.38, cy - r * 0.1)
+    p.lineTo(cx - r * 0.1, cy - r * 0.42); p.close(); c.drawPath(p, stroke=0, fill=1)
+
+def icono_pin(c, cx, cy, r):
+    c.setFillColor(TEAL); c.circle(cx, cy, r, stroke=0, fill=1)
+    c.setFillColor(white)
+    p = c.beginPath(); p.moveTo(cx, cy - r * 0.62)
+    p.curveTo(cx - r * 0.8, cy + r * 0.05, cx - r * 0.55, cy + r * 0.6, cx, cy + r * 0.6)
+    p.curveTo(cx + r * 0.55, cy + r * 0.6, cx + r * 0.8, cy + r * 0.05, cx, cy - r * 0.62)
+    c.drawPath(p, stroke=0, fill=1)
+    c.setFillColor(TEAL); c.circle(cx, cy + r * 0.1, r * 0.2, stroke=0, fill=1)
+
 def portada(c):
     marco(c)
-    lw = 380; lh = lw * LH / LW
-    c.drawImage(LOGO, (W - lw) / 2, H - 100 - lh - 60, lw, lh, mask='auto')
-    y = H - 100 - lh - 60 - 70
-    c.setFillColor(CARBON); c.setFont('Inter-Bold', 30)
+    lw = 400; lh = lw * LH / LW
+    ly = H - 78 - lh
+    c.drawImage(LOGO, (W - lw) / 2, ly, lw, lh, mask='auto')
+    # título
+    y = ly - 70
+    c.setFillColor(CARBON); c.setFont('Inter-Bold', 31)
     c.drawCentredString(W / 2, y, 'CATÁLOGO DE PRODUCTOS')
-    c.setFillColor(TEAL_DARK); c.setFont('Inter-Medium', 13)
-    c.drawCentredString(W / 2, y - 28, 'Guía comercial para vendedores y clientes')
-    c.setStrokeColor(TEAL); c.setLineWidth(2.2)
-    c.line(W / 2 - 90, y - 48, W / 2 + 90, y - 48)
-    c.setFillColor(CARBON); c.setFont('Inter', 11)
-    for i, t in enumerate(['Alimentos · Lácteos · Fiambres · Almacén',
-                           'Bebidas · Limpieza · Higiene · Mascotas',
-                           'Venta mayorista y minorista']):
-        c.drawCentredString(W / 2, y - 80 - i * 20, t)
-    # bloque de contacto con borde negro (mismo lenguaje que las tarjetas)
-    bw, bh = 360, 82; bx, by = (W - bw) / 2, 108
-    c.setStrokeColor(black); c.setLineWidth(0.9); c.setFillColor(white)
-    c.roundRect(bx, by, bw, bh, 7, stroke=1, fill=1)
-    c.setFillColor(CARBON); c.setFont('Inter-Bold', 12)
-    c.drawCentredString(W / 2, by + bh - 24, 'Comprando por cantidad hacemos el mejor precio')
-    c.setFont('Inter', 10)
-    c.drawCentredString(W / 2, by + bh - 45, 'Pedidos y consultas: WhatsApp 2284 716374')
-    c.setFillColor(GREY)
-    c.drawCentredString(W / 2, by + bh - 63, 'Olavarría · Distribución regional')
-    c.setFont('Inter', 8.5)
-    c.drawCentredString(W / 2, 52, 'Catálogo ilustrado sin precios · Noviembre 2026')
+    c.setFillColor(TEAL_DARK); c.setFont('Inter-SemiBold', 13)
+    c.drawCentredString(W / 2, y - 26, 'Todo para tu negocio, en un solo lugar')
+    c.setStrokeColor(TEAL); c.setLineWidth(2.4)
+    c.line(W / 2 - 60, y - 44, W / 2 + 60, y - 44)
+    c.setFillColor(CARBON); c.setFont('Inter-Medium', 10.5)
+    c.drawCentredString(W / 2, y - 66, 'Venta mayorista y minorista  ·  Distribución regional')
+    c.setFillColor(GREY); c.setFont('Inter-SemiBold', 8)
+    c.drawCentredString(W / 2, y - 100, 'NUESTROS RUBROS')
+    # rubros en pastillas
+    c.setFont('Inter-Medium', 8)
+    fila, filas, ancho_max = [], [], W - 2 * 62
+    def ancho(t): return pdfmetrics.stringWidth(t, 'Inter-Medium', 8) + 16
+    for r in RUBROS:
+        if sum(ancho(t) + 6 for t in fila) + ancho(r) > ancho_max:
+            filas.append(fila); fila = []
+        fila.append(r)
+    filas.append(fila)
+    ry = y - 128
+    for f in filas:
+        tot = sum(ancho(t) for t in f) + 6 * (len(f) - 1)
+        x = (W - tot) / 2
+        for t in f:
+            w = ancho(t)
+            c.setStrokeColor(black); c.setFillColor(white); c.setLineWidth(0.8)
+            c.roundRect(x, ry - 5, w, 18, 9, stroke=1, fill=1)
+            c.setFillColor(CARBON); c.drawCentredString(x + w / 2, ry + 1, t)
+            x += w + 6
+        ry -= 27
+    # frase comercial
+    c.setFillColor(CARBON); c.setFont('Inter-Bold', 12.5)
+    c.drawCentredString(W / 2, 292, 'Comprando por cantidad, hacemos el mejor precio.')
+    # bloque de contacto destacado
+    bx, bw, bh = 52, W - 104, 170; by = 82
+    c.setFillColor(CARBON); c.setStrokeColor(black); c.setLineWidth(1)
+    c.roundRect(bx, by, bw, bh, 12, stroke=1, fill=1)
+    c.setFillColor(TEAL); c.roundRect(bx, by + bh - 26, bw, 26, 12, stroke=0, fill=1)
+    c.rect(bx, by + bh - 26, bw, 12, stroke=0, fill=1)
+    c.setFillColor(CARBON); c.setFont('Inter-Bold', 11)
+    c.drawCentredString(W / 2, by + bh - 18, 'HACÉ TU PEDIDO')
+    # WhatsApp
+    icono_whatsapp(c, bx + 40, by + 88, 17)
+    c.setFillColor(HexColor('#9FD9D2')); c.setFont('Inter-SemiBold', 8)
+    c.drawString(bx + 66, by + 104, 'WHATSAPP · PEDIDOS Y CONSULTAS')
+    c.setFillColor(white); c.setFont('Inter-Bold', 32)
+    c.drawString(bx + 66, by + 74, '2284 716374')
+    c.setStrokeColor(HexColor('#5A5C5F')); c.setLineWidth(0.6)
+    c.line(bx + 24, by + 58, bx + bw - 24, by + 58)
+    # Dirección
+    icono_pin(c, bx + 40, by + 30, 17)
+    c.setFillColor(HexColor('#9FD9D2')); c.setFont('Inter-SemiBold', 8)
+    c.drawString(bx + 66, by + 42, 'NUESTRA DIRECCIÓN')
+    c.setFillColor(white); c.setFont('Inter-Bold', 14)
+    c.drawString(bx + 66, by + 22, 'Av. Pellegrini 4900')
+    c.setFont('Inter', 9.5)
+    c.drawString(bx + 66 + pdfmetrics.stringWidth('Av. Pellegrini 4900', 'Inter-Bold', 14) + 10, by + 22,
+                 'Olavarría, Buenos Aires, Argentina')
+    c.setFillColor(GREY); c.setFont('Inter', 8)
+    c.drawCentredString(W / 2, 54, 'Catálogo ilustrado sin precios  ·  Edición Noviembre 2026')
     c.showPage()
 
 # ── Página de productos ─────────────────────────────────────────────────
