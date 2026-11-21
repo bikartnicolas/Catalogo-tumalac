@@ -2,6 +2,16 @@
 
 > **Regla del proyecto:** todo cambio (diseño, datos, imágenes, scripts) se anota acá y en el `.md` que corresponda (`DISENO.md`, `MARCA_Y_LOGO.md`, `MEJORAS.md`, `IMAGENES_A_REVISAR.md`).
 
+## v2.15 — Noviembre 2026 (bordes un poco más finos)
+
+**Pedido:** bordes un poco más finos (v2.9 los había engrosado).
+
+**Hecho**
+- Línea verde azulado: 6 pt → **4 pt**.
+- Filete carbón: 1,3 pt → **1 pt**, a 7,5 pt de la línea verde azulado.
+- Rombos de esquina: media diagonal 10,5 → **8,5 pt**; núcleo 4,2 → 3,5 pt.
+- Aplica a las 85 páginas. Capturas: `docs/capturas/portada_v2.15.png`, `docs/capturas/pagina2_v2.15.png`.
+
 ## v2.14 — Noviembre 2026 (contacto: Administración + pie con Instagram)
 
 **Contexto:** los WhatsApp 2284 716374 y 2284 740640 son de la administración. El catálogo lo usa la vendedora para mostrar productos en persona; no se deja al cliente.
