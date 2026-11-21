@@ -370,3 +370,9 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - Sin cambios de texto: mayúsculas, abreviaturas ("LIMP", "COND") y unidades ("(24U X 180GR)", "X 8K") quedan como en el sistema. Se probó antes una versión con mayúscula inicial y abreviaturas expandidas y se descartó por pedido.
 - Las descripciones ocupan hasta 2 líneas; el código Chess queda abajo a la derecha. Ya no hay línea de presentación.
 - Captura: `docs/capturas/descripcion_v2.35.png`.
+
+## v2.36 — Fotos oficiales Manfrey (37/37)
+- Pedido de Nico: buscar en la web las fotos de los productos, empezando por una marca de prueba. Fuente indicada: www.manfrey.com.ar (primero se probó con supermercados, pero traían diseños viejos).
+- Se bajaron las 37 fotos de Manfrey desde las páginas de categoría del sitio oficial (diseño vigente, con octógonos), 1080–2000 px, PNG con fondo transparente pasado a blanco → `assets/fotos_nuevas/CÓDIGO.jpg`.
+- Los archivos del sitio están nombrados con el código Manfrey, que coincide con Chess salvo: 428731→10713 (untable azul), 428235→11101 (rallado 40 g), 60213→60219 / 60214→60220 (Yofrey), 428276→60417 (trozos durazno), 428284→60106 (granola), 427246→40105 (DDL 3 kg clásico).
+- Productos sin foto: 982 → 945. Captura: `docs/capturas/manfrey_v2.36.png`.

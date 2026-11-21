@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **982**
+Productos sin foto: **945**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -11,7 +11,6 @@ Productos sin foto: **982**
 | ALICANTE | 46 |
 | LHERITIER | 46 |
 | TOSTEX | 39 |
-| MANFREY | 37 |
 | ESPECIES CENTURION | 32 |
 | GRANIX | 29 |
 | SAMANTHA | 29 |
