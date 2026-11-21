@@ -263,3 +263,13 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - Regla: `(NU X contenido)` se muestra solo como `contenido` (ej. 180GR, 290GR). Aplica a 564 productos.
 - No se toca: "X 108U", "X 500GR", "X 8K" (sin paréntesis; no son cantidad de bulto por regla).
 - Captura: `docs/capturas/pagina2_v2.19.png`.
+
+## v2.20 — Catálogo dividido por marca
+- Pedido de Nico: dividir las hojas por marca. Opciones elegidas: banda por marca con hojas corridas, orden alfabético.
+- Cada marca tiene su banda carbón con el nombre. Las marcas chicas se acomodan una tras otra en la misma hoja; una banda nunca queda sola (necesita al menos 1–2 filas debajo). Si la marca sigue en otra hoja, la banda dice "· continuación".
+- Productos sin marca (27): al final, bajo "OTROS PRODUCTOS".
+- La cabecera ya no lleva banda de rubro. La línea de marca se quitó de la tarjeta (la da la banda).
+- Páginas: 85 → 120. La numeración ya no coincide con el catálogo original.
+- Duplicados: 16 códigos se repetían en el catálogo original (ej. 430018–430023, 430031); con mismo código y nombre se muestra uno solo. Código 427570 aparece con dos nombres distintos en el original: se mantienen ambos, revisar.
+- Limitación: quedan huecos al pie de algunas hojas (la siguiente marca no entra). Se puede compactar con tarjetas más bajas o mezclando marcas en una fila.
+- Capturas: `docs/capturas/marcas_v2.20_paginas2-6.png`.

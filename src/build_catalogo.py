@@ -33,8 +33,6 @@ LOGO = ImageReader(str(ROOT / 'assets/logo/logo_tumalac.png'))
 LW, LH = Image.open(ROOT / 'assets/logo/logo_tumalac.png').size
 
 datos = json.loads((ROOT / 'data/productos.json').read_text(encoding='utf-8'))
-paginas = [(k, list(g)) for k, g in groupby(datos, key=lambda p: p['pagina_original'])]
-TOTAL = paginas[-1][0]
 
 # Fotos cortadas de origen: se reemplazan por un placeholder hasta tener foto completa.
 # Grupo A = cortadas a los costados (certeza alta). Grupo B = borde inferior/superior.
@@ -184,6 +182,45 @@ CARD_W = (W - 2 * M - GAP * (COLS - 1)) / COLS
 TOP = H - 116                # base de la cabecera
 BOT = 62
 CARD_H = (TOP - BOT - GAP * (ROWS - 1)) / ROWS
+BAND_H, TOP_PAG = 20, H - 86          # banda por marca y tope del área de contenido
+SIN_MARCA = 'OTROS PRODUCTOS'
+
+def armar_paginas():
+    """Marcas en orden alfabético ('Otros productos' al final). Devuelve páginas: lista de
+    elementos ('banda', texto) / ('fila', [productos])."""
+    grupos, vistos = {}, set()
+    for p in datos:
+        k = (p['codigo'], p['nombre'])
+        if not p['codigo'].upper().startswith('NUEVO'):
+            if k in vistos: continue          # repetido en el catálogo original
+            vistos.add(k)
+        grupos.setdefault((p.get('marca') or '').strip() or SIN_MARCA, []).append(p)
+    nombres = sorted((m for m in grupos if m != SIN_MARCA), key=lambda m: m.upper())
+    if SIN_MARCA in grupos: nombres.append(SIN_MARCA)
+    pags, cur, y = [], [], TOP_PAG
+    def nueva():
+        nonlocal cur, y
+        if cur: pags.append(cur)
+        cur, y = [], TOP_PAG
+    for m in nombres:
+        prods = grupos[m]
+        filas = [prods[i:i + COLS] for i in range(0, len(prods), COLS)]
+        primera = True
+        while filas:
+            need = BAND_H + GAP + CARD_H * min(2, len(filas)) + GAP * (min(2, len(filas)) - 1)  # banda + hasta 2 filas
+            if y - need < BOT: nueva()
+            cur.append(('banda', m if primera else m + '  ·  continuación'))
+            y -= BAND_H + GAP; primera = False
+            while filas and y - CARD_H >= BOT - 0.01:
+                cur.append(('fila', filas.pop(0))); y -= CARD_H + GAP
+            # (si quedan filas, el while externo abre otra página)
+            if filas: nueva()
+    nueva()
+    return pags
+
+PAGINAS = armar_paginas()
+TOTAL = len(PAGINAS) + 1
+
 
 def cabecera(c, seccion):
     lh = 40; lw = lh * LW / LH
@@ -192,13 +229,15 @@ def cabecera(c, seccion):
     c.drawRightString(W - M, H - M - 14, 'CATÁLOGO COMERCIAL')
     c.setFillColor(GREY); c.setFont('Inter', 8)
     c.drawRightString(W - M, H - M - 27, 'Productos sin precios')
-    # banda de sección: carbón con acento verde azulado (borde negro como las tarjetas)
-    by, bh = H - 104, 20
+
+def banda(c, y_top, texto):
+    bh = 20
+    by = y_top - bh
     c.setFillColor(CARBON); c.setStrokeColor(black); c.setLineWidth(0.9)
     c.roundRect(M, by, W - 2 * M, bh, 5, stroke=1, fill=1)
     c.setFillColor(TEAL); c.roundRect(M, by, 7, bh, 3, stroke=0, fill=1)
-    c.setFillColor(white); c.setFont('Inter-SemiBold', 8.5)
-    c.drawString(M + 15, by + 6.5, seccion.replace(' / ', '   ·   '))
+    c.setFillColor(white); c.setFont('Inter-SemiBold', 9)
+    c.drawString(M + 15, by + 6.5, texto)
 
 def pie(c, n):
     c.setStrokeColor(TEAL); c.setLineWidth(0.8)
@@ -262,11 +301,6 @@ def tarjeta(c, x, y, p):
         pl = texto_envuelto(c, pres, 'Inter', 7, CARD_W - 2 * pad, 1)[0]
         c.setFillColor(GREY); c.setFont('Inter', 7)
         c.drawCentredString(x + CARD_W / 2, ty - len(lineas) * lead - 1, pl)
-    ny = ty - len(lineas) * lead - (9 if pres else 0) - 1
-    if marca:
-        c.setFillColor(TEAL_DARK)
-        m_ = texto_envuelto(c, marca.upper(), 'Inter-Bold', 6.8, CARD_W - 2 * pad, 1)[0]
-        c.setFont('Inter-Bold', 6.8); c.drawCentredString(x + CARD_W / 2, ny, m_)
     # código discreto en la esquina inferior derecha
     cod = p['codigo']
     txt = cod if cod.upper().startswith('NUEVO') else f'Cód. {cod}'
@@ -279,16 +313,21 @@ def main():
     c.setTitle('Catálogo comercial TUMALAC'); c.setAuthor('TUMALAC Distribuidora')
     c.setSubject('Catálogo de productos sin precios · Noviembre 2026')
     portada(c)
-    for pno, items in paginas:
+    for n, elems in enumerate(PAGINAS, start=2):
         marco(c)
-        cabecera(c, items[0]['seccion_pagina'])
-        for i, p in enumerate(items):
-            r, col = divmod(i, COLS)
-            tarjeta(c, M + col * (CARD_W + GAP), TOP - (r + 1) * CARD_H - r * GAP, p)
-        pie(c, pno)
+        cabecera(c, '')
+        y = TOP_PAG
+        for tipo, v in elems:
+            if tipo == 'banda':
+                banda(c, y, v); y -= BAND_H + GAP
+            else:
+                for col, p in enumerate(v):
+                    tarjeta(c, M + col * (CARD_W + GAP), y - CARD_H, p)
+                y -= CARD_H + GAP
+        pie(c, n)
         c.showPage()
     c.save()
-    print('OK', OUT, len(paginas) + 1, 'páginas')
+    print('OK', OUT, TOTAL, 'páginas')
 
 if __name__ == '__main__':
     main()
