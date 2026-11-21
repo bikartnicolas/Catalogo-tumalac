@@ -110,23 +110,29 @@ def icono_instagram(c, cx, cy, r):
     c.circle(cx, cy, r * 0.24, stroke=1, fill=0)
     c.setFillColor(white); c.circle(cx + r * 0.3, cy + r * 0.3, r * 0.06, stroke=0, fill=1)
 
-def fila_contacto(c, y, items, gap=26):
-    """Fila centrada de ítems sutiles: (función_ícono, texto, fuente, tamaño)."""
-    ancho = [20 + pdfmetrics.stringWidth(t, f, sz) for (_, t, f, sz) in items]
-    x = (W - (sum(ancho) + gap * (len(items) - 1))) / 2
-    for (ico, t, f, sz), w in zip(items, ancho):
-        ico(c, x + 7, y + 3, 7)
-        c.setFillColor(CARBON); c.setFont(f, sz); c.drawString(x + 20, y, t)
-        x += w + gap
+def icono_mail(c, cx, cy, r):
+    c.setFillColor(TEAL); c.circle(cx, cy, r, stroke=0, fill=1)
+    c.setStrokeColor(white); c.setLineWidth(1.3)
+    w, h = r * 1.1, r * 0.78
+    c.roundRect(cx - w / 2, cy - h / 2, w, h, 1.5, stroke=1, fill=0)
+    p = c.beginPath(); p.moveTo(cx - w / 2, cy + h / 2); p.lineTo(cx, cy - h * 0.05); p.lineTo(cx + w / 2, cy + h / 2)
+    c.drawPath(p, stroke=1, fill=0)
+
+def dato(c, x, y, ico, rotulo, valor, fuente='Inter-SemiBold', tam=10.5):
+    ico(c, x + 11, y + 4, 11)
+    c.setFillColor(TEAL_DARK); c.setFont('Inter-SemiBold', 6.8)
+    c.drawString(x + 30, y + 10, rotulo)
+    c.setFillColor(CARBON); c.setFont(fuente, tam)
+    c.drawString(x + 30, y - 4, valor)
 
 def portada(c):
     marco(c)
     # logo: protagonista
     lw = 470; lh = lw * LH / LW
-    ly = H - 185 - lh
+    ly = H - 215 - lh
     c.drawImage(LOGO, (W - lw) / 2, ly, lw, lh, mask='auto')
     # título
-    y = ly - 60
+    y = ly - 62
     c.setFillColor(CARBON); c.setFont('Inter-Bold', 28)
     c.drawCentredString(W / 2, y, 'CATÁLOGO DE PRODUCTOS')
     c.setFillColor(TEAL_DARK); c.setFont('Inter-SemiBold', 13)
@@ -135,36 +141,22 @@ def portada(c):
     c.line(W / 2 - 60, y - 42, W / 2 + 60, y - 42)
     c.setFillColor(CARBON); c.setFont('Inter-Medium', 10.5)
     c.drawCentredString(W / 2, y - 63, 'Venta mayorista y minorista')
-    # rubros en pastillas
-    c.setFillColor(GREY); c.setFont('Inter-SemiBold', 8)
-    c.drawCentredString(W / 2, y - 98, 'NUESTROS RUBROS')
-    fila, filas, ancho_max = [], [], W - 2 * 62
-    def ancho(t): return pdfmetrics.stringWidth(t, 'Inter-Medium', 8) + 16
-    for r in RUBROS:
-        if sum(ancho(t) + 6 for t in fila) + ancho(r) > ancho_max:
-            filas.append(fila); fila = []
-        fila.append(r)
-    filas.append(fila)
-    ry = y - 126
-    c.setFont('Inter-Medium', 8)
-    for f in filas:
-        tot = sum(ancho(t) for t in f) + 6 * (len(f) - 1)
-        x = (W - tot) / 2
-        for t in f:
-            w = ancho(t)
-            c.setStrokeColor(black); c.setFillColor(white); c.setLineWidth(0.8)
-            c.roundRect(x, ry - 5, w, 18, 9, stroke=1, fill=1)
-            c.setFillColor(CARBON); c.drawCentredString(x + w / 2, ry + 1, t)
-            x += w + 6
-        ry -= 27
-    # contacto sutil
-    c.setFillColor(CARBON); c.setFont('Inter-SemiBold', 10)
-    c.drawCentredString(W / 2, 128, 'Comprando por cantidad, hacemos el mejor precio.')
-    c.setStrokeColor(TEAL); c.setLineWidth(0.8)
-    c.line(W / 2 - 110, 112, W / 2 + 110, 112)
-    fila_contacto(c, 92, [(icono_whatsapp, 'WhatsApp 2284 716374', 'Inter-Medium', 8.5),
-                          (icono_instagram, '@tumalacdistribuidora', 'Inter-Medium', 8.5)])
-    fila_contacto(c, 72, [(icono_pin, 'Av. Pellegrini 4900, Olavarría, Buenos Aires, Argentina', 'Inter-Medium', 8.5)])
+    # contacto: caja fina con borde negro (mismo lenguaje que las tarjetas)
+    bw, bh = 440, 118; bx, by = (W - bw) / 2, 78
+    c.setFillColor(white); c.setStrokeColor(black); c.setLineWidth(0.9)
+    c.roundRect(bx, by, bw, bh, 9, stroke=1, fill=1)
+    c.setFillColor(white); c.rect(bx + 16, by + bh - 6, 58, 12, stroke=0, fill=1)
+    c.setFillColor(CARBON); c.setFont('Inter-Bold', 8)
+    c.drawCentredString(bx + 45, by + bh - 3, 'CONTACTO')
+    xl, xr = bx + 22, bx + bw / 2 + 8
+    dato(c, xl, by + 78, icono_whatsapp, 'WHATSAPP', '2284 716374')
+    dato(c, xl, by + 46, icono_whatsapp, 'WHATSAPP', '2284 740640')
+    dato(c, xr, by + 78, icono_mail, 'E-MAIL', 'admtumalac@gmail.com', tam=10)
+    dato(c, xr, by + 46, icono_instagram, 'INSTAGRAM', '@tumalacdistribuidora', tam=10)
+    c.setStrokeColor(HexColor('#D9DCDD')); c.setLineWidth(0.6)
+    c.line(bx + 22, by + 31, bx + bw - 22, by + 31)
+    c.setFillColor(GREY); c.setFont('Inter-Medium', 8.5)
+    c.drawCentredString(W / 2, by + 12, 'Av. Pellegrini 4900  ·  Olavarría, Buenos Aires, Argentina')
     c.showPage()
 
 # ── Página de productos ─────────────────────────────────────────────────

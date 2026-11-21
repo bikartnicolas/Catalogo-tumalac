@@ -2,6 +2,21 @@
 
 > **Regla del proyecto:** todo cambio (diseño, datos, imágenes, scripts) se anota acá y en el `.md` que corresponda (`DISENO.md`, `MARCA_Y_LOGO.md`, `MEJORAS.md`, `IMAGENES_A_REVISAR.md`).
 
+## v2.7 — Noviembre 2026 (contacto rediseñado)
+
+**Pedido:** quitar "Nuestros rubros"; agregar 2.º WhatsApp y mail; mejorar el diseño del contacto; quitar "Comprando por cantidad, hacemos el mejor precio".
+
+**Hecho**
+- Eliminada la sección "NUESTROS RUBROS" (pastillas) de la portada.
+- Eliminada la frase "Comprando por cantidad, hacemos el mejor precio." de la portada.
+- Contacto nuevo: caja fina con borde negro y rótulo "CONTACTO", 2 columnas con íconos y rótulos:
+  - WhatsApp **2284 716374** · WhatsApp **2284 740640**
+  - E-mail **admtumalac@gmail.com** · Instagram **@tumalacdistribuidora**
+  - Dirección: Av. Pellegrini 4900 · Olavarría, Buenos Aires, Argentina
+- Logo y título bajados para equilibrar el espacio libre.
+- Número 2 anotado como "2284 740640" (el cliente lo envió como "(2284)740640").
+- Captura: `docs/capturas/portada_v2.7.png`.
+
 ## v2.6 — Noviembre 2026 (portada centrada en el logo)
 
 **Feedback:** se prefiere la versión v2.4 (logo + rubros); quitar "Distribución regional"; contacto más sutil; lo más importante es el logo.
