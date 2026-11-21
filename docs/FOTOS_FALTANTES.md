@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **568**
+Productos sin foto: **542**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -12,15 +12,12 @@ Productos sin foto: **568**
 | OTROS PRODUCTOS | 27 |
 | OLIVARES DEL CESAR | 19 |
 | GIGANTE | 17 |
-| FLORIDA | 11 |
-| X-5 | 11 |
 | BORA | 10 |
 | CELUSAL | 10 |
 | DELUXE | 10 |
 | TOSTEX | 10 |
 | CHACABUCO | 9 |
 | INYSA | 9 |
-| LIVIAN | 9 |
 | ORIETA | 9 |
 | SAMANTHA | 9 |
 | TUTTI | 9 |
@@ -38,6 +35,7 @@ Productos sin foto: **568**
 | EL POCILLO | 5 |
 | ELEGANTE | 5 |
 | FELPITA | 5 |
+| FLORIDA | 5 |
 | FRUTAFIEL | 5 |
 | GENSER | 5 |
 | LA MERCED | 5 |
@@ -106,7 +104,6 @@ Productos sin foto: **568**
 | GRANJA DE ORO | 1 |
 | ILOLAY | 1 |
 | INDEPENDENCIA | 1 |
-| JARDIN | 1 |
 | LA QUESERA | 1 |
 | LADYSOFT | 1 |
 | LEKEMEYER | 1 |
@@ -126,3 +123,4 @@ Productos sin foto: **568**
 | TARAGUI | 1 |
 | TECNOCOM | 1 |
 | VANGUARD | 1 |
+| X-5 | 1 |

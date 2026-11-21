@@ -2,19 +2,18 @@
 
 Generado por `src/build_catalogo.py`. ppi = píxeles reales de la foto original por pulgada en el tamaño en que sale impresa (ideal para papel fotográfico: 300).
 
-- Fotos con imagen en el catálogo: 815
-- Mediana: 224 ppi
-- Menos de 100 ppi: 46
-- 100–150 ppi: 223
-- 150–200 ppi: 106
-- 200 o más: 440
+- Fotos con imagen en el catálogo: 816
+- Mediana: 226 ppi
+- Menos de 100 ppi: 41
+- 100–150 ppi: 211
+- 150–200 ppi: 104
+- 200 o más: 460
 
 El remuestreo a 300 ppp con enfoque suave evita el pixelado pero no recupera detalle. Para nitidez real hacen falta fotos nuevas.
 
 ## Marcas con las fotos más blandas (mediana ppi)
 
 - ALA: 59 ppi (1 fotos)
-- FLORIDA: 66 ppi (8 fotos)
 - DOÑA ANA: 67 ppi (1 fotos)
 - LEKEMEYER: 69 ppi (1 fotos)
 - INDEPENDENCIA: 71 ppi (1 fotos)
@@ -28,3 +27,4 @@ El remuestreo a 300 ppp con enfoque suave evita el pixelado pero no recupera det
 - MOLTO: 85 ppi (1 fotos)
 - MI CHIFUS: 86 ppi (1 fotos)
 - DOS SANTOS PEREIRA: 86 ppi (1 fotos)
+- SKIP: 86 ppi (1 fotos)

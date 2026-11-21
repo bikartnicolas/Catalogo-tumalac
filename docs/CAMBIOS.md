@@ -430,3 +430,9 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - El Sol de Bella Vista: elsoldebellavista.com. Faltan: ñoquis 500 g (el sitio solo tiene el "super pack" de 1 kg) y ravioles pollo y verdeo (el sitio tiene "pollo y verdura").
 - Don Marcos: donmarcos.com.ar (10 de 10; el arroz 1 kg y 500 g comparten foto, que muestra ambos).
 - Don Alejandro (fadelsa.com.ar): el sitio no publica fotos de productos.
+
+## v2.46 — Fotos Livian (9), Florida (6), X-5 (11)
+- Livian: livian.com.ar (packshots en alta; las mayonesas originales de 100/250/500/900 cc comparten la foto del doypack).
+- Florida: industrialaportena.com.ar (misma empresa). Faltan: bañadera 35 L, cesto para ropa, maceta teja 24, jardinera 45 y cuadrada 35 (fotos muy chicas).
+- X-5 (y pastillas para inodoro Jardín): isaenz.com.ar. Falta el insecticida doble acción (no figura con ese nombre). Las lavandinas usan la foto de la línea (varias presentaciones juntas).
+- Campo Austral y Don Alejandro: sus sitios no publican fotos de productos.
