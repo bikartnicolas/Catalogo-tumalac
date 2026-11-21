@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **542**
+Productos sin foto: **523**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -13,25 +13,23 @@ Productos sin foto: **542**
 | OLIVARES DEL CESAR | 19 |
 | GIGANTE | 17 |
 | BORA | 10 |
-| CELUSAL | 10 |
-| DELUXE | 10 |
 | TOSTEX | 10 |
-| CHACABUCO | 9 |
 | INYSA | 9 |
 | ORIETA | 9 |
 | SAMANTHA | 9 |
-| TUTTI | 9 |
 | CAMPO AUSTRAL | 8 |
 | DON ALEJANDRO | 8 |
 | ESPECIES CENTURION | 8 |
 | HADIBELL | 8 |
 | MULTIMAX | 8 |
 | SOL PAMPEANO | 8 |
+| TUTTI | 8 |
 | CAYFAR | 7 |
 | DULXELITOS | 7 |
 | ATB | 6 |
 | MAPSA | 6 |
 | BONAVITA | 5 |
+| CELUSAL | 5 |
 | EL POCILLO | 5 |
 | ELEGANTE | 5 |
 | FELPITA | 5 |
@@ -43,6 +41,7 @@ Productos sin foto: **542**
 | PURIC AIR | 5 |
 | SAMOS | 5 |
 | UPPER CROCK | 5 |
+| CHACABUCO | 4 |
 | CHOCOLART | 4 |
 | ENTRENUTS | 4 |
 | GUADIX | 4 |
@@ -61,6 +60,7 @@ Productos sin foto: **542**
 | CIF | 2 |
 | COLOSAL | 2 |
 | CONDOR | 2 |
+| DELUXE | 2 |
 | DOMINANTE | 2 |
 | DOÑA PACHA | 2 |
 | EL SOL DE BELLA VISTA | 2 |

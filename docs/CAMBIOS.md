@@ -436,3 +436,7 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - Florida: industrialaportena.com.ar (misma empresa). Faltan: bañadera 35 L, cesto para ropa, maceta teja 24, jardinera 45 y cuadrada 35 (fotos muy chicas).
 - X-5 (y pastillas para inodoro Jardín): isaenz.com.ar. Falta el insecticida doble acción (no figura con ese nombre). Las lavandinas usan la foto de la línea (varias presentaciones juntas).
 - Campo Austral y Don Alejandro: sus sitios no publican fotos de productos.
+
+## v2.47 — Fotos de supermercados online: Deluxe (8), Chacabuco (5), Celusal (5), Biba (1)
+- Marcas sin sitio oficial con fotos: se tomaron de Jumbo, Carrefour y Más Online (fotos de 1000 px).
+- No disponibles (los supermercados muestran "imagen no disponible"): Orieta (dulces de batata y membrillo), Hadibell, Celusal salero 100 g y light 500 g. Biba almendras y quinoa: la foto trae un cartel pegado al costado.
