@@ -2,25 +2,21 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **640**
+Productos sin foto: **568**
 
 | Marca | Productos sin foto |
 |---|---|
 | CUMANA | 52 |
-| ALICANTE | 46 |
 | LA PORTEÑA | 39 |
 | LHERITIER | 29 |
 | OTROS PRODUCTOS | 27 |
 | OLIVARES DEL CESAR | 19 |
 | GIGANTE | 17 |
 | FLORIDA | 11 |
-| RAVANA | 11 |
 | X-5 | 11 |
 | BORA | 10 |
 | CELUSAL | 10 |
 | DELUXE | 10 |
-| DON MARCOS | 10 |
-| EL SOL DE BELLA VISTA | 10 |
 | TOSTEX | 10 |
 | CHACABUCO | 9 |
 | INYSA | 9 |
@@ -55,6 +51,7 @@ Productos sin foto: **640**
 | HAS | 4 |
 | INALPA | 4 |
 | MAFALDA | 4 |
+| ALICANTE | 3 |
 | CANALE | 3 |
 | DOÑA PUPA | 3 |
 | MASTER CROCK | 3 |
@@ -68,6 +65,7 @@ Productos sin foto: **640**
 | CONDOR | 2 |
 | DOMINANTE | 2 |
 | DOÑA PACHA | 2 |
+| EL SOL DE BELLA VISTA | 2 |
 | ENCUENTRO | 2 |
 | HUCAL | 2 |
 | I LOVE BICARBONATO | 2 |

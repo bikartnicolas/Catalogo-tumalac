@@ -423,3 +423,10 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - La Toscana: no tiene sitio propio con fotos; se usaron Carrefour, Jumbo y Más Online. Faltan: aceituna verde frasco 200 g (la única foto es de una bandeja) y aceite con albahaca (la foto trae un cartel pegado).
 - Menoyo (menoyo.com): aceite sabor manteca en aerosol. Los vinagres de 500 ml y 1 L no figuran (el sitio muestra 250 ml y 5 L, y no se sabe si son de alcohol o de vino).
 - Olivares del César: casi todas las fotos del sitio son grupales y con fondo gris; solo se usó la de morrones 800 g.
+
+## v2.45 — Fotos Alicante (43), Ravana (11), El Sol de Bella Vista (8), Don Marcos (10)
+- Alicante: alicante.com.ar (tienda oficial; 43 de 46). Faltan: bolsa carne al pimentón, caldo de puerro, condimento para pescado.
+- Ravana: ravana.com.ar (11 de 11).
+- El Sol de Bella Vista: elsoldebellavista.com. Faltan: ñoquis 500 g (el sitio solo tiene el "super pack" de 1 kg) y ravioles pollo y verdeo (el sitio tiene "pollo y verdura").
+- Don Marcos: donmarcos.com.ar (10 de 10; el arroz 1 kg y 500 g comparten foto, que muestra ambos).
+- Don Alejandro (fadelsa.com.ar): el sitio no publica fotos de productos.
