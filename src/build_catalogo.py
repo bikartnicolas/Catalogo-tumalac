@@ -48,24 +48,22 @@ def es_cortada(p):
 
 # ── Marco de página ─────────────────────────────────────────────────────
 def marco(c):
-    ins, grosor = 13, 5
+    """Marco: línea verde azulado redondeada + filete carbón + rombos en las esquinas (eco de las facetas del logo)."""
+    ins, r = 14, 12
     c.setFillColor(white); c.rect(0, 0, W, H, stroke=0, fill=1)
-    # banda verde azulado
-    c.setStrokeColor(TEAL); c.setLineWidth(grosor)
-    c.roundRect(ins, ins, W - 2 * ins, H - 2 * ins, 9, stroke=1, fill=0)
-    # filete interior carbón
-    c.setStrokeColor(CARBON); c.setLineWidth(0.9)
-    i2 = ins + 6.5
-    c.roundRect(i2, i2, W - 2 * i2, H - 2 * i2, 5, stroke=1, fill=0)
-    # esquinas carbón sobre la banda (guiño al logo bicolor)
-    c.setStrokeColor(CARBON); c.setLineWidth(grosor); c.setLineCap(1)
-    L = 34
-    for (x, y, dx, dy) in [(ins, ins, 1, 1), (W - ins, ins, -1, 1),
-                           (ins, H - ins, 1, -1), (W - ins, H - ins, -1, -1)]:
-        p = c.beginPath(); p.moveTo(x + dx * L, y); p.lineTo(x + dx * 9, y)
-        p.curveTo(x + dx * 2.5, y, x, y + dy * 2.5, x, y + dy * 9); p.lineTo(x, y + dy * L)
-        c.drawPath(p, stroke=1, fill=0)
-    c.setLineCap(0)
+    c.setStrokeColor(TEAL); c.setLineWidth(2.6)
+    c.roundRect(ins, ins, W - 2 * ins, H - 2 * ins, r, stroke=1, fill=0)
+    c.setStrokeColor(CARBON); c.setLineWidth(0.6)
+    c.roundRect(ins + 6, ins + 6, W - 2 * ins - 12, H - 2 * ins - 12, r - 5, stroke=1, fill=0)
+    off = r * (1 - 0.7071)
+    for (x, y) in [(ins + off, ins + off), (W - ins - off, ins + off), (ins + off, H - ins - off), (W - ins - off, H - ins - off)]:
+        d = 7.5
+        p = c.beginPath(); p.moveTo(x, y + d); p.lineTo(x + d, y); p.lineTo(x, y - d); p.lineTo(x - d, y); p.close()
+        c.setFillColor(CARBON); c.setStrokeColor(white); c.setLineWidth(1.6)
+        c.drawPath(p, stroke=1, fill=1)
+        d2 = 3
+        p = c.beginPath(); p.moveTo(x, y + d2); p.lineTo(x + d2, y); p.lineTo(x, y - d2); p.lineTo(x - d2, y); p.close()
+        c.setFillColor(TEAL); c.drawPath(p, stroke=0, fill=1)
 
 def texto_envuelto(c, txt, font, size, ancho, max_lineas):
     palabras, lineas, cur = txt.split(), [], ''
@@ -118,12 +116,16 @@ def icono_mail(c, cx, cy, r):
     p = c.beginPath(); p.moveTo(cx - w / 2, cy + h / 2); p.lineTo(cx, cy - h * 0.05); p.lineTo(cx + w / 2, cy + h / 2)
     c.drawPath(p, stroke=1, fill=0)
 
-def dato(c, x, y, ico, rotulo, valor, fuente='Inter-SemiBold', tam=10.5):
-    ico(c, x + 11, y + 4, 11)
-    c.setFillColor(TEAL_DARK); c.setFont('Inter-SemiBold', 6.8)
-    c.drawString(x + 30, y + 10, rotulo)
+def columna(c, cx, ico, rotulo, lineas, tam=9.5, fuente='Inter-SemiBold'):
+    ico(c, cx, 160, 12)
+    c.setFillColor(TEAL_DARK); c.setFont('Inter-Bold', 7)
+    c.drawCentredString(cx, 134, rotulo)
     c.setFillColor(CARBON); c.setFont(fuente, tam)
-    c.drawString(x + 30, y - 4, valor)
+    for i, t in enumerate(lineas):
+        sz = tam
+        while pdfmetrics.stringWidth(t, fuente, sz) > 106: sz -= 0.2
+        c.setFont(fuente, sz)
+        c.drawCentredString(cx, 119 - i * 13, t)
 
 def portada(c):
     marco(c)
@@ -141,22 +143,20 @@ def portada(c):
     c.line(W / 2 - 60, y - 42, W / 2 + 60, y - 42)
     c.setFillColor(CARBON); c.setFont('Inter-Medium', 10.5)
     c.drawCentredString(W / 2, y - 63, 'Venta mayorista y minorista')
-    # contacto: caja fina con borde negro (mismo lenguaje que las tarjetas)
-    bw, bh = 440, 118; bx, by = (W - bw) / 2, 78
-    c.setFillColor(white); c.setStrokeColor(black); c.setLineWidth(0.9)
-    c.roundRect(bx, by, bw, bh, 9, stroke=1, fill=1)
-    c.setFillColor(white); c.rect(bx + 16, by + bh - 6, 58, 12, stroke=0, fill=1)
-    c.setFillColor(CARBON); c.setFont('Inter-Bold', 8)
-    c.drawCentredString(bx + 45, by + bh - 3, 'CONTACTO')
-    xl, xr = bx + 22, bx + bw / 2 + 8
-    dato(c, xl, by + 78, icono_whatsapp, 'WHATSAPP', '2284 716374')
-    dato(c, xl, by + 46, icono_whatsapp, 'WHATSAPP', '2284 740640')
-    dato(c, xr, by + 78, icono_mail, 'E-MAIL', 'admtumalac@gmail.com', tam=10)
-    dato(c, xr, by + 46, icono_instagram, 'INSTAGRAM', '@tumalacdistribuidora', tam=10)
-    c.setStrokeColor(HexColor('#D9DCDD')); c.setLineWidth(0.6)
-    c.line(bx + 22, by + 31, bx + bw - 22, by + 31)
-    c.setFillColor(GREY); c.setFont('Inter-Medium', 8.5)
-    c.drawCentredString(W / 2, by + 12, 'Av. Pellegrini 4900  ·  Olavarría, Buenos Aires, Argentina')
+    # contacto: franja limpia de 4 columnas
+    c.setStrokeColor(HexColor('#D9DCDD')); c.setLineWidth(0.7)
+    c.line(62, 205, W / 2 - 38, 205); c.line(W / 2 + 38, 205, W - 62, 205)
+    c.setFillColor(CARBON); c.setFont('Inter-Bold', 8.5)
+    c.drawCentredString(W / 2, 202, 'CONTACTO')
+    ancho = (W - 124) / 4
+    xs = [62 + ancho * (i + 0.5) for i in range(4)]
+    columna(c, xs[0], icono_whatsapp, 'WHATSAPP', ['2284 716374', '2284 740640'], tam=10.5, fuente='Inter-Bold')
+    columna(c, xs[1], icono_mail, 'E-MAIL', ['admtumalac@gmail.com'])
+    columna(c, xs[2], icono_instagram, 'INSTAGRAM', ['@tumalacdistribuidora'])
+    columna(c, xs[3], icono_pin, 'DIRECCIÓN', ['Av. Pellegrini 4900', 'Olavarría, Bs. As.', 'Argentina'])
+    c.setStrokeColor(HexColor('#D9DCDD')); c.setLineWidth(0.5)
+    for i in (1, 2, 3):
+        c.line(62 + ancho * i, 90, 62 + ancho * i, 178)
     c.showPage()
 
 # ── Página de productos ─────────────────────────────────────────────────

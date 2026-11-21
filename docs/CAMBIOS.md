@@ -2,6 +2,24 @@
 
 > **Regla del proyecto:** todo cambio (diseño, datos, imágenes, scripts) se anota acá y en el `.md` que corresponda (`DISENO.md`, `MARCA_Y_LOGO.md`, `MEJORAS.md`, `IMAGENES_A_REVISAR.md`).
 
+## v2.8 — Noviembre 2026 (nuevo borde de hoja y contacto)
+
+**Pedido:** mejorar el diseño de los bordes de la hoja; rediseñar los contactos.
+
+**Hecho — borde (todas las páginas)**
+- Marco anterior (banda gruesa + esquinas carbón) reemplazado por: línea verde azulado redondeada de 2,6 pt + filete carbón de 0,6 pt a 6 pt de distancia.
+- Rombos en las 4 esquinas (carbón con núcleo verde azulado): eco de las facetas del logo.
+- Más liviano: gana espacio visual para las tarjetas.
+- Se probaron triángulos de esquina bicolor y se descartaron (aspecto tosco).
+
+**Hecho — contacto (portada)**
+- Caja con borde negro reemplazada por una franja limpia de 4 columnas, sin recuadro: WhatsApp (2 números) · E-mail · Instagram · Dirección.
+- Cada columna: ícono circular verde azulado, rótulo en mayúsculas y datos centrados; separadores verticales grises finos.
+- Encabezado "CONTACTO" centrado entre dos líneas finas.
+- E-mail e Instagram en una sola línea (ajuste automático de tamaño).
+- Dirección abreviada en la franja: "Av. Pellegrini 4900 · Olavarría, Bs. As. · Argentina".
+- Capturas: `docs/capturas/portada_v2.8.png`, `docs/capturas/pagina2_v2.8.png`.
+
 ## v2.7 — Noviembre 2026 (contacto rediseñado)
 
 **Pedido:** quitar "Nuestros rubros"; agregar 2.º WhatsApp y mail; mejorar el diseño del contacto; quitar "Comprando por cantidad, hacemos el mejor precio".
