@@ -29,3 +29,8 @@
 
 ## Placeholder de imagen
 - Se usa cuando la foto viene cortada de origen: caja gris `#F3F5F5` con borde `#D9DCDD`, acento verde azulado y el texto "IMAGEN / NO DISPONIBLE" (Inter SemiBold 7,5, gris). Mantiene nombre y código.
+
+## Requisito de uso: impresión en papel fotográfico
+- El catálogo se imprime en físico, en papel fotográfico (dato de Nico). Aplica a todas las mejoras futuras.
+- Consecuencias: (1) navegación impresa (índice, pestañas de letra), no marcadores digitales; (2) calidad de foto en impresión (las fotos de origen miden ~225 px: revisar nitidez a 300 ppp); (3) márgenes de seguridad y sangrado, y margen extra del lado del encuadernado; (4) texto mínimo legible (≥ 7 pt); (5) costo por hoja: una marca por hoja deja hojas casi vacías en papel caro; (6) un solo lado impreso, así que quitar una marca = sacar su hoja sin afectar otras.
+- Datos a confirmar: tamaño de papel, encuadernado (carpeta, anillado, espiral) y quién imprime.
