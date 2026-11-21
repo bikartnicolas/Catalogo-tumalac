@@ -257,3 +257,9 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - Captura: `docs/capturas/pagina2_v2.18.png`.
 - Pendiente: el Excel trae descripciones algo distintas y más completas (ej. nombres truncados). No se reemplazaron; falta decisión.
 - Observación: algunas marcas del Excel parecen dudosas (ej. cód. 142 QUESO CREMOSO CREMAC → marca "SOBRERO"). Revisar en el Excel.
+
+## v2.19 — Se quita la cantidad por bulto
+- Pedido de Nico: "(24U X 180GR)" → la cantidad del bulto no hace falta.
+- Regla: `(NU X contenido)` se muestra solo como `contenido` (ej. 180GR, 290GR). Aplica a 564 productos.
+- No se toca: "X 108U", "X 500GR", "X 8K" (sin paréntesis; no son cantidad de bulto por regla).
+- Captura: `docs/capturas/pagina2_v2.19.png`.

@@ -242,6 +242,8 @@ def tarjeta(c, x, y, p):
     k = next((i for i, t in enumerate(toks) if i > 0 and (t.upper() == 'X' or _re.search(r'\d', t))), len(toks))
     princ, pres = ' '.join(toks[:k]), ' '.join(toks[k:])
     marca = (p.get('marca') or '').strip()
+    # quitar la cantidad por bulto: "(24U X 180GR)" -> "180GR"
+    pres = _re.sub(r'\(\s*\d+\s*(?:U|UN|UNID)?\.?\s*X\s*([^)]+?)\s*\)', r'\1', pres, flags=_re.I)
     if marca:
         for campo in ('pres', 'princ'):
             v = pres if campo == 'pres' else princ
