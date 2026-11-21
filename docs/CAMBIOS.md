@@ -290,3 +290,16 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - Marca quitada: **BOLICROK** (24 productos, escrita también "BOLICROCK" en algunos nombres). Se excluye con `data/marcas_excluidas.json` (lista de marcas); para quitar o volver a poner una marca se edita esa lista y se regenera. Páginas actuales: 191.
 - Limitación: las marcas de 1–3 productos dejan la hoja casi vacía.
 - Captura: `docs/capturas/una_marca_por_hoja_v2.22.png`.
+
+## v2.23 — Tarjeta de producto rediseñada
+- Panel de imagen arriba (67 % del alto), texto alineado a la izquierda, pie con línea fina y código ("CÓD. 730" con el número en negrita).
+- Borde negro fino (0,8 pt), esquinas suaves (5 pt), pequeño acento verde azulado entre imagen y nombre.
+- Placeholder nuevo: ícono de foto gris claro + "IMAGEN NO DISPONIBLE" (sin recuadro interior).
+- Fondo del panel blanco, para que las fotos con fondo blanco no marquen un rectángulo.
+- Captura: `docs/capturas/tarjetas_v2.23_pagina8.png`.
+
+## v2.24 — Etiqueta (encabezado) de marca rediseñada
+- Reemplaza la barra carbón por un encabezado limpio: acento vertical verde azulado, **nombre de la marca en Inter Bold 16 pt** (carbón), cantidad de productos a la derecha en gris, línea carbón fina debajo.
+- Hojas siguientes de la misma marca: etiqueta verde azulada "CONTINUACIÓN" junto al nombre.
+- Encabezado más bajo (24 pt) y área útil +4 pt: **entran 4 filas por hoja** (antes se estaban armando hojas de 3 filas). Páginas: 191 → 169.
+- Captura: `docs/capturas/etiquetas_marca_v2.24.png`.

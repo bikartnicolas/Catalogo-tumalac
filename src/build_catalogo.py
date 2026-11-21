@@ -182,7 +182,7 @@ CARD_W = (W - 2 * M - GAP * (COLS - 1)) / COLS
 TOP = H - 116                # base de la cabecera
 BOT = 62
 CARD_H = (TOP - BOT - GAP * (ROWS - 1)) / ROWS
-BAND_H, TOP_PAG = 20, H - 86
+BAND_H, TOP_PAG = 24, H - 82
 BOT_ALTO = TOP_PAG - BOT          # banda por marca y tope del área de contenido
 SIN_MARCA = 'OTROS PRODUCTOS'
 
@@ -210,7 +210,9 @@ def armar_paginas():
     Si una marca no entra en una hoja, sigue en la siguiente con '· continuación'.
     Devuelve páginas = lista de (marca, filas); fila = [(marca, etiqueta, productos)]."""
     grupos, nombres = _agrupar()
-    por_hoja = int((BOT_ALTO - BAND_H - GAP) // (CARD_H + GAP))
+    por_hoja = int((BOT_ALTO - BAND_H) // (CARD_H + GAP))
+    global CUENTA
+    CUENTA = {m: len(v) for m, v in grupos.items()}
     pags = []
     for m in nombres:
         prods = grupos[m]
@@ -221,6 +223,7 @@ def armar_paginas():
             pags.append((m, [[(m, etiqueta if i == 0 else None, ch)] for i, ch in enumerate(bloque)]))
     return pags
 
+CUENTA = {}
 PAGINAS = armar_paginas()
 TOTAL = len(PAGINAS) + 1   # incluye portada
 
@@ -233,17 +236,26 @@ def cabecera(c, seccion):
     c.setFillColor(GREY); c.setFont('Inter', 8)
     c.drawRightString(W - M, H - M - 27, 'Productos sin precios')
 
-def banda(c, y_top, texto, x, ancho):
-    bh = 20
-    by = y_top - bh
-    c.setFillColor(CARBON); c.setStrokeColor(black); c.setLineWidth(0.9)
-    c.roundRect(x, by, ancho, bh, 5, stroke=1, fill=1)
-    c.setFillColor(TEAL); c.roundRect(x, by, 7, bh, 3, stroke=0, fill=1)
-    c.setFillColor(white)
-    tam = 9
-    while pdfmetrics.stringWidth(texto, 'Inter-SemiBold', tam) > ancho - 22 and tam > 6: tam -= 0.25
-    c.setFont('Inter-SemiBold', tam)
-    c.drawString(x + 15, by + 6.5, texto)
+def banda(c, y_top, marca, cont=False):
+    """Encabezado de marca: acento vertical verde azulado, nombre grande en carbón,
+    cantidad de productos a la derecha y línea fina inferior."""
+    x0, x1 = M, W - M
+    by = y_top - BAND_H
+    c.setFillColor(TEAL); c.roundRect(x0, by + 5, 4.5, BAND_H - 8, 2, stroke=0, fill=1)
+    tam = 16
+    nombre = marca.upper()
+    while pdfmetrics.stringWidth(nombre, 'Inter-Bold', tam) > (x1 - x0) * 0.62 and tam > 9: tam -= 0.5
+    c.setFillColor(CARBON); c.setFont('Inter-Bold', tam)
+    c.drawString(x0 + 12, by + 7, nombre)
+    xw = x0 + 12 + pdfmetrics.stringWidth(nombre, 'Inter-Bold', tam)
+    if cont:
+        c.setFillColor(TEAL_DARK); c.setFont('Inter-SemiBold', 8)
+        c.drawString(xw + 8, by + 7.5, 'CONTINUACIÓN')
+    n = CUENTA.get(marca, 0)
+    if n and marca != SIN_MARCA:
+        c.setFillColor(GREY); c.setFont('Inter-Medium', 8)
+        c.drawRightString(x1, by + 7.5, f'{n} producto' + ('' if n == 1 else 's'))
+    c.setStrokeColor(CARBON); c.setLineWidth(1.1); c.line(x0, by, x1, by)
 
 def pie(c, n):
     c.setStrokeColor(TEAL); c.setLineWidth(0.8)
@@ -253,31 +265,42 @@ def pie(c, n):
     c.setFillColor(CARBON); c.setFont('Inter-SemiBold', 8)
     c.drawRightString(W - M, 34, n)
 
+PANEL = white
+LINEA = HexColor('#E2E5E5')
+
 def placeholder(c, x, y, w, h):
-    c.setFillColor(HexColor('#F3F5F5')); c.setStrokeColor(HexColor('#D9DCDD')); c.setLineWidth(0.6)
-    c.roundRect(x + 6, y + 4, w - 12, h - 8, 5, stroke=1, fill=1)
     cx, cy = x + w / 2, y + h / 2
-    c.setFillColor(TEAL); c.roundRect(cx - 14, cy + 4, 28, 3, 1.5, stroke=0, fill=1)
-    c.setFillColor(GREY); c.setFont('Inter-SemiBold', 7.5)
-    c.drawCentredString(cx, cy - 10, 'IMAGEN')
-    c.drawCentredString(cx, cy - 20, 'NO DISPONIBLE')
+    c.setStrokeColor(HexColor('#B9BEC0')); c.setLineWidth(1)
+    c.roundRect(cx - 12, cy - 6, 24, 18, 2, stroke=1, fill=0)          # icono de foto
+    c.circle(cx - 4, cy + 4, 2, stroke=1, fill=0)
+    c.line(cx - 12, cy - 2, cx - 5, cy - 0.5); c.line(cx - 5, cy - 0.5, cx + 1, cy + 3); c.line(cx + 1, cy + 3, cx + 12, cy - 4)
+    c.setFillColor(HexColor('#9AA0A3')); c.setFont('Inter-Medium', 6.8)
+    c.drawCentredString(cx, cy - 17, 'IMAGEN NO DISPONIBLE')
 
 def tarjeta(c, x, y, p):
-    # y = base de la tarjeta
-    c.setFillColor(white); c.setStrokeColor(black); c.setLineWidth(0.9)
-    c.roundRect(x, y, CARD_W, CARD_H, 6, stroke=1, fill=1)
-    # zona de imagen (se ajusta sin deformar: "contain")
-    pad = 8
-    img_h = CARD_H * 0.67
-    bx, bw = x + pad, CARD_W - 2 * pad
-    by = y + CARD_H - pad - img_h
+    # y = base de la tarjeta. Diseño: panel de imagen gris muy claro arriba, texto alineado a la izquierda,
+    # pie con código. Borde negro fino.
+    R, pad = 5, 9
+    c.setFillColor(white); c.setStrokeColor(black); c.setLineWidth(0.8)
+    c.roundRect(x, y, CARD_W, CARD_H, R, stroke=0, fill=1)
+    ph = CARD_H * 0.67                                  # alto del panel de imagen
+    py_ = y + CARD_H - ph
+    c.saveState()
+    pth = c.beginPath(); pth.roundRect(x, y, CARD_W, CARD_H, R); c.clipPath(pth, stroke=0, fill=0)
+    c.setFillColor(PANEL); c.rect(x, py_, CARD_W, ph, stroke=0, fill=1)
+    c.restoreState()
+    ip = 7
+    bx, bw, by, bh = x + ip, CARD_W - 2 * ip, py_ + ip, ph - 2 * ip
     if es_cortada(p):
-        placeholder(c, bx, by, bw, img_h)
+        placeholder(c, x, py_, CARD_W, ph)
     else:
-      iw, ih = p['img_ancho'], p['img_alto']
-      esc = min(bw / iw, img_h / ih)
-      dw, dh = iw * esc, ih * esc
-      c.drawImage(str(ROOT / p['imagen_limpia']), bx + (bw - dw) / 2, by + (img_h - dh) / 2, dw, dh)
+        iw, ih = p['img_ancho'], p['img_alto']
+        esc = min(bw / iw, bh / ih)
+        dw, dh = iw * esc, ih * esc
+        c.drawImage(str(ROOT / p['imagen_limpia']), bx + (bw - dw) / 2, by + (bh - dh) / 2, dw, dh)
+    c.setStrokeColor(LINEA); c.setLineWidth(0.5); c.line(x, py_, x + CARD_W, py_)
+    # acento verde azulado sobre el panel
+    c.setFillColor(TEAL); c.rect(x + pad, py_ - 0.2, 16, 1.6, stroke=0, fill=1)
     # nombre (principal) + presentación (gris, línea aparte)
     import re as _re
     toks = p['nombre'].split()
@@ -296,19 +319,27 @@ def tarjeta(c, x, y, p):
                 break
     size, lead = 8.6, 10
     lineas = texto_envuelto(c, princ, 'Inter-Bold', size, CARD_W - 2 * pad, 2)
-    ty = by - 12
+    ty = py_ - 13
     c.setFillColor(CARBON); c.setFont('Inter-Bold', size)
     for i, l in enumerate(lineas):
-        c.drawCentredString(x + CARD_W / 2, ty - i * lead, l)
+        c.drawString(x + pad, ty - i * lead, l)
     if pres:
-        pl = texto_envuelto(c, pres, 'Inter', 7.8, CARD_W - 2 * pad, 1)[0]
-        c.setFillColor(GREY); c.setFont('Inter', 7.8)
-        c.drawCentredString(x + CARD_W / 2, ty - len(lineas) * lead + 0.5, pl)
-    # código discreto en la esquina inferior derecha
+        pl = texto_envuelto(c, pres, 'Inter', 7.6, CARD_W - 2 * pad, 1)[0]
+        c.setFillColor(GREY); c.setFont('Inter', 7.6)
+        c.drawString(x + pad, ty - len(lineas) * lead + 0.5, pl)
+    # pie: línea fina + código
+    c.setStrokeColor(LINEA); c.setLineWidth(0.5); c.line(x + pad, y + 17, x + CARD_W - pad, y + 17)
     cod = p['codigo']
-    txt = cod if cod.upper().startswith('NUEVO') else f'Cód. {cod}'
-    c.setFillColor(GREY); c.setFont('Inter-Medium', 6.8)
-    c.drawRightString(x + CARD_W - pad, y + 6, txt)
+    c.setFillColor(GREY); c.setFont('Inter-Medium', 6.3)
+    if cod.upper().startswith('NUEVO'):
+        c.setFillColor(TEAL_DARK); c.setFont('Inter-Bold', 6.8); c.drawString(x + pad, y + 6.2, 'NUEVO INGRESO')
+    else:
+        c.drawString(x + pad, y + 6.2, 'CÓD.')
+        c.setFillColor(CARBON); c.setFont('Inter-Bold', 7.6)
+        c.drawString(x + pad + 19, y + 6, cod)
+    # borde negro final por encima del panel
+    c.setStrokeColor(black); c.setLineWidth(0.8)
+    c.roundRect(x, y, CARD_W, CARD_H, R, stroke=1, fill=0)
 
 def main():
     OUT.parent.mkdir(exist_ok=True)
@@ -322,11 +353,8 @@ def main():
         y = TOP_PAG
         for fila in filas:
             if any(e for _, e, _ in fila):
-                col = 0
-                for _, e, ch in fila:
-                    if e:
-                        banda(c, y, e, M + col * (CARD_W + GAP), len(ch) * CARD_W + (len(ch) - 1) * GAP)
-                    col += len(ch)
+                for m_, e, ch in fila:
+                    if e: banda(c, y, m_, 'continuación' in e)
                 y -= BAND_H + GAP
             col = 0
             for _, _, ch in fila:
