@@ -182,12 +182,15 @@ CARD_W = (W - 2 * M - GAP * (COLS - 1)) / COLS
 TOP = H - 116                # base de la cabecera
 BOT = 62
 CARD_H = (TOP - BOT - GAP * (ROWS - 1)) / ROWS
-BAND_H, TOP_PAG = 20, H - 86          # banda por marca y tope del área de contenido
+BAND_H, TOP_PAG = 20, H - 86
+BOT_ALTO = TOP_PAG - BOT          # banda por marca y tope del área de contenido
 SIN_MARCA = 'OTROS PRODUCTOS'
 
 def _agrupar():
     grupos, vistos = {}, set()
+    excl = {m.upper() for m in json.loads((ROOT / 'data/marcas_excluidas.json').read_text(encoding='utf-8'))}
     for p in datos:
+        if (p.get('marca') or '').strip().upper() in excl: continue   # marca discontinuada
         k = (p['codigo'], p['nombre'])
         if not p['codigo'].upper().startswith('NUEVO'):
             if k in vistos: continue          # repetido en el catálogo original
@@ -202,42 +205,24 @@ def _agrupar():
     return grupos, nombres
 
 def armar_paginas():
-    """Marcas alfabéticas ('Otros productos' al final). Las puntas de marca (1-2 productos) se juntan
-    en la misma fila con la marca siguiente. Fila = [(marca, etiqueta_o_None, productos)].
-    Devuelve páginas = lista de filas."""
+    """UNA MARCA POR HOJA (para poder quitar una marca borrando sus hojas).
+    Marcas alfabéticas ('Otros productos' al final). Cada hoja: banda + hasta 4 filas de 3.
+    Si una marca no entra en una hoja, sigue en la siguiente con '· continuación'.
+    Devuelve páginas = lista de (marca, filas); fila = [(marca, etiqueta, productos)]."""
     grupos, nombres = _agrupar()
-    filas, abierta, libre = [], [], COLS
-    def cerrar():
-        nonlocal abierta, libre
-        if abierta: filas.append(abierta)
-        abierta, libre = [], COLS
+    por_hoja = int((BOT_ALTO - BAND_H - GAP) // (CARD_H + GAP))
+    pags = []
     for m in nombres:
         prods = grupos[m]
-        chunks = [prods[i:i + COLS] for i in range(0, len(prods), COLS)]
-        for i, ch in enumerate(chunks):
-            etiqueta = m if i == 0 else None
-            if len(ch) == COLS:
-                cerrar(); filas.append([(m, etiqueta, ch)])
-            else:
-                if libre < len(ch): cerrar()
-                abierta.append((m, etiqueta, ch)); libre -= len(ch)
-                if libre == 0: cerrar()
-    cerrar()
-    pags, cur, y = [], [], TOP_PAG
-    for fila in filas:
-        h = CARD_H + (BAND_H + GAP if any(e for _, e, _ in fila) else 0)
-        if cur and y - h < BOT - 0.01:
-            pags.append(cur); cur, y = [], TOP_PAG
-        if not cur and any(e is None for _, e, _ in fila):          # continuación de marca en hoja nueva
-            fila = [(m, e or (m + '  ·  continuación'), ch) for m, e, ch in fila if True]
-            fila = [(m, e, ch) if i == 0 or e != m + '  ·  continuación' else (m, None, ch) for i, (m, e, ch) in enumerate(fila)]
-            h = CARD_H + BAND_H + GAP
-        cur.append(fila); y -= h + GAP
-    if cur: pags.append(cur)
+        filas = [prods[i:i + COLS] for i in range(0, len(prods), COLS)]
+        for k in range(0, len(filas), por_hoja):
+            bloque = filas[k:k + por_hoja]
+            etiqueta = m if k == 0 else m + '  ·  continuación'
+            pags.append((m, [[(m, etiqueta if i == 0 else None, ch)] for i, ch in enumerate(bloque)]))
     return pags
 
 PAGINAS = armar_paginas()
-TOTAL = len(PAGINAS) + 1
+TOTAL = len(PAGINAS) + 1   # incluye portada
 
 
 def cabecera(c, seccion):
@@ -266,7 +251,7 @@ def pie(c, n):
     c.setFillColor(GREY); c.setFont('Inter', 7.5)
     c.drawString(M, 34, 'TUMALAC DISTRIBUIDORA  ·  Instagram @tumalacdistribuidora')
     c.setFillColor(CARBON); c.setFont('Inter-SemiBold', 8)
-    c.drawRightString(W - M, 34, f'{n} / {TOTAL}')
+    c.drawRightString(W - M, 34, n)
 
 def placeholder(c, x, y, w, h):
     c.setFillColor(HexColor('#F3F5F5')); c.setStrokeColor(HexColor('#D9DCDD')); c.setLineWidth(0.6)
@@ -331,7 +316,7 @@ def main():
     c.setTitle('Catálogo comercial TUMALAC'); c.setAuthor('TUMALAC Distribuidora')
     c.setSubject('Catálogo de productos sin precios · Noviembre 2026')
     portada(c)
-    for n, filas in enumerate(PAGINAS, start=2):
+    for marca_pag, filas in PAGINAS:
         marco(c)
         cabecera(c, '')
         y = TOP_PAG
@@ -348,7 +333,7 @@ def main():
                 for p in ch:
                     tarjeta(c, M + col * (CARD_W + GAP), y - CARD_H, p); col += 1
             y -= CARD_H + GAP
-        pie(c, n)
+        pie(c, marca_pag)
         c.showPage()
     c.save()
     print('OK', OUT, TOTAL, 'páginas')

@@ -9,3 +9,7 @@ Regla: el catálogo se arma solo desde `data/productos.json`. Marcas en orden al
 4. Regenerar: `python3 src/build_catalogo.py`.
 5. Si se actualiza el Excel de precios: reemplazar `data/fuentes/plantillaPreciosCompleta.xlsx` y correr `python3 src/aplicar_marcas.py`.
 6. Sin foto: el producto sale con el recuadro "IMAGEN NO DISPONIBLE".
+
+## Quitar una marca (discontinuada)
+- Agregar su nombre (como figura en `marca`) a `data/marcas_excluidas.json` y regenerar. Para volver a ponerla, sacarla de la lista.
+- Si se prefiere editar el PDF ya generado, alcanza con borrar las hojas de la marca (el pie no tiene numeración, no se desordena nada).

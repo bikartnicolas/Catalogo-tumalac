@@ -282,3 +282,11 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 5. Estructura pensada para agregar marcas: ver `docs/AGREGAR_MARCAS.md`.
 6. Captura: `docs/capturas/compacto_v2.21_paginas2-4.png`.
 - Revisión de fotos: ver `docs/IMAGENES_A_REVISAR.md` (hallazgo: la mayoría de las fotos del original vienen cortadas de origen).
+
+## v2.22 — Una marca por hoja + marca discontinuada
+- Pedido de Nico: una marca por hoja, para poder quitar una marca borrando solo sus hojas.
+- Cada marca arranca en hoja propia. Si no entra (más de 12 productos), sigue en la hoja siguiente con "· continuación". Páginas: 104 → 194.
+- El pie ya no lleva número de página (al quitar una hoja se corrompería la numeración); ahora muestra el nombre de la marca de esa hoja.
+- Marca quitada: **BOLICROK** (24 productos, escrita también "BOLICROCK" en algunos nombres). Se excluye con `data/marcas_excluidas.json` (lista de marcas); para quitar o volver a poner una marca se edita esa lista y se regenera. Páginas actuales: 191.
+- Limitación: las marcas de 1–3 productos dejan la hoja casi vacía.
+- Captura: `docs/capturas/una_marca_por_hoja_v2.22.png`.
