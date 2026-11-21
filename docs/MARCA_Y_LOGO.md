@@ -27,4 +27,4 @@ Archivos en `assets/logo/`:
 - Mantener aire alrededor del logo (mínimo la altura de la "T").
 - Siempre sobre fondo blanco; no deformar ni recolorear.
 - En cabecera: alto ≈ 40 pt. En portada: ancho ≈ 380 pt.
-- Datos de contacto: WhatsApp **2284 716374** · Olavarría · Distribución regional.
+- Datos de contacto: WhatsApp **2284 716374** · Av. Pellegrini 4900, Olavarría, Buenos Aires, Argentina · Instagram **@tumalacdistribuidora** (https://www.instagram.com/tumalacdistribuidora/).

@@ -2,6 +2,15 @@
 
 > **Regla del proyecto:** todo cambio (diseño, datos, imágenes, scripts) se anota acá y en el `.md` que corresponda (`DISENO.md`, `MARCA_Y_LOGO.md`, `MEJORAS.md`, `IMAGENES_A_REVISAR.md`).
 
+## v2.4 — Noviembre 2026 (Instagram en portada)
+
+**Dato recibido:** Instagram de la empresa: https://www.instagram.com/tumalacdistribuidora/
+
+**Hecho**
+- Fila nueva en el bloque de contacto: ícono Instagram + `@tumalacdistribuidora` ("SEGUINOS EN INSTAGRAM").
+- Bloque de contacto ahora con 3 filas: WhatsApp · Dirección · Instagram.
+- Captura: `docs/capturas/portada_v2.4.png`.
+
 ## v2.3 — Noviembre 2026 (rediseño de portada)
 
 **Pedido:** resaltar contacto y dirección, modificar frases.

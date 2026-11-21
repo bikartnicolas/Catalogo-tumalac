@@ -103,6 +103,13 @@ def icono_pin(c, cx, cy, r):
     c.drawPath(p, stroke=0, fill=1)
     c.setFillColor(TEAL); c.circle(cx, cy + r * 0.1, r * 0.2, stroke=0, fill=1)
 
+def icono_instagram(c, cx, cy, r):
+    c.setFillColor(TEAL); c.circle(cx, cy, r, stroke=0, fill=1)
+    c.setStrokeColor(white); c.setLineWidth(1.6)
+    c.roundRect(cx - r * 0.5, cy - r * 0.5, r, r, r * 0.28, stroke=1, fill=0)
+    c.circle(cx, cy, r * 0.24, stroke=1, fill=0)
+    c.setFillColor(white); c.circle(cx + r * 0.3, cy + r * 0.3, r * 0.06, stroke=0, fill=1)
+
 def portada(c):
     marco(c)
     lw = 400; lh = lw * LH / LW
@@ -142,32 +149,41 @@ def portada(c):
         ry -= 27
     # frase comercial
     c.setFillColor(CARBON); c.setFont('Inter-Bold', 12.5)
-    c.drawCentredString(W / 2, 292, 'Comprando por cantidad, hacemos el mejor precio.')
+    c.drawCentredString(W / 2, 306, 'Comprando por cantidad, hacemos el mejor precio.')
     # bloque de contacto destacado
-    bx, bw, bh = 52, W - 104, 170; by = 82
+    bx, bw, bh = 52, W - 104, 206; by = 82
     c.setFillColor(CARBON); c.setStrokeColor(black); c.setLineWidth(1)
     c.roundRect(bx, by, bw, bh, 12, stroke=1, fill=1)
     c.setFillColor(TEAL); c.roundRect(bx, by + bh - 26, bw, 26, 12, stroke=0, fill=1)
     c.rect(bx, by + bh - 26, bw, 12, stroke=0, fill=1)
     c.setFillColor(CARBON); c.setFont('Inter-Bold', 11)
     c.drawCentredString(W / 2, by + bh - 18, 'HACÉ TU PEDIDO')
-    # WhatsApp
-    icono_whatsapp(c, bx + 40, by + 88, 17)
-    c.setFillColor(HexColor('#9FD9D2')); c.setFont('Inter-SemiBold', 8)
-    c.drawString(bx + 66, by + 104, 'WHATSAPP · PEDIDOS Y CONSULTAS')
+    LBL = HexColor('#9FD9D2'); SEP = HexColor('#5A5C5F')
+    # fila 1: WhatsApp
+    icono_whatsapp(c, bx + 40, by + 138, 17)
+    c.setFillColor(LBL); c.setFont('Inter-SemiBold', 8)
+    c.drawString(bx + 66, by + 154, 'WHATSAPP · PEDIDOS Y CONSULTAS')
     c.setFillColor(white); c.setFont('Inter-Bold', 32)
-    c.drawString(bx + 66, by + 74, '2284 716374')
-    c.setStrokeColor(HexColor('#5A5C5F')); c.setLineWidth(0.6)
-    c.line(bx + 24, by + 58, bx + bw - 24, by + 58)
-    # Dirección
-    icono_pin(c, bx + 40, by + 30, 17)
-    c.setFillColor(HexColor('#9FD9D2')); c.setFont('Inter-SemiBold', 8)
-    c.drawString(bx + 66, by + 42, 'NUESTRA DIRECCIÓN')
+    c.drawString(bx + 66, by + 124, '2284 716374')
+    c.setStrokeColor(SEP); c.setLineWidth(0.6)
+    c.line(bx + 24, by + 108, bx + bw - 24, by + 108)
+    # fila 2: dirección
+    icono_pin(c, bx + 40, by + 78, 17)
+    c.setFillColor(LBL); c.setFont('Inter-SemiBold', 8)
+    c.drawString(bx + 66, by + 90, 'NUESTRA DIRECCIÓN')
     c.setFillColor(white); c.setFont('Inter-Bold', 14)
-    c.drawString(bx + 66, by + 22, 'Av. Pellegrini 4900')
+    c.drawString(bx + 66, by + 70, 'Av. Pellegrini 4900')
     c.setFont('Inter', 9.5)
-    c.drawString(bx + 66 + pdfmetrics.stringWidth('Av. Pellegrini 4900', 'Inter-Bold', 14) + 10, by + 22,
+    c.drawString(bx + 66 + pdfmetrics.stringWidth('Av. Pellegrini 4900', 'Inter-Bold', 14) + 10, by + 70,
                  'Olavarría, Buenos Aires, Argentina')
+    c.setStrokeColor(SEP)
+    c.line(bx + 24, by + 54, bx + bw - 24, by + 54)
+    # fila 3: Instagram
+    icono_instagram(c, bx + 40, by + 28, 17)
+    c.setFillColor(LBL); c.setFont('Inter-SemiBold', 8)
+    c.drawString(bx + 66, by + 40, 'SEGUINOS EN INSTAGRAM')
+    c.setFillColor(white); c.setFont('Inter-Bold', 14)
+    c.drawString(bx + 66, by + 20, '@tumalacdistribuidora')
     c.setFillColor(GREY); c.setFont('Inter', 8)
     c.drawCentredString(W / 2, 54, 'Catálogo ilustrado sin precios  ·  Edición Noviembre 2026')
     c.showPage()
