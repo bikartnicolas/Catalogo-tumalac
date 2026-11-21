@@ -2,6 +2,19 @@
 
 > **Regla del proyecto:** todo cambio (diseño, datos, imágenes, scripts) se anota acá y en el `.md` que corresponda (`DISENO.md`, `MARCA_Y_LOGO.md`, `MEJORAS.md`, `IMAGENES_A_REVISAR.md`).
 
+## v2.5 — Noviembre 2026 (portada minimalista)
+
+**Feedback:** la portada v2.3/v2.4 no gustó; debe ser más minimalista. Referencia enviada por el cliente: portada de otra empresa con franjas diagonales redondeadas en esquinas, título enorme y año en color con sombra.
+
+**Hecho**
+- Se adoptó el **estilo** de la referencia (no su marca, colores ni textos): franjas diagonales redondeadas en esquina superior izquierda e inferior derecha, en carbón y verde azulado del logo.
+- Título "CATÁLOGO" gigante (Inter Bold) y "2026" en verde azulado con sombra suave.
+- Frases: "Todo para tu negocio, en un solo lugar" · "Venta mayorista y minorista · Distribución regional".
+- Se eliminó el panel oscuro de contacto y las pastillas de rubros. Contacto en 3 líneas pequeñas abajo a la izquierda (WhatsApp, dirección, Instagram).
+- Logo arriba a la derecha. Se mantiene el marco de página con los colores del logo.
+- No se copió la frase "Más de 15 años…" de la referencia (dato no verificado de TUMALAC).
+- Captura: `docs/capturas/portada_v2.5.png`.
+
 ## v2.4 — Noviembre 2026 (Instagram en portada)
 
 **Dato recibido:** Instagram de la empresa: https://www.instagram.com/tumalacdistribuidora/
