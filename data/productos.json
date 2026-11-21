@@ -13,7 +13,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "SOBRERO"
  },
  {
   "orden": 2,
@@ -26,7 +27,8 @@
   "img_ancho": 284,
   "img_alto": 254,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LACTEOS GAUCHITO"
  },
  {
   "orden": 3,
@@ -39,7 +41,8 @@
   "img_ancho": 328,
   "img_alto": 256,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LACTEOS GAUCHITO"
  },
  {
   "orden": 4,
@@ -54,7 +57,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "ILOLAY"
  },
  {
   "orden": 5,
@@ -69,7 +73,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "SOBRERO"
  },
  {
   "orden": 6,
@@ -85,7 +90,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "MANFREY"
  },
  {
   "orden": 7,
@@ -100,7 +106,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MANFREY"
  },
  {
   "orden": 8,
@@ -115,7 +122,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MANFREY"
  },
  {
   "orden": 9,
@@ -131,7 +139,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "MANFREY"
  },
  {
   "orden": 10,
@@ -146,7 +155,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MANFREY"
  },
  {
   "orden": 11,
@@ -161,7 +171,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MANFREY"
  },
  {
   "orden": 12,
@@ -176,7 +187,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MANFREY"
  },
  {
   "orden": 13,
@@ -191,7 +203,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MANFREY"
  },
  {
   "orden": 14,
@@ -204,7 +217,8 @@
   "img_ancho": 182,
   "img_alto": 284,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "MANFREY"
  },
  {
   "orden": 15,
@@ -219,7 +233,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MANFREY"
  },
  {
   "orden": 16,
@@ -234,7 +249,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MANFREY"
  },
  {
   "orden": 17,
@@ -247,7 +263,8 @@
   "img_ancho": 216,
   "img_alto": 278,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "MANFREY"
  },
  {
   "orden": 18,
@@ -260,7 +277,8 @@
   "img_ancho": 232,
   "img_alto": 256,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "MANFREY"
  },
  {
   "orden": 19,
@@ -275,7 +293,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MANFREY"
  },
  {
   "orden": 20,
@@ -288,7 +307,8 @@
   "img_ancho": 352,
   "img_alto": 280,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "MANFREY"
  },
  {
   "orden": 21,
@@ -303,7 +323,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MANFREY"
  },
  {
   "orden": 22,
@@ -318,7 +339,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MANFREY"
  },
  {
   "orden": 23,
@@ -331,7 +353,8 @@
   "img_ancho": 226,
   "img_alto": 286,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "MANFREY"
  },
  {
   "orden": 24,
@@ -346,7 +369,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MANFREY"
  },
  {
   "orden": 25,
@@ -361,7 +385,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MANFREY"
  },
  {
   "orden": 26,
@@ -376,7 +401,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MANFREY"
  },
  {
   "orden": 27,
@@ -389,7 +415,8 @@
   "img_ancho": 200,
   "img_alto": 294,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "MANFREY"
  },
  {
   "orden": 28,
@@ -402,7 +429,8 @@
   "img_ancho": 264,
   "img_alto": 360,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "MANFREY"
  },
  {
   "orden": 29,
@@ -417,7 +445,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MANFREY"
  },
  {
   "orden": 30,
@@ -432,7 +461,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MANFREY"
  },
  {
   "orden": 31,
@@ -445,7 +475,8 @@
   "img_ancho": 188,
   "img_alto": 254,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "MANFREY"
  },
  {
   "orden": 32,
@@ -458,7 +489,8 @@
   "img_ancho": 246,
   "img_alto": 300,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "MANFREY"
  },
  {
   "orden": 33,
@@ -473,7 +505,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MANFREY"
  },
  {
   "orden": 34,
@@ -488,7 +521,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MANFREY"
  },
  {
   "orden": 35,
@@ -503,7 +537,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MANFREY"
  },
  {
   "orden": 36,
@@ -519,7 +554,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "VANGUARD"
  },
  {
   "orden": 37,
@@ -534,7 +570,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MANFREY"
  },
  {
   "orden": 38,
@@ -549,7 +586,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MANFREY"
  },
  {
   "orden": 39,
@@ -564,7 +602,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MANFREY"
  },
  {
   "orden": 40,
@@ -577,7 +616,8 @@
   "img_ancho": 352,
   "img_alto": 272,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "PRIMER PREMIO"
  },
  {
   "orden": 41,
@@ -590,7 +630,8 @@
   "img_ancho": 378,
   "img_alto": 256,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "PRIMER PREMIO"
  },
  {
   "orden": 42,
@@ -605,7 +646,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MANFREY"
  },
  {
   "orden": 43,
@@ -620,7 +662,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": ""
  },
  {
   "orden": 44,
@@ -636,7 +679,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "MEDITERRANEA"
  },
  {
   "orden": 45,
@@ -651,7 +695,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "MEDITERRANEA"
  },
  {
   "orden": 46,
@@ -667,7 +712,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": ""
  },
  {
   "orden": 47,
@@ -680,7 +726,8 @@
   "img_ancho": 350,
   "img_alto": 314,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "DOÑA AURORA"
  },
  {
   "orden": 48,
@@ -696,7 +743,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": ""
  },
  {
   "orden": 49,
@@ -712,7 +760,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "EL SOL DE BELLA VISTA"
  },
  {
   "orden": 50,
@@ -728,7 +777,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "EL SOL DE BELLA VISTA"
  },
  {
   "orden": 51,
@@ -743,7 +793,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "EL SOL DE BELLA VISTA"
  },
  {
   "orden": 52,
@@ -758,7 +809,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "EL SOL DE BELLA VISTA"
  },
  {
   "orden": 53,
@@ -773,7 +825,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "EL SOL DE BELLA VISTA"
  },
  {
   "orden": 54,
@@ -788,7 +841,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "EL SOL DE BELLA VISTA"
  },
  {
   "orden": 55,
@@ -804,7 +858,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "EL SOL DE BELLA VISTA"
  },
  {
   "orden": 56,
@@ -819,7 +874,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "EL SOL DE BELLA VISTA"
  },
  {
   "orden": 57,
@@ -834,7 +890,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "EL SOL DE BELLA VISTA"
  },
  {
   "orden": 58,
@@ -850,7 +907,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "CREMAC"
  },
  {
   "orden": 59,
@@ -863,7 +921,8 @@
   "img_ancho": 230,
   "img_alto": 458,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "PROBO"
  },
  {
   "orden": 60,
@@ -878,7 +937,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "DON ALEJANDRO"
  },
  {
   "orden": 61,
@@ -891,7 +951,8 @@
   "img_ancho": 206,
   "img_alto": 476,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "DON ALEJANDRO"
  },
  {
   "orden": 62,
@@ -906,7 +967,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "DON ALEJANDRO"
  },
  {
   "orden": 63,
@@ -921,7 +983,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "DON ALEJANDRO"
  },
  {
   "orden": 64,
@@ -937,7 +1000,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "DON ALEJANDRO"
  },
  {
   "orden": 65,
@@ -953,7 +1017,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "DON ALEJANDRO"
  },
  {
   "orden": 66,
@@ -968,7 +1033,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "DON ALEJANDRO"
  },
  {
   "orden": 67,
@@ -983,7 +1049,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CAMPO AUSTRAL"
  },
  {
   "orden": 68,
@@ -998,7 +1065,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CAMPO AUSTRAL"
  },
  {
   "orden": 69,
@@ -1013,7 +1081,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CAMPO AUSTRAL"
  },
  {
   "orden": 70,
@@ -1028,7 +1097,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CAMPO AUSTRAL"
  },
  {
   "orden": 71,
@@ -1043,7 +1113,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CAMPO AUSTRAL"
  },
  {
   "orden": 72,
@@ -1058,7 +1129,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CAMPO AUSTRAL"
  },
  {
   "orden": 73,
@@ -1073,7 +1145,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CAMPO AUSTRAL"
  },
  {
   "orden": 74,
@@ -1089,7 +1162,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "FRIGORIFICO 73"
  },
  {
   "orden": 75,
@@ -1104,7 +1178,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CAMPO AUSTRAL"
  },
  {
   "orden": 76,
@@ -1119,7 +1194,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "DON ALEJANDRO"
  },
  {
   "orden": 77,
@@ -1134,7 +1210,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "BONAVITA"
  },
  {
   "orden": 78,
@@ -1149,7 +1226,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "SOL PAMPEANO"
  },
  {
   "orden": 79,
@@ -1164,7 +1242,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "SOL PAMPEANO"
  },
  {
   "orden": 80,
@@ -1177,7 +1256,8 @@
   "img_ancho": 256,
   "img_alto": 360,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "SOL PAMPEANO"
  },
  {
   "orden": 81,
@@ -1192,7 +1272,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "DOÑA PACHA"
  },
  {
   "orden": 82,
@@ -1207,7 +1288,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "DOÑA PACHA"
  },
  {
   "orden": 83,
@@ -1223,7 +1305,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "CHACABUCO"
  },
  {
   "orden": 84,
@@ -1239,7 +1322,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "BONAVITA"
  },
  {
   "orden": 85,
@@ -1255,7 +1339,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "BONAVITA"
  },
  {
   "orden": 86,
@@ -1270,7 +1355,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "BONAVITA"
  },
  {
   "orden": 87,
@@ -1285,7 +1371,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MAROLIO"
  },
  {
   "orden": 88,
@@ -1300,7 +1387,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MATARAZZO"
  },
  {
   "orden": 89,
@@ -1315,7 +1403,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALDENTE"
  },
  {
   "orden": 90,
@@ -1330,7 +1419,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "SOL PAMPEANO"
  },
  {
   "orden": 91,
@@ -1343,7 +1433,8 @@
   "img_ancho": 220,
   "img_alto": 278,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "SOL PAMPEANO"
  },
  {
   "orden": 92,
@@ -1358,7 +1449,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "SOL PAMPEANO"
  },
  {
   "orden": 93,
@@ -1373,7 +1465,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "SOL PAMPEANO"
  },
  {
   "orden": 94,
@@ -1388,7 +1481,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "SOL PAMPEANO"
  },
  {
   "orden": 95,
@@ -1403,7 +1497,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "BONAVITA"
  },
  {
   "orden": 96,
@@ -1418,7 +1513,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CHACABUCO"
  },
  {
   "orden": 97,
@@ -1434,7 +1530,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "CHACABUCO"
  },
  {
   "orden": 98,
@@ -1449,7 +1546,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CHACABUCO"
  },
  {
   "orden": 99,
@@ -1464,7 +1562,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CHACABUCO"
  },
  {
   "orden": 100,
@@ -1479,7 +1578,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CHACABUCO"
  },
  {
   "orden": 101,
@@ -1494,7 +1594,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CHACABUCO"
  },
  {
   "orden": 102,
@@ -1509,7 +1610,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CHACABUCO"
  },
  {
   "orden": 103,
@@ -1524,7 +1626,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CHACABUCO"
  },
  {
   "orden": 104,
@@ -1539,7 +1642,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MATARAZZO"
  },
  {
   "orden": 105,
@@ -1555,7 +1659,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "EL SOL DE BELLA VISTA"
  },
  {
   "orden": 106,
@@ -1573,7 +1678,8 @@
    "izquierda",
    "abajo",
    "arriba"
-  ]
+  ],
+  "marca": ""
  },
  {
   "orden": 107,
@@ -1590,7 +1696,8 @@
    "derecha",
    "izquierda",
    "abajo"
-  ]
+  ],
+  "marca": ""
  },
  {
   "orden": 108,
@@ -1608,7 +1715,8 @@
    "izquierda",
    "abajo",
    "arriba"
-  ]
+  ],
+  "marca": ""
  },
  {
   "orden": 109,
@@ -1626,7 +1734,8 @@
    "izquierda",
    "abajo",
    "arriba"
-  ]
+  ],
+  "marca": ""
  },
  {
   "orden": 110,
@@ -1644,7 +1753,8 @@
    "izquierda",
    "abajo",
    "arriba"
-  ]
+  ],
+  "marca": ""
  },
  {
   "orden": 111,
@@ -1662,7 +1772,8 @@
    "izquierda",
    "abajo",
    "arriba"
-  ]
+  ],
+  "marca": ""
  },
  {
   "orden": 112,
@@ -1680,7 +1791,8 @@
    "izquierda",
    "abajo",
    "arriba"
-  ]
+  ],
+  "marca": ""
  },
  {
   "orden": 113,
@@ -1695,7 +1807,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CAYFAR"
  },
  {
   "orden": 114,
@@ -1711,7 +1824,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "CAYFAR"
  },
  {
   "orden": 115,
@@ -1727,7 +1841,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "CAYFAR"
  },
  {
   "orden": 116,
@@ -1742,7 +1857,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CAYFAR"
  },
  {
   "orden": 117,
@@ -1757,7 +1873,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CAYFAR"
  },
  {
   "orden": 118,
@@ -1772,7 +1889,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CAYFAR"
  },
  {
   "orden": 119,
@@ -1787,7 +1905,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MANFREY"
  },
  {
   "orden": 120,
@@ -1802,7 +1921,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MANFREY"
  },
  {
   "orden": 121,
@@ -1817,7 +1937,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "DELUXE"
  },
  {
   "orden": 122,
@@ -1832,7 +1953,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "DELUXE"
  },
  {
   "orden": 123,
@@ -1845,7 +1967,8 @@
   "img_ancho": 396,
   "img_alto": 212,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "DELUXE"
  },
  {
   "orden": 124,
@@ -1858,7 +1981,8 @@
   "img_ancho": 384,
   "img_alto": 336,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "DELUXE"
  },
  {
   "orden": 125,
@@ -1874,7 +1998,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "DELUXE"
  },
  {
   "orden": 126,
@@ -1887,7 +2012,8 @@
   "img_ancho": 390,
   "img_alto": 334,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "DELUXE"
  },
  {
   "orden": 127,
@@ -1900,7 +2026,8 @@
   "img_ancho": 358,
   "img_alto": 268,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "DELUXE"
  },
  {
   "orden": 128,
@@ -1915,7 +2042,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GRANIX"
  },
  {
   "orden": 129,
@@ -1928,7 +2056,8 @@
   "img_ancho": 410,
   "img_alto": 140,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "GRANIX"
  },
  {
   "orden": 130,
@@ -1941,7 +2070,8 @@
   "img_ancho": 330,
   "img_alto": 112,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "GRANIX"
  },
  {
   "orden": 131,
@@ -1954,7 +2084,8 @@
   "img_ancho": 394,
   "img_alto": 286,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "DELUXE"
  },
  {
   "orden": 132,
@@ -1970,7 +2101,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "MANFREY"
  },
  {
   "orden": 133,
@@ -1985,7 +2117,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "DELUXE"
  },
  {
   "orden": 134,
@@ -1998,7 +2131,8 @@
   "img_ancho": 382,
   "img_alto": 332,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "DELUXE"
  },
  {
   "orden": 135,
@@ -2013,7 +2147,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "GRANIX"
  },
  {
   "orden": 136,
@@ -2028,7 +2163,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "GRANIX"
  },
  {
   "orden": 137,
@@ -2041,7 +2177,8 @@
   "img_ancho": 350,
   "img_alto": 132,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "GRANIX"
  },
  {
   "orden": 138,
@@ -2056,7 +2193,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GRANJA DE ORO"
  },
  {
   "orden": 139,
@@ -2069,7 +2207,8 @@
   "img_ancho": 144,
   "img_alto": 256,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "TAMBOLAC"
  },
  {
   "orden": 140,
@@ -2084,7 +2223,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CHOCOLART"
  },
  {
   "orden": 141,
@@ -2099,7 +2239,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "RAVANA"
  },
  {
   "orden": 142,
@@ -2114,7 +2255,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "RAVANA"
  },
  {
   "orden": 143,
@@ -2129,7 +2271,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "RAVANA"
  },
  {
   "orden": 144,
@@ -2144,7 +2287,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "RAVANA"
  },
  {
   "orden": 145,
@@ -2159,7 +2303,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "RAVANA"
  },
  {
   "orden": 146,
@@ -2174,7 +2319,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "RAVANA"
  },
  {
   "orden": 147,
@@ -2187,7 +2333,8 @@
   "img_ancho": 220,
   "img_alto": 254,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "RAVANA"
  },
  {
   "orden": 148,
@@ -2202,7 +2349,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "RAVANA"
  },
  {
   "orden": 149,
@@ -2217,7 +2365,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "RAVANA"
  },
  {
   "orden": 150,
@@ -2232,7 +2381,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "RAVANA"
  },
  {
   "orden": 151,
@@ -2247,7 +2397,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ORLOC"
  },
  {
   "orden": 152,
@@ -2260,7 +2411,8 @@
   "img_ancho": 360,
   "img_alto": 226,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ORIETA"
  },
  {
   "orden": 153,
@@ -2275,7 +2427,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ORIETA"
  },
  {
   "orden": 154,
@@ -2290,7 +2443,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "ORIETA"
  },
  {
   "orden": 155,
@@ -2303,7 +2457,8 @@
   "img_ancho": 422,
   "img_alto": 238,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ORIETA"
  },
  {
   "orden": 156,
@@ -2316,7 +2471,8 @@
   "img_ancho": 384,
   "img_alto": 208,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ORIETA"
  },
  {
   "orden": 157,
@@ -2331,7 +2487,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "ORIETA"
  },
  {
   "orden": 158,
@@ -2344,7 +2501,8 @@
   "img_ancho": 370,
   "img_alto": 332,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ORIETA"
  },
  {
   "orden": 159,
@@ -2359,7 +2517,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ORIETA"
  },
  {
   "orden": 160,
@@ -2374,7 +2533,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ORIETA"
  },
  {
   "orden": 161,
@@ -2389,7 +2549,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "RAVANA"
  },
  {
   "orden": 162,
@@ -2404,7 +2565,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CHOCOLART"
  },
  {
   "orden": 163,
@@ -2419,7 +2581,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CHOCOLART"
  },
  {
   "orden": 164,
@@ -2434,7 +2597,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 165,
@@ -2449,7 +2613,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 166,
@@ -2464,7 +2629,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 167,
@@ -2479,7 +2645,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MAPSA"
  },
  {
   "orden": 168,
@@ -2494,7 +2661,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MAPSA"
  },
  {
   "orden": 169,
@@ -2509,7 +2677,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MAPSA"
  },
  {
   "orden": 170,
@@ -2524,7 +2693,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MAPSA"
  },
  {
   "orden": 171,
@@ -2537,7 +2707,8 @@
   "img_ancho": 388,
   "img_alto": 238,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "MAPSA"
  },
  {
   "orden": 172,
@@ -2552,7 +2723,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "MAPSA"
  },
  {
   "orden": 173,
@@ -2568,7 +2740,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "CHOCOLART"
  },
  {
   "orden": 174,
@@ -2583,7 +2756,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MAFALDA"
  },
  {
   "orden": 175,
@@ -2598,7 +2772,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MAFALDA"
  },
  {
   "orden": 176,
@@ -2613,7 +2788,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MAFALDA"
  },
  {
   "orden": 177,
@@ -2628,7 +2804,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MAFALDA"
  },
  {
   "orden": 178,
@@ -2641,7 +2818,8 @@
   "img_ancho": 302,
   "img_alto": 280,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ATB"
  },
  {
   "orden": 179,
@@ -2654,7 +2832,8 @@
   "img_ancho": 356,
   "img_alto": 182,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ATB"
  },
  {
   "orden": 180,
@@ -2667,7 +2846,8 @@
   "img_ancho": 398,
   "img_alto": 198,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ATB"
  },
  {
   "orden": 181,
@@ -2680,7 +2860,8 @@
   "img_ancho": 326,
   "img_alto": 306,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ATB"
  },
  {
   "orden": 182,
@@ -2695,7 +2876,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ATB"
  },
  {
   "orden": 183,
@@ -2710,7 +2892,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "ATB"
  },
  {
   "orden": 184,
@@ -2725,7 +2908,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GRANIX"
  },
  {
   "orden": 185,
@@ -2740,7 +2924,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GRANIX"
  },
  {
   "orden": 186,
@@ -2753,7 +2938,8 @@
   "img_ancho": 220,
   "img_alto": 250,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "GRANIX"
  },
  {
   "orden": 187,
@@ -2768,7 +2954,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 188,
@@ -2783,7 +2970,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 189,
@@ -2798,7 +2986,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 190,
@@ -2813,7 +3002,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 191,
@@ -2828,7 +3018,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 192,
@@ -2843,7 +3034,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 193,
@@ -2859,7 +3051,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 194,
@@ -2874,7 +3067,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 195,
@@ -2889,7 +3083,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 196,
@@ -2902,7 +3097,8 @@
   "img_ancho": 420,
   "img_alto": 90,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LHERITIER"
  },
  {
   "orden": 197,
@@ -2917,7 +3113,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 198,
@@ -2932,7 +3129,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 199,
@@ -2947,7 +3145,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 200,
@@ -2962,7 +3161,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 201,
@@ -2977,7 +3177,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 202,
@@ -2992,7 +3193,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 203,
@@ -3007,7 +3209,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 204,
@@ -3022,7 +3225,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 205,
@@ -3035,7 +3239,8 @@
   "img_ancho": 386,
   "img_alto": 188,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LHERITIER"
  },
  {
   "orden": 206,
@@ -3050,7 +3255,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 207,
@@ -3065,7 +3271,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 208,
@@ -3078,7 +3285,8 @@
   "img_ancho": 398,
   "img_alto": 114,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LHERITIER"
  },
  {
   "orden": 209,
@@ -3091,7 +3299,8 @@
   "img_ancho": 398,
   "img_alto": 114,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LHERITIER"
  },
  {
   "orden": 210,
@@ -3106,7 +3315,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 211,
@@ -3119,7 +3329,8 @@
   "img_ancho": 350,
   "img_alto": 222,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LHERITIER"
  },
  {
   "orden": 212,
@@ -3134,7 +3345,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GRANIX"
  },
  {
   "orden": 213,
@@ -3149,7 +3361,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GRANIX"
  },
  {
   "orden": 214,
@@ -3164,7 +3377,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "GRANIX"
  },
  {
   "orden": 215,
@@ -3180,7 +3394,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "SAMOS"
  },
  {
   "orden": 216,
@@ -3196,7 +3411,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "SAMOS"
  },
  {
   "orden": 217,
@@ -3212,7 +3428,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "SAMOS"
  },
  {
   "orden": 218,
@@ -3228,7 +3445,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "SAMOS"
  },
  {
   "orden": 219,
@@ -3244,7 +3462,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "SAMOS"
  },
  {
   "orden": 220,
@@ -3259,7 +3478,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 221,
@@ -3272,7 +3492,8 @@
   "img_ancho": 252,
   "img_alto": 352,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "CUMANA"
  },
  {
   "orden": 222,
@@ -3288,7 +3509,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 223,
@@ -3303,7 +3525,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 224,
@@ -3316,7 +3539,8 @@
   "img_ancho": 206,
   "img_alto": 274,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "CUMANA"
  },
  {
   "orden": 225,
@@ -3329,7 +3553,8 @@
   "img_ancho": 282,
   "img_alto": 270,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "CUMANA"
  },
  {
   "orden": 226,
@@ -3344,7 +3569,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 227,
@@ -3359,7 +3585,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 228,
@@ -3374,7 +3601,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 229,
@@ -3389,7 +3617,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 230,
@@ -3404,7 +3633,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 231,
@@ -3417,7 +3647,8 @@
   "img_ancho": 286,
   "img_alto": 240,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "CUMANA"
  },
  {
   "orden": 232,
@@ -3432,7 +3663,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 233,
@@ -3448,7 +3680,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 234,
@@ -3463,7 +3696,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 235,
@@ -3476,7 +3710,8 @@
   "img_ancho": 198,
   "img_alto": 264,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "CUMANA"
  },
  {
   "orden": 236,
@@ -3491,7 +3726,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 237,
@@ -3504,7 +3740,8 @@
   "img_ancho": 206,
   "img_alto": 274,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "CUMANA"
  },
  {
   "orden": 238,
@@ -3519,7 +3756,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 239,
@@ -3534,7 +3772,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 240,
@@ -3549,7 +3788,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 241,
@@ -3565,7 +3805,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 242,
@@ -3580,7 +3821,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 243,
@@ -3595,7 +3837,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 244,
@@ -3610,7 +3853,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 245,
@@ -3625,7 +3869,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 246,
@@ -3640,7 +3885,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 247,
@@ -3653,7 +3899,8 @@
   "img_ancho": 198,
   "img_alto": 264,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "CUMANA"
  },
  {
   "orden": 248,
@@ -3669,7 +3916,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 249,
@@ -3685,7 +3933,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 250,
@@ -3700,7 +3949,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 251,
@@ -3715,7 +3965,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 252,
@@ -3730,7 +3981,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 253,
@@ -3745,7 +3997,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 254,
@@ -3760,7 +4013,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 255,
@@ -3775,7 +4029,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 256,
@@ -3790,7 +4045,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 257,
@@ -3805,7 +4061,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 258,
@@ -3820,7 +4077,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 259,
@@ -3835,7 +4093,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 260,
@@ -3850,7 +4109,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 261,
@@ -3863,7 +4123,8 @@
   "img_ancho": 282,
   "img_alto": 270,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "CUMANA"
  },
  {
   "orden": 262,
@@ -3878,7 +4139,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 263,
@@ -3893,7 +4155,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 264,
@@ -3908,7 +4171,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 265,
@@ -3923,7 +4187,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 266,
@@ -3938,7 +4203,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 267,
@@ -3953,7 +4219,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 268,
@@ -3968,7 +4235,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 269,
@@ -3983,7 +4251,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 270,
@@ -3999,7 +4268,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 271,
@@ -4014,7 +4284,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 272,
@@ -4027,7 +4298,8 @@
   "img_ancho": 238,
   "img_alto": 280,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": ""
  },
  {
   "orden": 273,
@@ -4040,7 +4312,8 @@
   "img_ancho": 238,
   "img_alto": 278,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "GRANIX"
  },
  {
   "orden": 274,
@@ -4053,7 +4326,8 @@
   "img_ancho": 204,
   "img_alto": 342,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ALCAZAR"
  },
  {
   "orden": 275,
@@ -4068,7 +4342,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "NATURA"
  },
  {
   "orden": 276,
@@ -4081,7 +4356,8 @@
   "img_ancho": 116,
   "img_alto": 284,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ALCAZAR"
  },
  {
   "orden": 277,
@@ -4096,7 +4372,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": ""
  },
  {
   "orden": 278,
@@ -4111,7 +4388,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": ""
  },
  {
   "orden": 279,
@@ -4126,7 +4404,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MAROLIO"
  },
  {
   "orden": 280,
@@ -4141,7 +4420,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "INYSA"
  },
  {
   "orden": 281,
@@ -4156,7 +4436,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "INYSA"
  },
  {
   "orden": 282,
@@ -4169,7 +4450,8 @@
   "img_ancho": 86,
   "img_alto": 284,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "NATURA"
  },
  {
   "orden": 283,
@@ -4184,7 +4466,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "OLIVARES DEL CESAR"
  },
  {
   "orden": 284,
@@ -4199,7 +4482,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MENOYO"
  },
  {
   "orden": 285,
@@ -4214,7 +4498,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LIVIAN"
  },
  {
   "orden": 286,
@@ -4229,7 +4514,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LIVIAN"
  },
  {
   "orden": 287,
@@ -4244,7 +4530,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LIVIAN"
  },
  {
   "orden": 288,
@@ -4259,7 +4546,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LIVIAN"
  },
  {
   "orden": 289,
@@ -4274,7 +4562,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LIVIAN"
  },
  {
   "orden": 290,
@@ -4289,7 +4578,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LIVIAN"
  },
  {
   "orden": 291,
@@ -4304,7 +4594,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LIVIAN"
  },
  {
   "orden": 292,
@@ -4319,7 +4610,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LIVIAN"
  },
  {
   "orden": 293,
@@ -4334,7 +4626,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "INYSA"
  },
  {
   "orden": 294,
@@ -4347,7 +4640,8 @@
   "img_ancho": 318,
   "img_alto": 312,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "INYSA"
  },
  {
   "orden": 295,
@@ -4362,7 +4656,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "INYSA"
  },
  {
   "orden": 296,
@@ -4378,7 +4673,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "INYSA"
  },
  {
   "orden": 297,
@@ -4394,7 +4690,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "INYSA"
  },
  {
   "orden": 298,
@@ -4409,7 +4706,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "INYSA"
  },
  {
   "orden": 299,
@@ -4422,7 +4720,8 @@
   "img_ancho": 98,
   "img_alto": 342,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LA TOSCANA"
  },
  {
   "orden": 300,
@@ -4435,7 +4734,8 @@
   "img_ancho": 98,
   "img_alto": 342,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LA TOSCANA"
  },
  {
   "orden": 301,
@@ -4448,7 +4748,8 @@
   "img_ancho": 200,
   "img_alto": 360,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LA TOSCANA"
  },
  {
   "orden": 302,
@@ -4461,7 +4762,8 @@
   "img_ancho": 96,
   "img_alto": 330,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LA TOSCANA"
  },
  {
   "orden": 303,
@@ -4476,7 +4778,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA TOSCANA"
  },
  {
   "orden": 304,
@@ -4491,7 +4794,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA TOSCANA"
  },
  {
   "orden": 305,
@@ -4506,7 +4810,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LIVIAN"
  },
  {
   "orden": 306,
@@ -4522,7 +4827,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "NATURA"
  },
  {
   "orden": 307,
@@ -4538,7 +4844,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "VARIOS"
  },
  {
   "orden": 308,
@@ -4554,7 +4861,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "VARIOS"
  },
  {
   "orden": 309,
@@ -4570,7 +4878,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "ALCO"
  },
  {
   "orden": 310,
@@ -4586,7 +4895,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "ALCO"
  },
  {
   "orden": 311,
@@ -4602,7 +4912,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "ALCO"
  },
  {
   "orden": 312,
@@ -4618,7 +4929,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "ALCO"
  },
  {
   "orden": 313,
@@ -4634,7 +4946,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "ALCO"
  },
  {
   "orden": 314,
@@ -4650,7 +4963,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "ALCO"
  },
  {
   "orden": 315,
@@ -4663,7 +4977,8 @@
   "img_ancho": 92,
   "img_alto": 278,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "MENOYO"
  },
  {
   "orden": 316,
@@ -4678,7 +4993,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MENOYO"
  },
  {
   "orden": 317,
@@ -4693,7 +5009,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 318,
@@ -4708,7 +5025,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 319,
@@ -4723,7 +5041,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "OLIVE OIL"
  },
  {
   "orden": 320,
@@ -4738,7 +5057,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GRANIX"
  },
  {
   "orden": 321,
@@ -4753,7 +5073,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GRANIX"
  },
  {
   "orden": 322,
@@ -4768,7 +5089,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "GRANIX"
  },
  {
   "orden": 323,
@@ -4783,7 +5105,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 324,
@@ -4798,7 +5121,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 325,
@@ -4813,7 +5137,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 326,
@@ -4828,7 +5153,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 327,
@@ -4843,7 +5169,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 328,
@@ -4858,7 +5185,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 329,
@@ -4874,7 +5202,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 330,
@@ -4887,7 +5216,8 @@
   "img_ancho": 236,
   "img_alto": 264,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "TOSTEX"
  },
  {
   "orden": 331,
@@ -4902,7 +5232,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 332,
@@ -4917,7 +5248,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 333,
@@ -4932,7 +5264,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 334,
@@ -4947,7 +5280,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 335,
@@ -4962,7 +5296,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 336,
@@ -4977,7 +5312,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 337,
@@ -4992,7 +5328,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 338,
@@ -5007,7 +5344,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 339,
@@ -5022,7 +5360,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 340,
@@ -5037,7 +5376,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 341,
@@ -5053,7 +5393,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 342,
@@ -5068,7 +5409,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 343,
@@ -5083,7 +5425,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 344,
@@ -5098,7 +5441,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 345,
@@ -5113,7 +5457,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 346,
@@ -5129,7 +5474,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 347,
@@ -5144,7 +5490,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 348,
@@ -5159,7 +5506,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 349,
@@ -5174,7 +5522,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 350,
@@ -5190,7 +5539,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 351,
@@ -5205,7 +5555,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 352,
@@ -5220,7 +5571,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 353,
@@ -5235,7 +5587,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 354,
@@ -5250,7 +5603,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 355,
@@ -5265,7 +5619,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 356,
@@ -5280,7 +5635,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GRANIX"
  },
  {
   "orden": 357,
@@ -5295,7 +5651,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GRANIX"
  },
  {
   "orden": 358,
@@ -5310,7 +5667,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 359,
@@ -5325,7 +5683,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 360,
@@ -5341,7 +5700,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "GRANIX"
  },
  {
   "orden": 361,
@@ -5356,7 +5716,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "GRANIX"
  },
  {
   "orden": 362,
@@ -5371,7 +5732,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "GRANIX"
  },
  {
   "orden": 363,
@@ -5386,7 +5748,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GRANIX"
  },
  {
   "orden": 364,
@@ -5401,7 +5764,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GRANIX"
  },
  {
   "orden": 365,
@@ -5417,7 +5781,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "GRANIX"
  },
  {
   "orden": 366,
@@ -5433,7 +5798,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "GRANIX"
  },
  {
   "orden": 367,
@@ -5448,7 +5814,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GRANIX"
  },
  {
   "orden": 368,
@@ -5463,7 +5830,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 369,
@@ -5479,7 +5847,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 370,
@@ -5495,7 +5864,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "TOSTEX"
  },
  {
   "orden": 371,
@@ -5511,7 +5881,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "ALCO"
  },
  {
   "orden": 372,
@@ -5527,7 +5898,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "ALCO"
  },
  {
   "orden": 373,
@@ -5543,7 +5915,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "ALCO"
  },
  {
   "orden": 374,
@@ -5559,7 +5932,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "ALCO"
  },
  {
   "orden": 375,
@@ -5575,7 +5949,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "ALCO"
  },
  {
   "orden": 376,
@@ -5591,7 +5966,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "ALCO"
  },
  {
   "orden": 377,
@@ -5607,7 +5983,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "GRANIX"
  },
  {
   "orden": 378,
@@ -5623,7 +6000,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "GRANIX"
  },
  {
   "orden": 379,
@@ -5638,7 +6016,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GRANIX"
  },
  {
   "orden": 380,
@@ -5654,7 +6033,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "CAYFAR"
  },
  {
   "orden": 381,
@@ -5669,7 +6049,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": ""
  },
  {
   "orden": 382,
@@ -5684,7 +6065,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "DOS SANTOS PEREIRA"
  },
  {
   "orden": 383,
@@ -5697,7 +6079,8 @@
   "img_ancho": 304,
   "img_alto": 266,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": ""
  },
  {
   "orden": 384,
@@ -5712,7 +6095,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "INALPA"
  },
  {
   "orden": 385,
@@ -5727,7 +6111,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "INALPA"
  },
  {
   "orden": 386,
@@ -5742,7 +6127,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 387,
@@ -5757,7 +6143,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 388,
@@ -5770,7 +6157,8 @@
   "img_ancho": 258,
   "img_alto": 286,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "DOÑA PUPA"
  },
  {
   "orden": 389,
@@ -5783,7 +6171,8 @@
   "img_ancho": 286,
   "img_alto": 360,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "INALPA"
  },
  {
   "orden": 390,
@@ -5798,7 +6187,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MOLTO"
  },
  {
   "orden": 391,
@@ -5813,7 +6203,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": ""
  },
  {
   "orden": 392,
@@ -5828,7 +6219,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "INALPA"
  },
  {
   "orden": 393,
@@ -5841,7 +6233,8 @@
   "img_ancho": 242,
   "img_alto": 288,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LA QUESERA"
  },
  {
   "orden": 394,
@@ -5854,7 +6247,8 @@
   "img_ancho": 194,
   "img_alto": 248,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "CUMANA"
  },
  {
   "orden": 395,
@@ -5869,7 +6263,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 396,
@@ -5882,7 +6277,8 @@
   "img_ancho": 276,
   "img_alto": 172,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "DOÑA ANA"
  },
  {
   "orden": 397,
@@ -5897,7 +6293,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "DON MARCOS"
  },
  {
   "orden": 398,
@@ -5912,7 +6309,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "DOÑA PUPA"
  },
  {
   "orden": 399,
@@ -5927,7 +6325,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "DOÑA PUPA"
  },
  {
   "orden": 400,
@@ -5942,7 +6341,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 401,
@@ -5958,7 +6358,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 402,
@@ -5971,7 +6372,8 @@
   "img_ancho": 194,
   "img_alto": 248,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "CUMANA"
  },
  {
   "orden": 403,
@@ -5986,7 +6388,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 404,
@@ -6001,7 +6404,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "DON MARCOS"
  },
  {
   "orden": 405,
@@ -6016,7 +6420,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GENTLEMAN"
  },
  {
   "orden": 406,
@@ -6032,7 +6437,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "ACAPULCO"
  },
  {
   "orden": 407,
@@ -6048,7 +6454,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "ACAPULCO"
  },
  {
   "orden": 408,
@@ -6064,7 +6471,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 409,
@@ -6079,7 +6487,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 410,
@@ -6094,7 +6503,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "EL GALLEGO"
  },
  {
   "orden": 411,
@@ -6109,7 +6519,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MIRACOLO"
  },
  {
   "orden": 412,
@@ -6124,7 +6535,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "OLIVARES DEL CESAR"
  },
  {
   "orden": 413,
@@ -6140,7 +6552,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "OLIVARES DEL CESAR"
  },
  {
   "orden": 414,
@@ -6156,7 +6569,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "OLIVARES DEL CESAR"
  },
  {
   "orden": 415,
@@ -6171,7 +6585,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "OLIVARES DEL CESAR"
  },
  {
   "orden": 416,
@@ -6186,7 +6601,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "PERSEGUIDO"
  },
  {
   "orden": 417,
@@ -6201,7 +6617,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "PERSEGUIDO"
  },
  {
   "orden": 418,
@@ -6216,7 +6633,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "DOMINANTE"
  },
  {
   "orden": 419,
@@ -6231,7 +6649,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "DOMINANTE"
  },
  {
   "orden": 420,
@@ -6246,7 +6665,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "MERECIDO"
  },
  {
   "orden": 421,
@@ -6259,7 +6679,8 @@
   "img_ancho": 352,
   "img_alto": 264,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "INDEPENDENCIA"
  },
  {
   "orden": 422,
@@ -6275,7 +6696,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "NEOSOL"
  },
  {
   "orden": 423,
@@ -6288,7 +6710,8 @@
   "img_ancho": 396,
   "img_alto": 268,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "NEOSOL"
  },
  {
   "orden": 424,
@@ -6304,7 +6727,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "NEOSOL"
  },
  {
   "orden": 425,
@@ -6319,7 +6743,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 426,
@@ -6332,7 +6757,8 @@
   "img_ancho": 316,
   "img_alto": 194,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ALICANTE"
  },
  {
   "orden": 427,
@@ -6348,7 +6774,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "ALCO"
  },
  {
   "orden": 428,
@@ -6361,7 +6788,8 @@
   "img_ancho": 312,
   "img_alto": 286,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ALCO"
  },
  {
   "orden": 429,
@@ -6376,7 +6804,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALCO"
  },
  {
   "orden": 430,
@@ -6392,7 +6821,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "CANALE"
  },
  {
   "orden": 431,
@@ -6407,7 +6837,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": ""
  },
  {
   "orden": 432,
@@ -6423,7 +6854,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "CANALE"
  },
  {
   "orden": 433,
@@ -6439,7 +6871,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "CANALE"
  },
  {
   "orden": 434,
@@ -6454,7 +6887,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 435,
@@ -6469,7 +6903,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "CUMANA"
  },
  {
   "orden": 436,
@@ -6485,7 +6920,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "OLIVARES DEL CESAR"
  },
  {
   "orden": 437,
@@ -6500,7 +6936,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "OLIVARES DEL CESAR"
  },
  {
   "orden": 438,
@@ -6515,7 +6952,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "OLIVARES DEL CESAR"
  },
  {
   "orden": 439,
@@ -6528,7 +6966,8 @@
   "img_ancho": 158,
   "img_alto": 228,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "OLIVARES DEL CESAR"
  },
  {
   "orden": 440,
@@ -6541,7 +6980,8 @@
   "img_ancho": 158,
   "img_alto": 228,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "OLIVARES DEL CESAR"
  },
  {
   "orden": 441,
@@ -6556,7 +6996,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "OLIVARES DEL CESAR"
  },
  {
   "orden": 442,
@@ -6571,7 +7012,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "OLIVARES DEL CESAR"
  },
  {
   "orden": 443,
@@ -6586,7 +7028,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "OLIVARES DEL CESAR"
  },
  {
   "orden": 444,
@@ -6601,7 +7044,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA TOSCANA"
  },
  {
   "orden": 445,
@@ -6616,7 +7060,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA TOSCANA"
  },
  {
   "orden": 446,
@@ -6631,7 +7076,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA TOSCANA"
  },
  {
   "orden": 447,
@@ -6646,7 +7092,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA TOSCANA"
  },
  {
   "orden": 448,
@@ -6661,7 +7108,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA TOSCANA"
  },
  {
   "orden": 449,
@@ -6676,7 +7124,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA TOSCANA"
  },
  {
   "orden": 450,
@@ -6691,7 +7140,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA TOSCANA"
  },
  {
   "orden": 451,
@@ -6706,7 +7156,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "OLIVARES DEL CESAR"
  },
  {
   "orden": 452,
@@ -6719,7 +7170,8 @@
   "img_ancho": 186,
   "img_alto": 282,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "OLIVARES DEL CESAR"
  },
  {
   "orden": 453,
@@ -6734,7 +7186,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "OLIVARES DEL CESAR"
  },
  {
   "orden": 454,
@@ -6750,7 +7203,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "OLIVARES DEL CESAR"
  },
  {
   "orden": 455,
@@ -6765,7 +7219,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "OLIVARES DEL CESAR"
  },
  {
   "orden": 456,
@@ -6780,7 +7235,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "OLIVARES DEL CESAR"
  },
  {
   "orden": 457,
@@ -6796,7 +7252,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "OLIVARES DEL CESAR"
  },
  {
   "orden": 458,
@@ -6812,7 +7269,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "DON MARCOS"
  },
  {
   "orden": 459,
@@ -6827,7 +7285,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "DON MARCOS"
  },
  {
   "orden": 460,
@@ -6842,7 +7301,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "DON MARCOS"
  },
  {
   "orden": 461,
@@ -6857,7 +7317,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "DON MARCOS"
  },
  {
   "orden": 462,
@@ -6870,7 +7331,8 @@
   "img_ancho": 268,
   "img_alto": 294,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "DON MARCOS"
  },
  {
   "orden": 463,
@@ -6885,7 +7347,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "DON MARCOS"
  },
  {
   "orden": 464,
@@ -6900,7 +7363,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "DON MARCOS"
  },
  {
   "orden": 465,
@@ -6915,7 +7379,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "DON MARCOS"
  },
  {
   "orden": 466,
@@ -6931,7 +7396,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "BOLICROK"
  },
  {
   "orden": 467,
@@ -6947,7 +7413,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "BOLICROK"
  },
  {
   "orden": 468,
@@ -6963,7 +7430,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "BOLICROK"
  },
  {
   "orden": 469,
@@ -6979,7 +7447,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "BOLICROK"
  },
  {
   "orden": 470,
@@ -6995,7 +7464,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "BOLICROK"
  },
  {
   "orden": 471,
@@ -7008,7 +7478,8 @@
   "img_ancho": 202,
   "img_alto": 284,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "BOLICROK"
  },
  {
   "orden": 472,
@@ -7024,7 +7495,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "BOLICROK"
  },
  {
   "orden": 473,
@@ -7040,7 +7512,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "BOLICROK"
  },
  {
   "orden": 474,
@@ -7056,7 +7529,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "BOLICROK"
  },
  {
   "orden": 475,
@@ -7071,7 +7545,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "BOLICROK"
  },
  {
   "orden": 476,
@@ -7086,7 +7561,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "BOLICROK"
  },
  {
   "orden": 477,
@@ -7099,7 +7575,8 @@
   "img_ancho": 196,
   "img_alto": 294,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "BOLICROK"
  },
  {
   "orden": 478,
@@ -7115,7 +7592,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "BOLICROK"
  },
  {
   "orden": 479,
@@ -7131,7 +7609,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "BOLICROK"
  },
  {
   "orden": 480,
@@ -7146,7 +7625,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "BOLICROK"
  },
  {
   "orden": 481,
@@ -7162,7 +7642,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "BOLICROK"
  },
  {
   "orden": 482,
@@ -7175,7 +7656,8 @@
   "img_ancho": 182,
   "img_alto": 284,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "BOLICROK"
  },
  {
   "orden": 483,
@@ -7190,7 +7672,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "BOLICROK"
  },
  {
   "orden": 484,
@@ -7205,7 +7688,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "BOLICROK"
  },
  {
   "orden": 485,
@@ -7220,7 +7704,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "BOLICROK"
  },
  {
   "orden": 486,
@@ -7235,7 +7720,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "BOLICROK"
  },
  {
   "orden": 487,
@@ -7250,7 +7736,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "BOLICROK"
  },
  {
   "orden": 488,
@@ -7263,7 +7750,8 @@
   "img_ancho": 200,
   "img_alto": 284,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "BOLICROK"
  },
  {
   "orden": 489,
@@ -7279,7 +7767,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "BOLICROK"
  },
  {
   "orden": 490,
@@ -7294,7 +7783,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "DULXELITOS"
  },
  {
   "orden": 491,
@@ -7309,7 +7799,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "DULXELITOS"
  },
  {
   "orden": 492,
@@ -7324,7 +7815,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "DULXELITOS"
  },
  {
   "orden": 493,
@@ -7339,7 +7831,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "DULXELITOS"
  },
  {
   "orden": 494,
@@ -7355,7 +7848,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "DULXELITOS"
  },
  {
   "orden": 495,
@@ -7371,7 +7865,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "DULXELITOS"
  },
  {
   "orden": 496,
@@ -7387,7 +7882,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "DULXELITOS"
  },
  {
   "orden": 497,
@@ -7402,7 +7898,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 498,
@@ -7417,7 +7914,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 499,
@@ -7430,7 +7928,8 @@
   "img_ancho": 402,
   "img_alto": 184,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LITORAL"
  },
  {
   "orden": 500,
@@ -7445,7 +7944,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LA VIRGINIA"
  },
  {
   "orden": 501,
@@ -7460,7 +7960,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 502,
@@ -7476,7 +7977,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 503,
@@ -7492,7 +7994,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 504,
@@ -7507,7 +8010,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 505,
@@ -7522,7 +8026,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 506,
@@ -7537,7 +8042,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 507,
@@ -7552,7 +8058,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 508,
@@ -7568,7 +8075,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 509,
@@ -7583,7 +8091,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 510,
@@ -7598,7 +8107,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 511,
@@ -7613,7 +8123,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 512,
@@ -7628,7 +8139,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 513,
@@ -7643,7 +8155,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 514,
@@ -7658,7 +8171,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 515,
@@ -7673,7 +8187,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 516,
@@ -7689,7 +8204,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 517,
@@ -7704,7 +8220,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA VIRGINIA"
  },
  {
   "orden": 518,
@@ -7719,7 +8236,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA VIRGINIA"
  },
  {
   "orden": 519,
@@ -7734,7 +8252,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 520,
@@ -7749,7 +8268,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA VIRGINIA"
  },
  {
   "orden": 521,
@@ -7764,7 +8284,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA VIRGINIA"
  },
  {
   "orden": 522,
@@ -7777,7 +8298,8 @@
   "img_ancho": 286,
   "img_alto": 306,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LA VIRGINIA"
  },
  {
   "orden": 523,
@@ -7792,7 +8314,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA VIRGINIA"
  },
  {
   "orden": 524,
@@ -7807,7 +8330,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA VIRGINIA"
  },
  {
   "orden": 525,
@@ -7822,7 +8346,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA VIRGINIA"
  },
  {
   "orden": 526,
@@ -7838,7 +8363,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LA VIRGINIA"
  },
  {
   "orden": 527,
@@ -7851,7 +8377,8 @@
   "img_ancho": 308,
   "img_alto": 168,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LA VIRGINIA"
  },
  {
   "orden": 528,
@@ -7866,7 +8393,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LA VIRGINIA"
  },
  {
   "orden": 529,
@@ -7879,7 +8407,8 @@
   "img_ancho": 402,
   "img_alto": 208,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LA VIRGINIA"
  },
  {
   "orden": 530,
@@ -7894,7 +8423,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LA VIRGINIA"
  },
  {
   "orden": 531,
@@ -7907,7 +8437,8 @@
   "img_ancho": 196,
   "img_alto": 254,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ALICANTE"
  },
  {
   "orden": 532,
@@ -7922,7 +8453,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 533,
@@ -7935,7 +8467,8 @@
   "img_ancho": 184,
   "img_alto": 274,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ALICANTE"
  },
  {
   "orden": 534,
@@ -7950,7 +8483,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 535,
@@ -7965,7 +8499,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 536,
@@ -7981,7 +8516,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 537,
@@ -7994,7 +8530,8 @@
   "img_ancho": 168,
   "img_alto": 234,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ALICANTE"
  },
  {
   "orden": 538,
@@ -8010,7 +8547,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 539,
@@ -8025,7 +8563,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 540,
@@ -8040,7 +8579,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 541,
@@ -8055,7 +8595,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 542,
@@ -8070,7 +8611,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 543,
@@ -8085,7 +8627,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 544,
@@ -8100,7 +8643,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 545,
@@ -8115,7 +8659,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 546,
@@ -8130,7 +8675,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 547,
@@ -8145,7 +8691,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 548,
@@ -8161,7 +8708,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LA VIRGINIA"
  },
  {
   "orden": 549,
@@ -8176,7 +8724,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 550,
@@ -8191,7 +8740,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ENCUENTRO"
  },
  {
   "orden": 551,
@@ -8207,7 +8757,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "ENCUENTRO"
  },
  {
   "orden": 552,
@@ -8222,7 +8773,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "EL POCILLO"
  },
  {
   "orden": 553,
@@ -8237,7 +8789,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MAÑANITA"
  },
  {
   "orden": 554,
@@ -8252,7 +8805,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA MERCED"
  },
  {
   "orden": 555,
@@ -8267,7 +8821,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA MERCED"
  },
  {
   "orden": 556,
@@ -8283,7 +8838,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "PLAYADITO"
  },
  {
   "orden": 557,
@@ -8298,7 +8854,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA MERCED"
  },
  {
   "orden": 558,
@@ -8313,7 +8870,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA MERCED"
  },
  {
   "orden": 559,
@@ -8326,7 +8884,8 @@
   "img_ancho": 190,
   "img_alto": 278,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ALICANTE"
  },
  {
   "orden": 560,
@@ -8341,7 +8900,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TARAGUI"
  },
  {
   "orden": 561,
@@ -8357,7 +8917,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "MAÑANITA"
  },
  {
   "orden": 562,
@@ -8372,7 +8933,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TUY"
  },
  {
   "orden": 563,
@@ -8385,7 +8947,8 @@
   "img_ancho": 230,
   "img_alto": 314,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LA VIRGINIA"
  },
  {
   "orden": 564,
@@ -8400,7 +8963,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA VIRGINIA"
  },
  {
   "orden": 565,
@@ -8416,7 +8980,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LA VIRGINIA"
  },
  {
   "orden": 566,
@@ -8432,7 +8997,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "PLAYADITO"
  },
  {
   "orden": 567,
@@ -8447,7 +9013,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA MERCED"
  },
  {
   "orden": 568,
@@ -8462,7 +9029,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "EL POCILLO"
  },
  {
   "orden": 569,
@@ -8477,7 +9045,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "EL POCILLO"
  },
  {
   "orden": 570,
@@ -8492,7 +9061,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "EL POCILLO"
  },
  {
   "orden": 571,
@@ -8507,7 +9077,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "EL POCILLO"
  },
  {
   "orden": 572,
@@ -8522,7 +9093,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA VIRGINIA"
  },
  {
   "orden": 573,
@@ -8535,7 +9107,8 @@
   "img_ancho": 210,
   "img_alto": 284,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LA VIRGINIA"
  },
  {
   "orden": 574,
@@ -8550,7 +9123,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TUY"
  },
  {
   "orden": 575,
@@ -8565,7 +9139,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA VIRGINIA"
  },
  {
   "orden": 576,
@@ -8580,7 +9155,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA VIRGINIA"
  },
  {
   "orden": 577,
@@ -8595,7 +9171,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA VIRGINIA"
  },
  {
   "orden": 578,
@@ -8610,7 +9187,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA VIRGINIA"
  },
  {
   "orden": 579,
@@ -8625,7 +9203,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LA VIRGINIA"
  },
  {
   "orden": 580,
@@ -8641,7 +9220,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LA VIRGINIA"
  },
  {
   "orden": 581,
@@ -8657,7 +9237,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LA VIRGINIA"
  },
  {
   "orden": 582,
@@ -8672,7 +9253,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": ""
  },
  {
   "orden": 583,
@@ -8687,7 +9269,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TUTTI"
  },
  {
   "orden": 584,
@@ -8702,7 +9285,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TUTTI"
  },
  {
   "orden": 585,
@@ -8717,7 +9301,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TUTTI"
  },
  {
   "orden": 586,
@@ -8732,7 +9317,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TUTTI"
  },
  {
   "orden": 587,
@@ -8747,7 +9333,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TUTTI"
  },
  {
   "orden": 588,
@@ -8762,7 +9349,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "TUTTI"
  },
  {
   "orden": 589,
@@ -8778,7 +9366,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "TUTTI"
  },
  {
   "orden": 590,
@@ -8794,7 +9383,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "TUTTI"
  },
  {
   "orden": 591,
@@ -8810,7 +9400,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "TUTTI"
  },
  {
   "orden": 592,
@@ -8826,7 +9417,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "FRUTAFIEL"
  },
  {
   "orden": 593,
@@ -8841,7 +9433,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CARA DE PERRO"
  },
  {
   "orden": 594,
@@ -8856,7 +9449,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "EON"
  },
  {
   "orden": 595,
@@ -8871,7 +9465,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "SELADA"
  },
  {
   "orden": 596,
@@ -8886,7 +9481,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GOLDEN SAFT"
  },
  {
   "orden": 597,
@@ -8901,7 +9497,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "FRUTAFIEL"
  },
  {
   "orden": 598,
@@ -8916,7 +9513,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "FRUTAFIEL"
  },
  {
   "orden": 599,
@@ -8931,7 +9529,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "FRUTAFIEL"
  },
  {
   "orden": 600,
@@ -8947,7 +9546,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "FRUTAFIEL"
  },
  {
   "orden": 601,
@@ -8962,7 +9562,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": ""
  },
  {
   "orden": 602,
@@ -8977,7 +9578,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": ""
  },
  {
   "orden": 603,
@@ -8992,7 +9594,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": ""
  },
  {
   "orden": 604,
@@ -9008,7 +9611,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 605,
@@ -9024,7 +9628,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 606,
@@ -9040,7 +9645,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 607,
@@ -9055,7 +9661,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 608,
@@ -9070,7 +9677,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 609,
@@ -9085,7 +9693,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "COLOSAL"
  },
  {
   "orden": 610,
@@ -9101,7 +9710,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "COLOSAL"
  },
  {
   "orden": 611,
@@ -9116,7 +9726,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 612,
@@ -9129,7 +9740,8 @@
   "img_ancho": 186,
   "img_alto": 268,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 613,
@@ -9144,7 +9756,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 614,
@@ -9157,7 +9770,8 @@
   "img_ancho": 280,
   "img_alto": 346,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 615,
@@ -9172,7 +9786,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "INYSA"
  },
  {
   "orden": 616,
@@ -9187,7 +9802,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 617,
@@ -9200,7 +9816,8 @@
   "img_ancho": 188,
   "img_alto": 272,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 618,
@@ -9213,7 +9830,8 @@
   "img_ancho": 204,
   "img_alto": 324,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "CELUSAL"
  },
  {
   "orden": 619,
@@ -9228,7 +9846,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CELUSAL"
  },
  {
   "orden": 620,
@@ -9243,7 +9862,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CELUSAL"
  },
  {
   "orden": 621,
@@ -9256,7 +9876,8 @@
   "img_ancho": 126,
   "img_alto": 278,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "CELUSAL"
  },
  {
   "orden": 622,
@@ -9271,7 +9892,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CELUSAL"
  },
  {
   "orden": 623,
@@ -9286,7 +9908,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CELUSAL"
  },
  {
   "orden": 624,
@@ -9301,7 +9924,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CELUSAL"
  },
  {
   "orden": 625,
@@ -9316,7 +9940,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GENSER"
  },
  {
   "orden": 626,
@@ -9331,7 +9956,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GENSER"
  },
  {
   "orden": 627,
@@ -9346,7 +9972,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GENSER"
  },
  {
   "orden": 628,
@@ -9361,7 +9988,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GENSER"
  },
  {
   "orden": 629,
@@ -9376,7 +10004,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GENSER"
  },
  {
   "orden": 630,
@@ -9391,7 +10020,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CELUSAL"
  },
  {
   "orden": 631,
@@ -9406,7 +10036,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CELUSAL"
  },
  {
   "orden": 632,
@@ -9421,7 +10052,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CELUSAL"
  },
  {
   "orden": 633,
@@ -9434,7 +10066,8 @@
   "img_ancho": 320,
   "img_alto": 134,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 634,
@@ -9449,7 +10082,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 635,
@@ -9464,7 +10098,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 636,
@@ -9477,7 +10112,8 @@
   "img_ancho": 208,
   "img_alto": 254,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ALICANTE"
  },
  {
   "orden": 637,
@@ -9492,7 +10128,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 638,
@@ -9507,7 +10144,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 639,
@@ -9522,7 +10160,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ALICANTE"
  },
  {
   "orden": 640,
@@ -9537,7 +10176,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 641,
@@ -9550,7 +10190,8 @@
   "img_ancho": 194,
   "img_alto": 272,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 642,
@@ -9565,7 +10206,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 643,
@@ -9580,7 +10222,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 644,
@@ -9596,7 +10239,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 645,
@@ -9611,7 +10255,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 646,
@@ -9626,7 +10271,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 647,
@@ -9639,7 +10285,8 @@
   "img_ancho": 186,
   "img_alto": 272,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 648,
@@ -9655,7 +10302,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 649,
@@ -9668,7 +10316,8 @@
   "img_ancho": 198,
   "img_alto": 276,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 650,
@@ -9681,7 +10330,8 @@
   "img_ancho": 198,
   "img_alto": 276,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 651,
@@ -9696,7 +10346,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 652,
@@ -9711,7 +10362,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "arriba"
-  ]
+  ],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 653,
@@ -9726,7 +10378,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "arriba"
-  ]
+  ],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 654,
@@ -9739,7 +10392,8 @@
   "img_ancho": 190,
   "img_alto": 278,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 655,
@@ -9752,7 +10406,8 @@
   "img_ancho": 314,
   "img_alto": 350,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 656,
@@ -9767,7 +10422,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 657,
@@ -9780,7 +10436,8 @@
   "img_ancho": 188,
   "img_alto": 270,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 658,
@@ -9795,7 +10452,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 659,
@@ -9808,7 +10466,8 @@
   "img_ancho": 316,
   "img_alto": 122,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ESPECIES CENTURION"
  },
  {
   "orden": 660,
@@ -9823,7 +10482,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "GUADIX"
  },
  {
   "orden": 661,
@@ -9838,7 +10498,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 662,
@@ -9853,7 +10514,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 663,
@@ -9868,7 +10530,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 664,
@@ -9884,7 +10547,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "CONDOR"
  },
  {
   "orden": 665,
@@ -9899,7 +10563,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CONDOR"
  },
  {
   "orden": 666,
@@ -9912,7 +10577,8 @@
   "img_ancho": 182,
   "img_alto": 292,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LEKEMEYER"
  },
  {
   "orden": 667,
@@ -9930,7 +10596,8 @@
    "izquierda",
    "abajo",
    "arriba"
-  ]
+  ],
+  "marca": "LOEKEMEYER"
  },
  {
   "orden": 668,
@@ -9945,7 +10612,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 669,
@@ -9960,7 +10628,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LOEKEMEYER"
  },
  {
   "orden": 670,
@@ -9978,7 +10647,8 @@
    "izquierda",
    "abajo",
    "arriba"
-  ]
+  ],
+  "marca": "LOEKEMEYER"
  },
  {
   "orden": 671,
@@ -9996,7 +10666,8 @@
    "izquierda",
    "abajo",
    "arriba"
-  ]
+  ],
+  "marca": "LOEKEMEYER"
  },
  {
   "orden": 672,
@@ -10011,7 +10682,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LOEKEMEYER"
  },
  {
   "orden": 673,
@@ -10026,7 +10698,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "FLORIDA"
  },
  {
   "orden": 674,
@@ -10042,7 +10715,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 675,
@@ -10058,7 +10732,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 676,
@@ -10073,7 +10748,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 677,
@@ -10088,7 +10764,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 678,
@@ -10101,7 +10778,8 @@
   "img_ancho": 278,
   "img_alto": 180,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "SAMANTHA"
  },
  {
   "orden": 679,
@@ -10117,7 +10795,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 680,
@@ -10133,7 +10812,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 681,
@@ -10149,7 +10829,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 682,
@@ -10164,7 +10845,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "FLORIDA"
  },
  {
   "orden": 683,
@@ -10182,7 +10864,8 @@
    "izquierda",
    "abajo",
    "arriba"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 684,
@@ -10198,7 +10881,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 685,
@@ -10213,7 +10897,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "GUADIX"
  },
  {
   "orden": 686,
@@ -10229,7 +10914,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "GUADIX"
  },
  {
   "orden": 687,
@@ -10244,7 +10930,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 688,
@@ -10260,7 +10947,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 689,
@@ -10275,7 +10963,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 690,
@@ -10291,7 +10980,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "TECNOCOM"
  },
  {
   "orden": 691,
@@ -10304,7 +10994,8 @@
   "img_ancho": 386,
   "img_alto": 290,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 692,
@@ -10319,7 +11010,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 693,
@@ -10332,7 +11024,8 @@
   "img_ancho": 138,
   "img_alto": 96,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 694,
@@ -10345,7 +11038,8 @@
   "img_ancho": 390,
   "img_alto": 264,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 695,
@@ -10361,7 +11055,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 696,
@@ -10376,7 +11071,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 697,
@@ -10392,7 +11088,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 698,
@@ -10408,7 +11105,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "GUADIX"
  },
  {
   "orden": 699,
@@ -10424,7 +11122,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "SAMANTHA"
  },
  {
   "orden": 700,
@@ -10439,7 +11138,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 701,
@@ -10454,7 +11154,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "SUKA"
  },
  {
   "orden": 702,
@@ -10469,7 +11170,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 703,
@@ -10482,7 +11184,8 @@
   "img_ancho": 170,
   "img_alto": 82,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 704,
@@ -10497,7 +11200,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 705,
@@ -10512,7 +11216,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "FLORIDA"
  },
  {
   "orden": 706,
@@ -10528,7 +11233,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 707,
@@ -10541,7 +11247,8 @@
   "img_ancho": 312,
   "img_alto": 236,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "FLORIDA"
  },
  {
   "orden": 708,
@@ -10556,7 +11263,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "FLORIDA"
  },
  {
   "orden": 709,
@@ -10571,7 +11279,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "FLORIDA"
  },
  {
   "orden": 710,
@@ -10586,7 +11295,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "SAMANTHA"
  },
  {
   "orden": 711,
@@ -10599,7 +11309,8 @@
   "img_ancho": 242,
   "img_alto": 206,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "FLORIDA"
  },
  {
   "orden": 712,
@@ -10612,7 +11323,8 @@
   "img_ancho": 258,
   "img_alto": 118,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "FLORIDA"
  },
  {
   "orden": 713,
@@ -10625,7 +11337,8 @@
   "img_ancho": 256,
   "img_alto": 118,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "FLORIDA"
  },
  {
   "orden": 714,
@@ -10638,7 +11351,8 @@
   "img_ancho": 242,
   "img_alto": 206,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "FLORIDA"
  },
  {
   "orden": 715,
@@ -10653,7 +11367,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "SAMANTHA"
  },
  {
   "orden": 716,
@@ -10668,7 +11383,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "FLORIDA"
  },
  {
   "orden": 717,
@@ -10684,7 +11400,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "SAMANTHA"
  },
  {
   "orden": 718,
@@ -10699,7 +11416,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "EXTRALIMP"
  },
  {
   "orden": 719,
@@ -10715,7 +11433,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 720,
@@ -10730,7 +11449,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 721,
@@ -10745,7 +11465,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 722,
@@ -10760,7 +11481,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 723,
@@ -10775,7 +11497,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 724,
@@ -10790,7 +11513,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 725,
@@ -10806,7 +11530,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 726,
@@ -10822,7 +11547,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 727,
@@ -10837,7 +11563,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 728,
@@ -10852,7 +11579,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 729,
@@ -10867,7 +11595,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 730,
@@ -10882,7 +11611,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 731,
@@ -10897,7 +11627,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 732,
@@ -10912,7 +11643,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 733,
@@ -10927,7 +11659,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 734,
@@ -10942,7 +11675,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 735,
@@ -10957,7 +11691,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 736,
@@ -10973,7 +11708,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LHERITIER"
  },
  {
   "orden": 737,
@@ -10988,7 +11724,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ENTRENUTS"
  },
  {
   "orden": 738,
@@ -11004,7 +11741,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "ENTRENUTS"
  },
  {
   "orden": 739,
@@ -11019,7 +11757,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ENTRENUTS"
  },
  {
   "orden": 740,
@@ -11034,7 +11773,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ENTRENUTS"
  },
  {
   "orden": 741,
@@ -11049,7 +11789,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ENTRENUTS"
  },
  {
   "orden": 742,
@@ -11064,7 +11805,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ENTRENUTS"
  },
  {
   "orden": 743,
@@ -11079,7 +11821,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ENTRENUTS"
  },
  {
   "orden": 744,
@@ -11094,7 +11837,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ENTRENUTS"
  },
  {
   "orden": 745,
@@ -11109,7 +11853,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ENTRENUTS"
  },
  {
   "orden": 746,
@@ -11124,7 +11869,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ENTRENUTS"
  },
  {
   "orden": 747,
@@ -11137,7 +11883,8 @@
   "img_ancho": 166,
   "img_alto": 278,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ENTRENUTS"
  },
  {
   "orden": 748,
@@ -11152,7 +11899,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ENTRENUTS"
  },
  {
   "orden": 749,
@@ -11165,7 +11913,8 @@
   "img_ancho": 242,
   "img_alto": 332,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ENTRENUTS"
  },
  {
   "orden": 750,
@@ -11180,7 +11929,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ENTRENUTS"
  },
  {
   "orden": 751,
@@ -11193,7 +11943,8 @@
   "img_ancho": 214,
   "img_alto": 280,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": ""
  },
  {
   "orden": 752,
@@ -11208,7 +11959,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": ""
  },
  {
   "orden": 753,
@@ -11224,7 +11976,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": ""
  },
  {
   "orden": 754,
@@ -11239,7 +11992,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": ""
  },
  {
   "orden": 755,
@@ -11254,7 +12008,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "HAS"
  },
  {
   "orden": 756,
@@ -11270,7 +12025,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "UPPER CROCK"
  },
  {
   "orden": 757,
@@ -11286,7 +12042,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "UPPER CROCK"
  },
  {
   "orden": 758,
@@ -11301,7 +12058,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MASTER CROCK"
  },
  {
   "orden": 759,
@@ -11316,7 +12074,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "UPPER CROCK"
  },
  {
   "orden": 760,
@@ -11331,7 +12090,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "BIOHAS"
  },
  {
   "orden": 761,
@@ -11346,7 +12106,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "UPPER CROCK"
  },
  {
   "orden": 762,
@@ -11361,7 +12122,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CHASQUE"
  },
  {
   "orden": 763,
@@ -11374,7 +12136,8 @@
   "img_ancho": 222,
   "img_alto": 336,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "MASTER CROCK"
  },
  {
   "orden": 764,
@@ -11389,7 +12152,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "HAS"
  },
  {
   "orden": 765,
@@ -11404,7 +12168,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "HAS"
  },
  {
   "orden": 766,
@@ -11419,7 +12184,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "HAS"
  },
  {
   "orden": 767,
@@ -11434,7 +12200,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "POOPY PETS"
  },
  {
   "orden": 768,
@@ -11449,7 +12216,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MI CHIFUS"
  },
  {
   "orden": 769,
@@ -11464,7 +12232,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "CHASQUE"
  },
  {
   "orden": 770,
@@ -11479,7 +12248,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "UPPER CROCK"
  },
  {
   "orden": 771,
@@ -11494,7 +12264,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MASTER CROCK"
  },
  {
   "orden": 772,
@@ -11509,7 +12280,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "HUCAL"
  },
  {
   "orden": 773,
@@ -11524,7 +12296,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "HUCAL"
  },
  {
   "orden": 774,
@@ -11539,7 +12312,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": ""
  },
  {
   "orden": 775,
@@ -11554,7 +12328,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "FELPITA"
  },
  {
   "orden": 776,
@@ -11570,7 +12345,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "FELPITA"
  },
  {
   "orden": 777,
@@ -11586,7 +12362,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "FELPITA"
  },
  {
   "orden": 778,
@@ -11602,7 +12379,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "ELEGANTE"
  },
  {
   "orden": 779,
@@ -11615,7 +12393,8 @@
   "img_ancho": 196,
   "img_alto": 216,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "SULLEG"
  },
  {
   "orden": 780,
@@ -11631,7 +12410,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "SULLEG"
  },
  {
   "orden": 781,
@@ -11644,7 +12424,8 @@
   "img_ancho": 356,
   "img_alto": 262,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ELEGANTE"
  },
  {
   "orden": 782,
@@ -11659,7 +12440,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ELEGANTE"
  },
  {
   "orden": 783,
@@ -11674,7 +12456,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ELEGANTE"
  },
  {
   "orden": 784,
@@ -11689,7 +12472,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "ELEGANTE"
  },
  {
   "orden": 785,
@@ -11705,7 +12489,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "FELPITA"
  },
  {
   "orden": 786,
@@ -11718,7 +12503,8 @@
   "img_ancho": 302,
   "img_alto": 186,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "VERITAS"
  },
  {
   "orden": 787,
@@ -11733,7 +12519,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "VERITAS"
  },
  {
   "orden": 788,
@@ -11746,7 +12533,8 @@
   "img_ancho": 406,
   "img_alto": 332,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "VERITAS"
  },
  {
   "orden": 789,
@@ -11762,7 +12550,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "VERITAS"
  },
  {
   "orden": 790,
@@ -11775,7 +12564,8 @@
   "img_ancho": 360,
   "img_alto": 266,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "VERITAS"
  },
  {
   "orden": 791,
@@ -11790,7 +12580,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "VERITAS"
  },
  {
   "orden": 792,
@@ -11803,7 +12594,8 @@
   "img_ancho": 116,
   "img_alto": 288,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "VERITAS"
  },
  {
   "orden": 793,
@@ -11818,7 +12610,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "VERITAS"
  },
  {
   "orden": 794,
@@ -11833,7 +12626,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "VERITAS"
  },
  {
   "orden": 795,
@@ -11848,7 +12642,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "VERITAS"
  },
  {
   "orden": 796,
@@ -11863,7 +12658,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "VERITAS"
  },
  {
   "orden": 797,
@@ -11878,7 +12674,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "VERITAS"
  },
  {
   "orden": 798,
@@ -11893,7 +12690,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "VERITAS"
  },
  {
   "orden": 799,
@@ -11909,7 +12707,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "VERITAS"
  },
  {
   "orden": 800,
@@ -11922,7 +12721,8 @@
   "img_ancho": 98,
   "img_alto": 308,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "VERITAS"
  },
  {
   "orden": 801,
@@ -11937,7 +12737,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "VERITAS"
  },
  {
   "orden": 802,
@@ -11952,7 +12753,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "VERITAS"
  },
  {
   "orden": 803,
@@ -11967,7 +12769,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "VERITAS"
  },
  {
   "orden": 804,
@@ -11982,7 +12785,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "VERITAS"
  },
  {
   "orden": 805,
@@ -11995,7 +12799,8 @@
   "img_ancho": 104,
   "img_alto": 236,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "VERITAS"
  },
  {
   "orden": 806,
@@ -12010,7 +12815,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "VERITAS"
  },
  {
   "orden": 807,
@@ -12025,7 +12831,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "VERITAS"
  },
  {
   "orden": 808,
@@ -12040,7 +12847,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "VERITAS"
  },
  {
   "orden": 809,
@@ -12053,7 +12861,8 @@
   "img_ancho": 386,
   "img_alto": 334,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "VERITAS"
  },
  {
   "orden": 810,
@@ -12068,7 +12877,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "VERITAS"
  },
  {
   "orden": 811,
@@ -12083,7 +12893,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "VO5"
  },
  {
   "orden": 812,
@@ -12098,7 +12909,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "VO5"
  },
  {
   "orden": 813,
@@ -12113,7 +12925,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "VO5"
  },
  {
   "orden": 814,
@@ -12128,7 +12941,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "VO5"
  },
  {
   "orden": 815,
@@ -12144,7 +12958,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "VO5"
  },
  {
   "orden": 816,
@@ -12159,7 +12974,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "VO5"
  },
  {
   "orden": 817,
@@ -12174,7 +12990,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "VO5"
  },
  {
   "orden": 818,
@@ -12189,7 +13006,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "VO5"
  },
  {
   "orden": 819,
@@ -12204,7 +13022,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "VO5"
  },
  {
   "orden": 820,
@@ -12217,7 +13036,8 @@
   "img_ancho": 134,
   "img_alto": 342,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "VO5"
  },
  {
   "orden": 821,
@@ -12230,7 +13050,8 @@
   "img_ancho": 306,
   "img_alto": 334,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "VO5"
  },
  {
   "orden": 822,
@@ -12245,7 +13066,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "VO5"
  },
  {
   "orden": 823,
@@ -12260,7 +13082,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "VO5"
  },
  {
   "orden": 824,
@@ -12275,7 +13098,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "VERITAS"
  },
  {
   "orden": 825,
@@ -12290,7 +13114,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "HADIBELL"
  },
  {
   "orden": 826,
@@ -12305,7 +13130,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "HADIBELL"
  },
  {
   "orden": 827,
@@ -12320,7 +13146,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "HADIBELL"
  },
  {
   "orden": 828,
@@ -12335,7 +13162,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "HADIBELL"
  },
  {
   "orden": 829,
@@ -12350,7 +13178,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "HADIBELL"
  },
  {
   "orden": 830,
@@ -12365,7 +13194,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "HADIBELL"
  },
  {
   "orden": 831,
@@ -12380,7 +13210,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "HADIBELL"
  },
  {
   "orden": 832,
@@ -12395,7 +13226,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "HADIBELL"
  },
  {
   "orden": 833,
@@ -12411,7 +13243,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LADYSOFT"
  },
  {
   "orden": 834,
@@ -12426,7 +13259,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 835,
@@ -12441,7 +13275,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 836,
@@ -12456,7 +13291,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 837,
@@ -12469,7 +13305,8 @@
   "img_ancho": 204,
   "img_alto": 140,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 838,
@@ -12485,7 +13322,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 839,
@@ -12501,7 +13339,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 840,
@@ -12516,7 +13355,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 841,
@@ -12532,7 +13372,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": ""
  },
  {
   "orden": 842,
@@ -12548,7 +13389,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "SAMANTHA"
  },
  {
   "orden": 843,
@@ -12564,7 +13406,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "SAMANTHA"
  },
  {
   "orden": 844,
@@ -12579,7 +13422,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "SAMANTHA"
  },
  {
   "orden": 845,
@@ -12592,7 +13436,8 @@
   "img_ancho": 252,
   "img_alto": 280,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "SAMANTHA"
  },
  {
   "orden": 846,
@@ -12605,7 +13450,8 @@
   "img_ancho": 252,
   "img_alto": 280,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "SAMANTHA"
  },
  {
   "orden": 847,
@@ -12621,7 +13467,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "SAMANTHA"
  },
  {
   "orden": 848,
@@ -12636,7 +13483,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "SAMANTHA"
  },
  {
   "orden": 849,
@@ -12649,7 +13497,8 @@
   "img_ancho": 390,
   "img_alto": 272,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "SAMANTHA"
  },
  {
   "orden": 850,
@@ -12662,7 +13511,8 @@
   "img_ancho": 202,
   "img_alto": 150,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "SAMANTHA"
  },
  {
   "orden": 851,
@@ -12677,7 +13527,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "SAMANTHA"
  },
  {
   "orden": 852,
@@ -12693,7 +13544,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "SAMANTHA"
  },
  {
   "orden": 853,
@@ -12706,7 +13558,8 @@
   "img_ancho": 212,
   "img_alto": 110,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "SAMANTHA"
  },
  {
   "orden": 854,
@@ -12719,7 +13572,8 @@
   "img_ancho": 204,
   "img_alto": 184,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "SAMANTHA"
  },
  {
   "orden": 855,
@@ -12735,7 +13589,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "SAMANTHA"
  },
  {
   "orden": 856,
@@ -12748,7 +13603,8 @@
   "img_ancho": 72,
   "img_alto": 206,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "SAMANTHA"
  },
  {
   "orden": 857,
@@ -12763,7 +13619,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "SAMANTHA"
  },
  {
   "orden": 858,
@@ -12776,7 +13633,8 @@
   "img_ancho": 258,
   "img_alto": 274,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "SAMANTHA"
  },
  {
   "orden": 859,
@@ -12789,7 +13647,8 @@
   "img_ancho": 76,
   "img_alto": 194,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 860,
@@ -12805,7 +13664,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 861,
@@ -12818,7 +13678,8 @@
   "img_ancho": 164,
   "img_alto": 212,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 862,
@@ -12833,7 +13694,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 863,
@@ -12849,7 +13711,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 864,
@@ -12865,7 +13728,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 865,
@@ -12880,7 +13744,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 866,
@@ -12893,7 +13758,8 @@
   "img_ancho": 194,
   "img_alto": 132,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "SAMANTHA"
  },
  {
   "orden": 867,
@@ -12908,7 +13774,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 868,
@@ -12923,7 +13790,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 869,
@@ -12939,7 +13807,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 870,
@@ -12955,7 +13824,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 871,
@@ -12970,7 +13840,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 872,
@@ -12985,7 +13856,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 873,
@@ -12998,7 +13870,8 @@
   "img_ancho": 288,
   "img_alto": 270,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 874,
@@ -13011,7 +13884,8 @@
   "img_ancho": 212,
   "img_alto": 116,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 875,
@@ -13027,7 +13901,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 876,
@@ -13043,7 +13918,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "SAMANTHA"
  },
  {
   "orden": 877,
@@ -13058,7 +13934,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 878,
@@ -13071,7 +13948,8 @@
   "img_ancho": 200,
   "img_alto": 176,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 879,
@@ -13086,7 +13964,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "SAMANTHA"
  },
  {
   "orden": 880,
@@ -13102,7 +13981,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 881,
@@ -13117,7 +13997,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 882,
@@ -13130,7 +14011,8 @@
   "img_ancho": 172,
   "img_alto": 210,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "SAMANTHA"
  },
  {
   "orden": 883,
@@ -13145,7 +14027,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 884,
@@ -13160,7 +14043,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "SAMANTHA"
  },
  {
   "orden": 885,
@@ -13173,7 +14057,8 @@
   "img_ancho": 190,
   "img_alto": 352,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "SAMANTHA"
  },
  {
   "orden": 886,
@@ -13188,7 +14073,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GIGANTE"
  },
  {
   "orden": 887,
@@ -13203,7 +14089,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GIGANTE"
  },
  {
   "orden": 888,
@@ -13216,7 +14103,8 @@
   "img_ancho": 368,
   "img_alto": 150,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "GIGANTE"
  },
  {
   "orden": 889,
@@ -13231,7 +14119,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GIGANTE"
  },
  {
   "orden": 890,
@@ -13246,7 +14135,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GIGANTE"
  },
  {
   "orden": 891,
@@ -13261,7 +14151,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GIGANTE"
  },
  {
   "orden": 892,
@@ -13276,7 +14167,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GIGANTE"
  },
  {
   "orden": 893,
@@ -13291,7 +14183,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GIGANTE"
  },
  {
   "orden": 894,
@@ -13306,7 +14199,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GIGANTE"
  },
  {
   "orden": 895,
@@ -13321,7 +14215,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GIGANTE"
  },
  {
   "orden": 896,
@@ -13336,7 +14231,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GIGANTE"
  },
  {
   "orden": 897,
@@ -13351,7 +14247,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GIGANTE"
  },
  {
   "orden": 898,
@@ -13367,7 +14264,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 899,
@@ -13382,7 +14280,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 900,
@@ -13398,7 +14297,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 901,
@@ -13411,7 +14311,8 @@
   "img_ancho": 310,
   "img_alto": 234,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 902,
@@ -13424,7 +14325,8 @@
   "img_ancho": 310,
   "img_alto": 234,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 903,
@@ -13439,7 +14341,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "X-5"
  },
  {
   "orden": 904,
@@ -13454,7 +14357,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "X-5"
  },
  {
   "orden": 905,
@@ -13469,7 +14373,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "X-5"
  },
  {
   "orden": 906,
@@ -13484,7 +14389,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "X-5"
  },
  {
   "orden": 907,
@@ -13497,7 +14403,8 @@
   "img_ancho": 222,
   "img_alto": 258,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "X-5"
  },
  {
   "orden": 908,
@@ -13512,7 +14419,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "JARDIN"
  },
  {
   "orden": 909,
@@ -13527,7 +14435,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "JARDIN"
  },
  {
   "orden": 910,
@@ -13542,7 +14451,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "JARDIN"
  },
  {
   "orden": 911,
@@ -13557,7 +14467,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "JARDIN"
  },
  {
   "orden": 912,
@@ -13572,7 +14483,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "X-5"
  },
  {
   "orden": 913,
@@ -13585,7 +14497,8 @@
   "img_ancho": 292,
   "img_alto": 140,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "BORA"
  },
  {
   "orden": 914,
@@ -13600,7 +14513,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "BORA"
  },
  {
   "orden": 915,
@@ -13615,7 +14529,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "BORA"
  },
  {
   "orden": 916,
@@ -13630,7 +14545,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "BORA"
  },
  {
   "orden": 917,
@@ -13645,7 +14561,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "BORA"
  },
  {
   "orden": 918,
@@ -13661,7 +14578,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "BORA"
  },
  {
   "orden": 919,
@@ -13676,7 +14594,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "BORA"
  },
  {
   "orden": 920,
@@ -13691,7 +14610,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "BORA"
  },
  {
   "orden": 921,
@@ -13706,7 +14626,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "BORA"
  },
  {
   "orden": 922,
@@ -13721,7 +14642,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "BORA"
  },
  {
   "orden": 923,
@@ -13734,7 +14656,8 @@
   "img_ancho": 248,
   "img_alto": 264,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "BORA"
  },
  {
   "orden": 924,
@@ -13747,7 +14670,8 @@
   "img_ancho": 178,
   "img_alto": 266,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "BORA"
  },
  {
   "orden": 925,
@@ -13762,7 +14686,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "JARDIN"
  },
  {
   "orden": 926,
@@ -13777,7 +14702,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "JARDIN"
  },
  {
   "orden": 927,
@@ -13792,7 +14718,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "JARDIN"
  },
  {
   "orden": 928,
@@ -13807,7 +14734,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "JARDIN"
  },
  {
   "orden": 929,
@@ -13822,7 +14750,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "JARDIN"
  },
  {
   "orden": 930,
@@ -13837,7 +14766,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "JARDIN"
  },
  {
   "orden": 931,
@@ -13852,7 +14782,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "JARDIN"
  },
  {
   "orden": 932,
@@ -13867,7 +14798,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "BORA"
  },
  {
   "orden": 933,
@@ -13882,7 +14814,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "BORA"
  },
  {
   "orden": 934,
@@ -13897,7 +14830,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "BORA"
  },
  {
   "orden": 935,
@@ -13910,7 +14844,8 @@
   "img_ancho": 220,
   "img_alto": 240,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "BORA"
  },
  {
   "orden": 936,
@@ -13925,7 +14860,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "BORA"
  },
  {
   "orden": 937,
@@ -13940,7 +14876,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "JARDIN"
  },
  {
   "orden": 938,
@@ -13955,7 +14892,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "X-5"
  },
  {
   "orden": 939,
@@ -13970,7 +14908,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "X-5"
  },
  {
   "orden": 940,
@@ -13985,7 +14924,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "X-5"
  },
  {
   "orden": 941,
@@ -14000,7 +14940,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "BORA"
  },
  {
   "orden": 942,
@@ -14015,7 +14956,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "BORA"
  },
  {
   "orden": 943,
@@ -14030,7 +14972,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "BORA"
  },
  {
   "orden": 944,
@@ -14045,7 +14988,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "JARDIN"
  },
  {
   "orden": 945,
@@ -14061,7 +15005,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 946,
@@ -14076,7 +15021,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 947,
@@ -14091,7 +15037,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "SKIP"
  },
  {
   "orden": 948,
@@ -14106,7 +15053,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GIGANTE"
  },
  {
   "orden": 949,
@@ -14121,7 +15069,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GIGANTE"
  },
  {
   "orden": 950,
@@ -14136,7 +15085,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GIGANTE"
  },
  {
   "orden": 951,
@@ -14151,7 +15101,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 952,
@@ -14166,7 +15117,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 953,
@@ -14179,7 +15131,8 @@
   "img_ancho": 76,
   "img_alto": 194,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 954,
@@ -14194,7 +15147,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GIGANTE"
  },
  {
   "orden": 955,
@@ -14209,7 +15163,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GIGANTE"
  },
  {
   "orden": 956,
@@ -14222,7 +15177,8 @@
   "img_ancho": 126,
   "img_alto": 292,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LIMPIALIN"
  },
  {
   "orden": 957,
@@ -14237,7 +15193,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LIMPIALIN"
  },
  {
   "orden": 958,
@@ -14252,7 +15209,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "X-5"
  },
  {
   "orden": 959,
@@ -14268,7 +15226,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "MULTIMAX"
  },
  {
   "orden": 960,
@@ -14283,7 +15242,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MULTIMAX"
  },
  {
   "orden": 961,
@@ -14298,7 +15258,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "I LOVE BICARBONATO"
  },
  {
   "orden": 962,
@@ -14313,7 +15274,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MULTIMAX"
  },
  {
   "orden": 963,
@@ -14328,7 +15290,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MULTIMAX"
  },
  {
   "orden": 964,
@@ -14343,7 +15306,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MULTIMAX"
  },
  {
   "orden": 965,
@@ -14358,7 +15322,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MULTIMAX"
  },
  {
   "orden": 966,
@@ -14373,7 +15338,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MULTIMAX"
  },
  {
   "orden": 967,
@@ -14388,7 +15354,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MULTIMAX"
  },
  {
   "orden": 968,
@@ -14403,7 +15370,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MULTIMAX"
  },
  {
   "orden": 969,
@@ -14419,7 +15387,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "MULTIMAX"
  },
  {
   "orden": 970,
@@ -14434,7 +15403,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MULTIMAX"
  },
  {
   "orden": 971,
@@ -14449,7 +15419,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MULTIMAX"
  },
  {
   "orden": 972,
@@ -14464,7 +15435,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "MULTIMAX"
  },
  {
   "orden": 973,
@@ -14479,7 +15451,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "PURIC AIR"
  },
  {
   "orden": 974,
@@ -14494,7 +15467,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "PURIC AIR"
  },
  {
   "orden": 975,
@@ -14509,7 +15483,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "PURIC AIR"
  },
  {
   "orden": 976,
@@ -14524,7 +15499,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "PURIC AIR"
  },
  {
   "orden": 977,
@@ -14539,7 +15515,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "BORA"
  },
  {
   "orden": 978,
@@ -14552,7 +15529,8 @@
   "img_ancho": 146,
   "img_alto": 280,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "JARDIN"
  },
  {
   "orden": 979,
@@ -14568,7 +15546,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "PURIC AIR"
  },
  {
   "orden": 980,
@@ -14581,7 +15560,8 @@
   "img_ancho": 232,
   "img_alto": 294,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "SAMANTHA"
  },
  {
   "orden": 981,
@@ -14596,7 +15576,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 982,
@@ -14611,7 +15592,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 983,
@@ -14626,7 +15608,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GIGANTE"
  },
  {
   "orden": 984,
@@ -14641,7 +15624,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "GIGANTE"
  },
  {
   "orden": 985,
@@ -14654,7 +15638,8 @@
   "img_ancho": 176,
   "img_alto": 216,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 986,
@@ -14667,7 +15652,8 @@
   "img_ancho": 76,
   "img_alto": 194,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 987,
@@ -14682,7 +15668,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "BORA"
  },
  {
   "orden": 988,
@@ -14695,7 +15682,8 @@
   "img_ancho": 28,
   "img_alto": 340,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 989,
@@ -14710,7 +15698,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "X-5"
  },
  {
   "orden": 990,
@@ -14725,7 +15714,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "BORA"
  },
  {
   "orden": 991,
@@ -14740,7 +15730,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "JARDIN"
  },
  {
   "orden": 992,
@@ -14755,7 +15746,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "JARDIN"
  },
  {
   "orden": 993,
@@ -14770,7 +15762,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "JARDIN"
  },
  {
   "orden": 994,
@@ -14785,7 +15778,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "JARDIN"
  },
  {
   "orden": 995,
@@ -14798,7 +15792,8 @@
   "img_ancho": 272,
   "img_alto": 288,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "BORA"
  },
  {
   "orden": 996,
@@ -14813,7 +15808,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "BORA"
  },
  {
   "orden": 997,
@@ -14828,7 +15824,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "JARDIN"
  },
  {
   "orden": 998,
@@ -14841,7 +15838,8 @@
   "img_ancho": 176,
   "img_alto": 216,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 999,
@@ -14856,7 +15854,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
-  ]
+  ],
+  "marca": "LA PORTEÑA"
  },
  {
   "orden": 1000,
@@ -14872,7 +15871,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "DESTICLOR"
  },
  {
   "orden": 1001,
@@ -14888,7 +15888,8 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "DSG"
  },
  {
   "orden": 1002,
@@ -14903,7 +15904,8 @@
   "posible_recorte": true,
   "bordes_cortados": [
    "derecha"
-  ]
+  ],
+  "marca": "FELPITA"
  },
  {
   "orden": 1003,
@@ -14916,7 +15918,8 @@
   "img_ancho": 162,
   "img_alto": 350,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "CIF"
  },
  {
   "orden": 1004,
@@ -14929,7 +15932,8 @@
   "img_ancho": 162,
   "img_alto": 350,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "CIF"
  },
  {
   "orden": 1005,
@@ -14942,7 +15946,8 @@
   "img_ancho": 306,
   "img_alto": 228,
   "posible_recorte": false,
-  "bordes_cortados": []
+  "bordes_cortados": [],
+  "marca": "ALA"
  },
  {
   "orden": 1006,
@@ -14958,6 +15963,7 @@
   "bordes_cortados": [
    "derecha",
    "abajo"
-  ]
+  ],
+  "marca": "I LOVE BICARBONATO"
  }
 ]

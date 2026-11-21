@@ -241,6 +241,15 @@ def tarjeta(c, x, y, p):
     toks = p['nombre'].split()
     k = next((i for i, t in enumerate(toks) if i > 0 and (t.upper() == 'X' or _re.search(r'\d', t))), len(toks))
     princ, pres = ' '.join(toks[:k]), ' '.join(toks[k:])
+    marca = (p.get('marca') or '').strip()
+    if marca:
+        for campo in ('pres', 'princ'):
+            v = pres if campo == 'pres' else princ
+            if v.upper().endswith(marca.upper()):
+                v = v[:len(v) - len(marca)].rstrip()
+                if campo == 'pres': pres = v
+                else: princ = v
+                break
     size, lead = 7.8, 9.4
     lineas = texto_envuelto(c, princ, 'Inter-Bold', size, CARD_W - 2 * pad, 2)
     ty = by - 5 - 12
@@ -251,6 +260,11 @@ def tarjeta(c, x, y, p):
         pl = texto_envuelto(c, pres, 'Inter', 7, CARD_W - 2 * pad, 1)[0]
         c.setFillColor(GREY); c.setFont('Inter', 7)
         c.drawCentredString(x + CARD_W / 2, ty - len(lineas) * lead - 1, pl)
+    ny = ty - len(lineas) * lead - (9 if pres else 0) - 1
+    if marca:
+        c.setFillColor(TEAL_DARK)
+        m_ = texto_envuelto(c, marca.upper(), 'Inter-Bold', 6.8, CARD_W - 2 * pad, 1)[0]
+        c.setFont('Inter-Bold', 6.8); c.drawCentredString(x + CARD_W / 2, ny, m_)
     # código discreto en la esquina inferior derecha
     cod = p['codigo']
     txt = cod if cod.upper().startswith('NUEVO') else f'Cód. {cod}'

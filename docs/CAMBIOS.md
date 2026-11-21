@@ -249,3 +249,11 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 6. Pie: se quitó "Consultar disponibilidad". Queda TUMALAC DISTRIBUIDORA · Instagram + número de página.
 - Captura: `docs/capturas/pagina2_v2.17.png`.
 - Limitación: la marca no se separa en negrita (no hay campo de marca en los datos; la marca viene dentro de la presentación).
+
+## v2.18 — Marca por producto (Excel del cliente)
+- Fuente: `data/fuentes/plantillaPreciosCompleta.xlsx` (código, descripción, marca). Script: `src/aplicar_marcas.py` (cruza por código y agrega `marca` a `data/productos.json`).
+- Cobertura: 979 de 1006 productos. Sin marca: 27 (códigos "NUEVO INGRESO" y códigos que no están en el Excel).
+- Tarjeta: nombre en negrita · presentación en gris · **marca en negrita verde azulado** · código gris abajo a la derecha. Si la marca está al final del nombre, se quita de ahí para no repetirla.
+- Captura: `docs/capturas/pagina2_v2.18.png`.
+- Pendiente: el Excel trae descripciones algo distintas y más completas (ej. nombres truncados). No se reemplazaron; falta decisión.
+- Observación: algunas marcas del Excel parecen dudosas (ej. cód. 142 QUESO CREMOSO CREMAC → marca "SOBRERO"). Revisar en el Excel.
