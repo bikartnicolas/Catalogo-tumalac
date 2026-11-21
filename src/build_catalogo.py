@@ -47,23 +47,40 @@ def es_cortada(p):
     return INCLUIR_B and bool(b)
 
 # ── Marco de página ─────────────────────────────────────────────────────
+def _chaflan(x0, y0, x1, y1, k):
+    """Vértices de un rectángulo con las 4 esquinas cortadas a 45° (cateto k)."""
+    return {'TL': ((x0, y1 - k), (x0 + k, y1)), 'TR': ((x1 - k, y1), (x1, y1 - k)),
+            'BR': ((x1, y0 + k), (x1 - k, y0)), 'BL': ((x0 + k, y0), (x0, y0 + k))}
+
+def _marco_bicolor(c, x0, y0, x1, y1, k, col_ai, col_bd, grosor):
+    """Marco chaflanado bicolor: lados izquierdo/superior en col_ai, derecho/inferior en col_bd;
+    las diagonales TR y BL se parten por la mitad."""
+    v = _chaflan(x0, y0, x1, y1, k)
+    mid = lambda p, q: ((p[0] + q[0]) / 2, (p[1] + q[1]) / 2)
+    c.setLineWidth(grosor); c.setLineCap(1)
+    seg = [
+        (v['BL'][1], v['TL'][0], col_ai),                         # lado izquierdo
+        (v['TL'][0], v['TL'][1], col_ai),                         # diagonal sup-izq
+        (v['TL'][1], v['TR'][0], col_ai),                         # lado superior
+        (v['TR'][0], mid(*v['TR']), col_ai),                      # diagonal sup-der (1.ª mitad)
+        (mid(*v['TR']), v['TR'][1], col_bd),                      # diagonal sup-der (2.ª mitad)
+        (v['TR'][1], v['BR'][0], col_bd),                         # lado derecho
+        (v['BR'][0], v['BR'][1], col_bd),                         # diagonal inf-der
+        (v['BR'][1], v['BL'][0], col_bd),                         # lado inferior
+        (v['BL'][0], mid(*v['BL']), col_bd),                      # diagonal inf-izq (1.ª mitad)
+        (mid(*v['BL']), v['BL'][1], col_ai),                      # diagonal inf-izq (2.ª mitad)
+    ]
+    for (p, q, col) in seg:
+        c.setStrokeColor(col); c.line(p[0], p[1], q[0], q[1])
+    c.setLineCap(0)
+
 def marco(c):
-    """Marco: línea verde azulado redondeada + filete carbón + rombos en las esquinas (eco de las facetas del logo)."""
-    ins, r = 14, 12
+    """Marco chaflanado (esquinas cortadas como las facetas del logo) y bicolor:
+    exterior verde azulado arriba/izquierda + carbón abajo/derecha; filete interior con los colores invertidos."""
+    ins, k, d = 14, 20, 7.5
     c.setFillColor(white); c.rect(0, 0, W, H, stroke=0, fill=1)
-    c.setStrokeColor(TEAL); c.setLineWidth(4)
-    c.roundRect(ins, ins, W - 2 * ins, H - 2 * ins, r, stroke=1, fill=0)
-    c.setStrokeColor(CARBON); c.setLineWidth(1)
-    c.roundRect(ins + 7.5, ins + 7.5, W - 2 * ins - 15, H - 2 * ins - 15, r - 5, stroke=1, fill=0)
-    off = r * (1 - 0.7071)
-    for (x, y) in [(ins + off, ins + off), (W - ins - off, ins + off), (ins + off, H - ins - off), (W - ins - off, H - ins - off)]:
-        d = 8.5
-        p = c.beginPath(); p.moveTo(x, y + d); p.lineTo(x + d, y); p.lineTo(x, y - d); p.lineTo(x - d, y); p.close()
-        c.setFillColor(CARBON); c.setStrokeColor(white); c.setLineWidth(2)
-        c.drawPath(p, stroke=1, fill=1)
-        d2 = 3.5
-        p = c.beginPath(); p.moveTo(x, y + d2); p.lineTo(x + d2, y); p.lineTo(x, y - d2); p.lineTo(x - d2, y); p.close()
-        c.setFillColor(TEAL); c.drawPath(p, stroke=0, fill=1)
+    _marco_bicolor(c, ins, ins, W - ins, H - ins, k, TEAL, CARBON, 4)
+    _marco_bicolor(c, ins + d, ins + d, W - ins - d, H - ins - d, k - d * (2 - 2 ** 0.5), CARBON, TEAL, 1)
 
 def texto_envuelto(c, txt, font, size, ancho, max_lineas):
     palabras, lineas, cur = txt.split(), [], ''

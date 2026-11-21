@@ -2,6 +2,17 @@
 
 > **Regla del proyecto:** todo cambio (diseño, datos, imágenes, scripts) se anota acá y en el `.md` que corresponda (`DISENO.md`, `MARCA_Y_LOGO.md`, `MEJORAS.md`, `IMAGENES_A_REVISAR.md`).
 
+## v2.16 — Noviembre 2026 (marco chaflanado y bicolor)
+
+**Pedido:** aplicar opciones 1 y 2 de la propuesta de bordes.
+
+**Hecho**
+1. **Esquinas en chaflán:** las 4 esquinas del marco se cortan a 45° (cateto 20 pt), como las facetas del logo. Reemplazan las esquinas redondeadas. El filete interior sigue la misma forma (cateto 15,6 pt).
+2. **Marco bicolor:** línea exterior de 4 pt verde azulado en lados izquierdo y superior, carbón en derecho e inferior. Las diagonales de las esquinas superior-derecha e inferior-izquierda se parten por la mitad (mitad de cada color).
+3. **Filete interior de 1 pt con colores invertidos** (carbón arriba/izquierda, verde azulado abajo/derecha).
+4. Se quitaron los rombos de esquina (ya no hacen falta). Función `marco()` reescrita en `src/build_catalogo.py` (`_chaflan`, `_marco_bicolor`).
+- Aplica a las 85 páginas. Capturas: `docs/capturas/portada_v2.16.png`, `docs/capturas/pagina2_v2.16.png`.
+
 ## v2.15 — Noviembre 2026 (bordes un poco más finos)
 
 **Pedido:** bordes un poco más finos (v2.9 los había engrosado).
