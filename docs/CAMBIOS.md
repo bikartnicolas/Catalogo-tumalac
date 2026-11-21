@@ -1,0 +1,58 @@
+# Registro de cambios
+
+> **Regla del proyecto:** todo cambio (diseño, datos, imágenes, scripts) se anota acá y en el `.md` que corresponda (`DISENO.md`, `MARCA_Y_LOGO.md`, `MEJORAS.md`, `IMAGENES_A_REVISAR.md`).
+
+## v2.1 — Noviembre 2026 (ronda de feedback)
+
+**Feedback recibido del cliente**
+- "El catálogo original está horrible: imágenes cortadas y desproporcionadas, tipografía horrible."
+- "Todos los cambios deben estar registrados en archivos md."
+- "No debe haber ninguna imagen cortada."
+
+**Hecho**
+- Se registraron en `.md` todos los cambios (este archivo + `DISENO.md`, `MARCA_Y_LOGO.md`, `MEJORAS.md`) y se agregó la regla de registro de arriba.
+- Se mejoró la detección de fotos cortadas en `src/limpiar_imagenes.py`: ahora analiza los 4 bordes (tramo continuo de contenido) y guarda `bordes_cortados` en `data/productos.json`.
+- `docs/IMAGENES_A_REVISAR.md` se regeneró en dos grupos: (A) cortadas a los costados, prioridad alta; (B) borde inferior/superior, a revisar.
+- Se reconoció una limitación: las fotos vienen truncadas **en el PDF original**; el contenido faltante no se puede recuperar, solo reemplazar por fotos completas. Pendiente de definición con el cliente (ver `MEJORAS.md`).
+- Hallazgo: al menos una foto (pinza/cortapizza) viene con fondo negro; está en la lista de revisión.
+
+
+## v2.0 — Noviembre 2026 (rediseño completo)
+
+### Pedido original
+1. Fondo **blanco**.
+2. Recuadros de producto con **líneas negras**.
+3. **Marco en los bordes** de cada hoja con los **colores del logo**.
+4. Archivos `.md` para registrar cambios, mejoras y logo.
+
+### Problemas detectados en la v1
+- Fondo turquesa con ondas: competía con las fotos y ensuciaba la lectura.
+- Imágenes **deformadas / recortadas**: cada foto se estiraba a una caja fija y traía líneas basura en el borde superior.
+- Tipografía por defecto (DejaVu Sans negrita): pesada, genérica y poco legible en nombres largos.
+- Logo dentro de un bloque blanco que "cortaba" el fondo en la cabecera.
+- Tarjetas con borde casi invisible y código del producto en celeste, de bajo contraste.
+
+### Cambios aplicados
+| Pedido / problema | Cambio en v2 |
+|---|---|
+| Fondo blanco | Todas las páginas (portada incluida) en blanco puro. Se eliminó la imagen de fondo. |
+| Recuadros negros | Tarjeta de producto con borde negro de 0,9 pt, esquinas redondeadas (6 pt), fondo blanco. |
+| Marco con colores del logo | Banda verde azulado `#52BAAF` (5 pt) + filete interior carbón `#313133` + esquinas en carbón. En todas las páginas. |
+| Imágenes cortadas/desproporcionadas | Limpieza de franja basura, recorte de márgenes blancos y ajuste **"contain"**: se centran respetando la proporción real, sin estirar. |
+| Tipografía | Se reemplazó por **Inter** (Regular / Medium / SemiBold / Bold). Nombres centrados, máx. 3 líneas. |
+| Logo | Versión de alta resolución, fondo blanco puro, sin caja; tamaño mayor en portada. |
+| Código de producto | Pastilla con borde verde azulado y texto más oscuro (mejor contraste). |
+| Banda de sección | Barra carbón con acento verde azulado y texto blanco. |
+| Pie | Línea verde azulado, contacto WhatsApp y numeración `n / 85`. |
+
+### Lo que NO cambió
+- Cantidad de páginas (85) y numeración: coincide con el original.
+- Orden de los productos, códigos y nombres (idénticos al original).
+- Textos de portada y el aviso "Productos sin precios".
+
+### Datos
+- 1.006 productos extraídos del PDF original a `data/productos.json`.
+- Nombres cortados en el original se mantienen tal cual (ej. cód. 428963 "…(12U X"): corregir en el JSON.
+
+### Herramientas
+- Generador en Python (`reportlab`); todo reproducible desde `src/`.

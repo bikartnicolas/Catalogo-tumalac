@@ -1,0 +1,28 @@
+# Especificación de diseño v2
+
+## Página
+- A4 vertical (595,28 × 841,89 pt). Fondo blanco.
+- **Marco**: rectángulo redondeado a 13 pt del borde, trazo 5 pt `#52BAAF`; filete interior 0,9 pt `#313133` a 19,5 pt; esquinas en carbón (largo 34 pt) sobre la banda.
+- Margen de contenido: 34 pt.
+
+## Cabecera
+- Logo a la izquierda (alto 40 pt).
+- "CATÁLOGO COMERCIAL" (Inter Bold 13) y "Productos sin precios" (Inter 8, gris) a la derecha.
+- Banda de sección: alto 20 pt, fondo carbón, borde negro 0,9 pt, acento verde azulado a la izquierda, texto Inter SemiBold 8,5 blanco. Las secciones combinadas se separan con " · ".
+
+## Grilla de productos
+- 3 columnas × 4 filas = 12 por página; separación 9 pt.
+- Tarjeta: fondo blanco, **borde negro 0,9 pt**, radio 6 pt.
+- Imagen: 60 % del alto de la tarjeta, modo *contain* (centrada, sin deformar).
+- Separador gris claro `#D9DCDD` 0,5 pt.
+- Nombre: Inter SemiBold 7,6 / interlineado 9,2, centrado, máx. 3 líneas (si se pasa, termina en "…").
+- Código: pastilla de borde verde azulado, texto Inter Medium 7 en `#2E8F85`. Si el código es "NUEVO INGRESO" se muestra tal cual.
+
+## Pie
+- Línea verde azulado 0,8 pt, texto Inter 7,5 gris, página `n / 85` Inter SemiBold 8.
+
+## Portada
+- Logo grande centrado, título Inter Bold 30, subtítulo en verde azulado oscuro, regla verde azulado, rubros, y caja de contacto con borde negro (mismo lenguaje que las tarjetas).
+
+## Tipografía
+- **Inter** (SIL OFL). Pesos usados: Regular, Medium, SemiBold, Bold. Archivos TTF en `assets/fonts/`.

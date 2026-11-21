@@ -1,0 +1,20 @@
+# Mejoras pendientes / ideas
+
+## Alta prioridad
+- [ ] **DECISIÓN PENDIENTE — fotos cortadas (requisito: ninguna imagen cortada).** Opciones: (a) el cliente/proveedores aportan fotos completas y se reemplazan; (b) las fotos cortadas se reemplazan por una tarjeta neutra "Imagen no disponible" hasta tener foto nueva; (c) se mantienen tal cual. Ver `IMAGENES_A_REVISAR.md`.
+- [ ] **Reemplazar fotos cortadas de origen** (ver [`IMAGENES_A_REVISAR.md`](IMAGENES_A_REVISAR.md)). Es la mejora visual que más falta: el recorte ya viene en la foto original y no se puede revertir por software.
+- [ ] **Secciones por producto.** El original solo guarda el rubro por página (ej. "LACTEOS / FIAMBRES Y EMBUTIDOS"), por lo que hay productos bajo un rubro equivocado (ej. pág. 6: pastas El Sol bajo "LACTEOS"). Agregar campo `rubro` a cada producto en `data/productos.json` y paginar por rubro.
+- [ ] **Corregir nombres truncados** del original (ej. cód. 428963 "PASTA DE MANI C/SAL MARINA (12U X").
+
+## Media
+- [ ] Índice / tabla de contenidos con rubros y página (y hipervínculos).
+- [ ] Portadas de rubro (una hoja de separación por categoría).
+- [ ] Marcadores (bookmarks) del PDF por rubro, para navegar desde el celular.
+- [ ] Botón/enlace de WhatsApp en el pie.
+- [ ] Unificar mayúsculas/abreviaturas en nombres ("LIMP LIQ CRIST…").
+- [ ] Fotos con fondo transparente o uniforme (hoy hay fondos blancos con sombras leves).
+
+## Baja
+- [ ] Versión liviana (≈5 MB) para WhatsApp y versión alta calidad para imprimir.
+- [ ] Versión con precios (columna opcional) tomando datos de Chess ERP.
+- [ ] Generar el catálogo directamente desde Chess ERP / Google Sheets.
