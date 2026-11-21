@@ -2,11 +2,11 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **910**
+Productos sin foto: **898**
 
 | Marca | Productos sin foto |
 |---|---|
-| CUMANA | 64 |
+| CUMANA | 52 |
 | ALICANTE | 46 |
 | LHERITIER | 46 |
 | LA PORTEÑA | 39 |

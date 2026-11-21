@@ -383,3 +383,9 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - **29** coinciden pero el sitio solo las tiene muy chicas (46–246 px): no se cargaron, quedan con monograma hasta decidir (ver lista en la conversación / `FOTOS_FALTANTES.md`).
 - Sin equivalente seguro en el sitio (no se cargaron): budinera (sin medida), manguera 15 m (sin diámetro), cepillo hidrolavacoches, escoba eco, cepillo de uña, esponja acero 30 g, escobilla recta, cabo metálico, bolsa roja.
 - Productos sin foto: 945 → 910. Captura: `docs/capturas/laportena_v2.37.png`.
+
+## v2.38 — Fotos Cumaná (11 productos)
+- Fuente: www.cumana.com.ar/productos (75 productos, una foto por producto) + Jumbo para presentaciones que el sitio no tiene (palmito trozos 800 g, morrón 185 g).
+- Cargadas: cóctel 820 g, ananá rodajas, champiñones laminados 284 g, tomate perita 400 g, palmito trozos 800 g, morrón 185 g, atún desmenuzado natural, lomito de atún natural, harina de coco 1 kg, harina de almendra s/piel 1 kg, semillas de zapallo 1 kg.
+- No se cargaron: frutos secos y semillas en paquetes chicos (120–250 g): el sitio solo muestra la bolsa de 1 kg y ningún supermercado online los tiene. La mayoría ya muestra la foto del catálogo original. Tampoco: maíz frito 1 kg (el sitio muestra otro sabor), morrón 750 g, champiñón entero 800 g, espárragos 330 g, tomate 2,9 kg, pistachos, frutillas, atún desmenuzado sin especificar.
+- Productos sin foto nueva: 910 → 898. Captura: `docs/capturas/cumana_v2.38.png`.
