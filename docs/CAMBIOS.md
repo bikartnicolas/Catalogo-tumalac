@@ -352,3 +352,11 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - Archivo de salida más pesado (~64 MB) por la resolución de impresión.
 - Pendiente de confirmar: tamaño de papel, encuadernado (margen extra del lado del anillado) y quién imprime.
 - Captura: `docs/capturas/impresion_v2.32.png`.
+
+## v2.33 — Pie con contacto, aire, contraportada y carpeta de fotos nuevas
+1. Pie con contacto: íconos verde azulados con WhatsApp de administración (2284 716374), mail e Instagram a la izquierda; dirección (Av. Pellegrini 4900 · Olavarría) a la derecha. Texto 8 pt.
+2. Más aire entre la última fila y el pie (pie a 64 pt, contenido desde 84 pt). Tarjetas ~3 pt más bajas.
+3. El nombre de la marca ya no se repite en el pie (lo reemplaza la dirección).
+4. **Contraportada** (última hoja): logo, "GRACIAS POR ELEGIRNOS" y la franja de contacto de la portada. Sin numeración. Páginas: 170.
+- Fotos nuevas: se agregó la carpeta `assets/fotos_nuevas/` (guardar `CÓDIGO.jpg`; reemplaza solo al monograma o a la foto cortada, con recorte automático). Las fotos del catálogo original que no están cortadas siguen activas (`FOTOS_ORIGINALES = True`). Prioridades: `docs/FOTOS_FALTANTES.md`.
+- Quedaron sin aplicar: línea entre filas (5) y contacto de la vendedora (6).

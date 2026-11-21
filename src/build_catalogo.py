@@ -173,6 +173,10 @@ def portada(c):
     c.line(W / 2 - 60, y - 42, W / 2 + 60, y - 42)
     c.setFillColor(CARBON); c.setFont('Inter-Medium', 10.5)
     c.drawCentredString(W / 2, y - 63, 'Venta mayorista y minorista')
+    franja_contacto(c)
+    c.showPage()
+
+def franja_contacto(c):
     # contacto: franja limpia de 4 columnas
     c.setStrokeColor(HexColor('#D9DCDD')); c.setLineWidth(0.7)
     c.line(48, 205, W / 2 - 42, 205); c.line(W / 2 + 42, 205, W - 48, 205)
@@ -187,6 +191,19 @@ def portada(c):
     c.setStrokeColor(HexColor('#D9DCDD')); c.setLineWidth(0.5)
     for i in (1, 2, 3):
         c.line(48 + ancho * i, 84, 48 + ancho * i, 182)
+
+def contraportada(c):
+    marco(c)
+    lw = 330; lh = lw * LH / LW
+    ly = H - 250 - lh
+    dibujar_logo(c, (W - lw) / 2, ly, lw, lh)
+    c.setFillColor(CARBON); c.setFont('Inter-Bold', 24)
+    c.drawCentredString(W / 2, ly - 50, 'GRACIAS POR ELEGIRNOS')
+    c.setFillColor(TEAL_DARK); c.setFont('Inter-SemiBold', 13)
+    c.drawCentredString(W / 2, ly - 75, 'Consultá por disponibilidad y condiciones de compra')
+    c.setStrokeColor(TEAL); c.setLineWidth(2.4)
+    c.line(W / 2 - 60, ly - 92, W / 2 + 60, ly - 92)
+    franja_contacto(c)
     c.showPage()
 
 # ── Página de productos ─────────────────────────────────────────────────
@@ -194,7 +211,7 @@ M = 42                       # margen de contenido (dentro del marco)
 GAP = 8
 COLS, ROWS = 3, 4
 CARD_W = (W - 2 * M - GAP * (COLS - 1)) / COLS
-BOT = 74
+BOT = 84
 BAND_H, TOP_PAG = 24, H - 84
 BOT_ALTO = TOP_PAG - BOT
 CARD_H = (BOT_ALTO - BAND_H - GAP * (ROWS - 1)) / ROWS      # 4 filas + encabezado de marca por hoja          # banda por marca y tope del área de contenido
@@ -286,12 +303,20 @@ def pestania(c, marca):
     c.drawCentredString(W - 17, ty_ - th / 2 - 4.6, ini)
 
 def pie(c, n):
+    """Pie con contacto: WhatsApp de administración, mail e Instagram a la izquierda; dirección a la derecha."""
     c.setStrokeColor(TEAL); c.setLineWidth(0.8)
-    c.line(M, 58, W - M, 58)
-    c.setFillColor(GREY); c.setFont('Inter', 7.5)
-    c.drawString(M, 46, 'TUMALAC DISTRIBUIDORA  ·  Instagram @tumalacdistribuidora')
-    c.setFillColor(CARBON); c.setFont('Inter-SemiBold', 8)
-    c.drawRightString(W - M, 46, n)
+    c.line(M, 64, W - M, 64)
+    base, r = 45.5, 5.6
+    x = M
+    c.setFont('Inter-Medium', 8)
+    for ico, txt in ((icono_whatsapp, '2284 716374'), (icono_mail, 'admtumalac@gmail.com'), (icono_instagram, '@tumalacdistribuidora')):
+        ico(c, x + r, base + 2.9, r)
+        c.setFillColor(CARBON); c.drawString(x + 2 * r + 4, base, txt)
+        x += 2 * r + 4 + pdfmetrics.stringWidth(txt, 'Inter-Medium', 8) + 15
+    txt = 'Av. Pellegrini 4900 · Olavarría'
+    tw = pdfmetrics.stringWidth(txt, 'Inter-Medium', 8)
+    icono_pin(c, W - M - tw - 4 - r, base + 2.9, r)
+    c.setFillColor(CARBON); c.drawRightString(W - M, base, txt)
 
 RECUADRO = False        # True = tarjeta con borde negro (versión anterior)
 PANEL = white
@@ -318,8 +343,12 @@ def placeholder(c, x, y, w, h, marca='', k=1.0):
 PRINT_DIR = ROOT / 'assets/products_print'
 PPI_META = {}          # código -> (ppi nativo en la hoja, marca) para el informe de calidad
 
+FOTOS_DIR = ROOT / 'assets/fotos_nuevas'      # fotos completas: CODIGO.jpg / .jpeg / .png
+FOTOS_ORIGINALES = True                       # True: se usan las fotos del catálogo original que no estén cortadas, mientras no haya foto nueva
+_cache_fotos = {}
+
 def imagen_impresion(p, dw, dh):
-    """Foto remuestreada a 300 ppp (LANCZOS + enfoque suave) para el tamaño en que se imprime.
+    """Foto original remuestreada a 300 ppp (LANCZOS + enfoque suave) para el tamaño en que se imprime.
     No agrega detalle: solo evita el pixelado. El ppi nativo real se informa en docs/CALIDAD_FOTOS.md."""
     PRINT_DIR.mkdir(exist_ok=True)
     out = PRINT_DIR / (Path(p['imagen_limpia']).stem + '.jpg')
@@ -333,6 +362,27 @@ def imagen_impresion(p, dw, dh):
         im = im.resize((tw, th), Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=1.6, percent=70, threshold=2))
         im.save(out, quality=90)
     return str(out)
+
+def foto_nueva(p):
+    """Devuelve (ruta, ancho_px, alto_px) de la foto nueva del producto (recortada y lista), o None."""
+    cod = p['codigo'].strip()
+    if cod in _cache_fotos: return _cache_fotos[cod]
+    res = None
+    for ext in ('jpg', 'jpeg', 'png', 'JPG', 'JPEG', 'PNG'):
+        f = FOTOS_DIR / f'{cod}.{ext}'
+        if f.exists():
+            from PIL import ImageChops
+            PRINT_DIR.mkdir(exist_ok=True)
+            out = PRINT_DIR / f'nueva_{cod}.jpg'
+            im = Image.open(f).convert('RGB')
+            nat = im.width
+            bbox = ImageChops.difference(im, Image.new('RGB', im.size, (255, 255, 255))).point(lambda v: 255 if v > 14 else 0).getbbox()
+            if bbox: im = im.crop(bbox)
+            im.save(out, quality=92)
+            res = (str(out), im.width, im.height, nat)
+            break
+    _cache_fotos[cod] = res
+    return res
 
 def tarjeta(c, x, y, p, CARD_W=CARD_W, CARD_H=CARD_H):
     k = CARD_W / globals()['CARD_W']   # 1 = tarjeta estándar; >1 = tarjeta grande (marcas con 1–2 productos)
@@ -349,13 +399,20 @@ def tarjeta(c, x, y, p, CARD_W=CARD_W, CARD_H=CARD_H):
     c.restoreState()
     ip = 7
     bx, bw, by, bh = x + ip, CARD_W - 2 * ip, py_ + ip, ph - 2 * ip
-    if es_cortada(p):
+    nf = foto_nueva(p)
+    if nf is None and (not FOTOS_ORIGINALES or es_cortada(p)):
         placeholder(c, x, py_, CARD_W, ph, (p.get('marca') or '').strip(), k)
-    else:
+    elif nf is None:
         iw, ih = p['img_ancho'], p['img_alto']
         esc = min(bw / iw, bh / ih)
         dw, dh = iw * esc, ih * esc
         c.drawImage(imagen_impresion(p, dw, dh), bx + (bw - dw) / 2, by + (bh - dh) / 2, dw, dh)
+    else:
+        iw, ih = nf[1], nf[2]
+        esc = min(bw / iw, bh / ih)
+        dw, dh = iw * esc, ih * esc
+        PPI_META[p['codigo']] = (nf[3] / (dw / 72), (p.get('marca') or '').strip() or SIN_MARCA, p['nombre'])
+        c.drawImage(nf[0], bx + (bw - dw) / 2, by + (bh - dh) / 2, dw, dh)
     c.setStrokeColor(LINEA); c.setLineWidth(0.5); c.line(x if RECUADRO else x + pad, py_, x + CARD_W - (0 if RECUADRO else pad), py_)
     # acento verde azulado sobre el panel
     c.setFillColor(TEAL); c.rect(x + pad, py_ - 0.2, 16, 1.6, stroke=0, fill=1)
@@ -421,7 +478,24 @@ def tarjeta(c, x, y, p, CARD_W=CARD_W, CARD_H=CARD_H):
         c.setStrokeColor(black); c.setLineWidth(0.8)
         c.roundRect(x, y, CARD_W, CARD_H, R, stroke=1, fill=0)
 
+def informe_faltantes():
+    """Lista por marca de los productos sin foto (para pedirlas al proveedor)."""
+    import collections
+    falta = collections.defaultdict(list)
+    for p in datos:
+        m = (p.get('marca') or '').strip() or SIN_MARCA
+        if m.upper() in {x.upper() for x in json.loads((ROOT / 'data/marcas_excluidas.json').read_text(encoding='utf-8'))}: continue
+        if foto_nueva(p) is None: falta[m].append(p)
+    total = sum(len(v) for v in falta.values())
+    txt = ['# Fotos faltantes por marca', '',
+           'Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.', '',
+           f'Productos sin foto: **{total}**', '', '| Marca | Productos sin foto |', '|---|---|']
+    for m, v in sorted(falta.items(), key=lambda kv: (-len(kv[1]), kv[0])):
+        txt.append(f'| {m} | {len(v)} |')
+    (ROOT / 'docs/FOTOS_FALTANTES.md').write_text('\n'.join(txt) + '\n', encoding='utf-8')
+
 def informe_calidad():
+    informe_faltantes()
     import collections, statistics
     v = sorted(PPI_META.values(), key=lambda t: t[0])
     if not v: return
@@ -466,6 +540,7 @@ def main():
         pie(c, marca_pag)
         if PESTANIAS: pestania(c, marca_pag)
         c.showPage()
+    contraportada(c)
     c.save()
     informe_calidad()
     print('OK', OUT, TOTAL, 'páginas')
