@@ -204,7 +204,7 @@ def pie(c, n):
     c.setStrokeColor(TEAL); c.setLineWidth(0.8)
     c.line(M, 46, W - M, 46)
     c.setFillColor(GREY); c.setFont('Inter', 7.5)
-    c.drawString(M, 34, 'TUMALAC DISTRIBUIDORA  ·  Consultar disponibilidad  ·  Instagram @tumalacdistribuidora')
+    c.drawString(M, 34, 'TUMALAC DISTRIBUIDORA  ·  Instagram @tumalacdistribuidora')
     c.setFillColor(CARBON); c.setFont('Inter-SemiBold', 8)
     c.drawRightString(W - M, 34, f'{n} / {TOTAL}')
 
@@ -223,7 +223,7 @@ def tarjeta(c, x, y, p):
     c.roundRect(x, y, CARD_W, CARD_H, 6, stroke=1, fill=1)
     # zona de imagen (se ajusta sin deformar: "contain")
     pad = 9
-    img_h = CARD_H * 0.60
+    img_h = CARD_H * 0.64
     bx, bw = x + pad, CARD_W - 2 * pad
     by = y + CARD_H - pad - img_h
     if es_cortada(p):
@@ -236,23 +236,26 @@ def tarjeta(c, x, y, p):
     # separador fino
     c.setStrokeColor(HexColor('#D9DCDD')); c.setLineWidth(0.5)
     c.line(x + pad, by - 5, x + CARD_W - pad, by - 5)
-    # nombre
-    c.setFillColor(CARBON); size = 7.6; lead = 9.2
-    lineas = texto_envuelto(c, p['nombre'], 'Inter-SemiBold', size, CARD_W - 2 * pad, 3)
+    # nombre (principal) + presentación (gris, línea aparte)
+    import re as _re
+    toks = p['nombre'].split()
+    k = next((i for i, t in enumerate(toks) if i > 0 and (t.upper() == 'X' or _re.search(r'\d', t))), len(toks))
+    princ, pres = ' '.join(toks[:k]), ' '.join(toks[k:])
+    size, lead = 7.8, 9.4
+    lineas = texto_envuelto(c, princ, 'Inter-Bold', size, CARD_W - 2 * pad, 2)
     ty = by - 5 - 12
-    c.setFont('Inter-SemiBold', size)
+    c.setFillColor(CARBON); c.setFont('Inter-Bold', size)
     for i, l in enumerate(lineas):
         c.drawCentredString(x + CARD_W / 2, ty - i * lead, l)
-    # código (pastilla con borde verde azulado)
+    if pres:
+        pl = texto_envuelto(c, pres, 'Inter', 7, CARD_W - 2 * pad, 1)[0]
+        c.setFillColor(GREY); c.setFont('Inter', 7)
+        c.drawCentredString(x + CARD_W / 2, ty - len(lineas) * lead - 1, pl)
+    # código discreto en la esquina inferior derecha
     cod = p['codigo']
     txt = cod if cod.upper().startswith('NUEVO') else f'Cód. {cod}'
-    c.setFont('Inter-Medium', 7)
-    tw = pdfmetrics.stringWidth(txt, 'Inter-Medium', 7) + 14
-    px = x + (CARD_W - tw) / 2; py = y + 8
-    c.setStrokeColor(TEAL); c.setFillColor(white); c.setLineWidth(0.9)
-    c.roundRect(px, py, tw, 14, 7, stroke=1, fill=1)
-    c.setFillColor(TEAL_DARK)
-    c.drawCentredString(x + CARD_W / 2, py + 4.4, txt)
+    c.setFillColor(GREY); c.setFont('Inter-Medium', 6.8)
+    c.drawRightString(x + CARD_W - pad, y + 6, txt)
 
 def main():
     OUT.parent.mkdir(exist_ok=True)

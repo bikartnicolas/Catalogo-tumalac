@@ -241,3 +241,11 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ### Herramientas
 - Generador en Python (`reportlab`); todo reproducible desde `src/`.
+
+## v2.17 — Páginas interiores (mejoras 1, 2, 3 y 6)
+1. Imagen más grande: zona de imagen 60 % → 64 % del alto de la tarjeta.
+2. Nombre en negrita; la presentación (desde "X" o el primer número) va en gris, en línea aparte.
+3. Código discreto: gris, 6,8 pt, esquina inferior derecha (se quitó la pastilla).
+6. Pie: se quitó "Consultar disponibilidad". Queda TUMALAC DISTRIBUIDORA · Instagram + número de página.
+- Captura: `docs/capturas/pagina2_v2.17.png`.
+- Limitación: la marca no se separa en negrita (no hay campo de marca en los datos; la marca viene dentro de la presentación).
