@@ -2,14 +2,14 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **945**
+Productos sin foto: **910**
 
 | Marca | Productos sin foto |
 |---|---|
-| LA PORTEÑA | 74 |
 | CUMANA | 64 |
 | ALICANTE | 46 |
 | LHERITIER | 46 |
+| LA PORTEÑA | 39 |
 | TOSTEX | 39 |
 | ESPECIES CENTURION | 32 |
 | GRANIX | 29 |

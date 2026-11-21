@@ -376,3 +376,10 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - Se bajaron las 37 fotos de Manfrey desde las páginas de categoría del sitio oficial (diseño vigente, con octógonos), 1080–2000 px, PNG con fondo transparente pasado a blanco → `assets/fotos_nuevas/CÓDIGO.jpg`.
 - Los archivos del sitio están nombrados con el código Manfrey, que coincide con Chess salvo: 428731→10713 (untable azul), 428235→11101 (rallado 40 g), 60213→60219 / 60214→60220 (Yofrey), 428276→60417 (trozos durazno), 428284→60106 (granola), 427246→40105 (DDL 3 kg clásico).
 - Productos sin foto: 982 → 945. Captura: `docs/capturas/manfrey_v2.36.png`.
+
+## v2.37 — Fotos oficiales La Porteña (36/74)
+- Fuente: www.industrialaportena.com.ar (catálogo completo: 787 productos, recorrido por subcategoría). Emparejado por nombre, revisado a mano.
+- Se cargaron **36** fotos con resolución suficiente (≥ 250 px útiles tras recortar el blanco) → `assets/fotos_nuevas/CÓDIGO.jpg`.
+- **29** coinciden pero el sitio solo las tiene muy chicas (46–246 px): no se cargaron, quedan con monograma hasta decidir (ver lista en la conversación / `FOTOS_FALTANTES.md`).
+- Sin equivalente seguro en el sitio (no se cargaron): budinera (sin medida), manguera 15 m (sin diámetro), cepillo hidrolavacoches, escoba eco, cepillo de uña, esponja acero 30 g, escobilla recta, cabo metálico, bolsa roja.
+- Productos sin foto: 945 → 910. Captura: `docs/capturas/laportena_v2.37.png`.
