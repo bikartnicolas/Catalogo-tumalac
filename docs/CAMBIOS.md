@@ -2,6 +2,13 @@
 
 > **Regla del proyecto:** todo cambio (diseño, datos, imágenes, scripts) se anota acá y en el `.md` que corresponda (`DISENO.md`, `MARCA_Y_LOGO.md`, `MEJORAS.md`, `IMAGENES_A_REVISAR.md`).
 
+## ✅ PORTADA CERRADA — v2.16 (Noviembre 2026)
+
+El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**.
+- Portada: logo 470 pt, título, frase, línea verde azulada, contacto en 4 columnas (Administración · E-mail · Instagram · Dirección).
+- Marco: chaflanado y bicolor (ver `DISENO.md`).
+- Pendientes del proyecto: páginas interiores; fotos cortadas (`IMAGENES_A_REVISAR.md`).
+
 ## v2.16 — Noviembre 2026 (marco chaflanado y bicolor)
 
 **Pedido:** aplicar opciones 1 y 2 de la propuesta de bordes.
