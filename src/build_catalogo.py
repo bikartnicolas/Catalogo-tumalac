@@ -150,7 +150,7 @@ def portada(c):
     c.drawCentredString(W / 2, 202, 'CONTACTO')
     ancho = (W - 96) / 4
     xs = [48 + ancho * (i + 0.5) for i in range(4)]
-    columna(c, xs[0], icono_whatsapp, 'WHATSAPP', ['2284 716374', '2284 740640'], tam=14, fuente='Inter-Bold')
+    columna(c, xs[0], icono_whatsapp, 'ADMINISTRACIÓN', ['2284 716374', '2284 740640'], tam=14, fuente='Inter-Bold')
     columna(c, xs[1], icono_mail, 'E-MAIL', ['admtumalac@gmail.com'])
     columna(c, xs[2], icono_instagram, 'INSTAGRAM', ['@tumalacdistribuidora'])
     columna(c, xs[3], icono_pin, 'DIRECCIÓN', ['Av. Pellegrini 4900', 'Olavarría, Bs. As.', 'Argentina'])
@@ -187,7 +187,7 @@ def pie(c, n):
     c.setStrokeColor(TEAL); c.setLineWidth(0.8)
     c.line(M, 46, W - M, 46)
     c.setFillColor(GREY); c.setFont('Inter', 7.5)
-    c.drawString(M, 34, 'TUMALAC DISTRIBUIDORA  ·  Consultar disponibilidad  ·  WhatsApp 2284 716374')
+    c.drawString(M, 34, 'TUMALAC DISTRIBUIDORA  ·  Consultar disponibilidad  ·  Instagram @tumalacdistribuidora')
     c.setFillColor(CARBON); c.setFont('Inter-SemiBold', 8)
     c.drawRightString(W - M, 34, f'{n} / {TOTAL}')
 

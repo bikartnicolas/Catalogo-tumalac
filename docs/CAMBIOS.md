@@ -2,6 +2,16 @@
 
 > **Regla del proyecto:** todo cambio (diseño, datos, imágenes, scripts) se anota acá y en el `.md` que corresponda (`DISENO.md`, `MARCA_Y_LOGO.md`, `MEJORAS.md`, `IMAGENES_A_REVISAR.md`).
 
+## v2.14 — Noviembre 2026 (contacto: Administración + pie con Instagram)
+
+**Contexto:** los WhatsApp 2284 716374 y 2284 740640 son de la administración. El catálogo lo usa la vendedora para mostrar productos en persona; no se deja al cliente.
+
+**Hecho**
+- Portada: rótulo de la columna de WhatsApp "WHATSAPP" → **"ADMINISTRACIÓN"**.
+- Pie de las 84 páginas interiores: "WhatsApp 2284 716374" → **"Instagram @tumalacdistribuidora"**.
+- No se agregó número ni nombre de la vendedora.
+- Capturas: `docs/capturas/portada_v2.14.png`, `docs/capturas/pagina2_v2.14.png`.
+
 ## v2.13 — Noviembre 2026 (vuelta a la composición v2.11)
 
 **Feedback:** el cliente prefiere la versión v2.11 de la portada.
