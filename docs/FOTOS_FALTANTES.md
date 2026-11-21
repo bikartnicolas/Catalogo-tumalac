@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **788**
+Productos sin foto: **754**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -11,13 +11,11 @@ Productos sin foto: **788**
 | LHERITIER | 46 |
 | LA PORTEÑA | 39 |
 | ESPECIES CENTURION | 32 |
-| SAMANTHA | 29 |
 | OTROS PRODUCTOS | 27 |
 | BORA | 25 |
 | OLIVARES DEL CESAR | 20 |
 | GIGANTE | 19 |
 | JARDIN | 19 |
-| ALCO | 15 |
 | ENTRENUTS | 14 |
 | LA TOSCANA | 13 |
 | VO5 | 13 |
@@ -33,6 +31,7 @@ Productos sin foto: **788**
 | INYSA | 9 |
 | LIVIAN | 9 |
 | ORIETA | 9 |
+| SAMANTHA | 9 |
 | TUTTI | 9 |
 | CAMPO AUSTRAL | 8 |
 | DON ALEJANDRO | 8 |
@@ -92,6 +91,7 @@ Productos sin foto: **788**
 | TUY | 2 |
 | VARIOS | 2 |
 | ALA | 1 |
+| ALCO | 1 |
 | ALDENTE | 1 |
 | BIOHAS | 1 |
 | CARA DE PERRO | 1 |

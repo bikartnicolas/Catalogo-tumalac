@@ -401,3 +401,7 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - Multimax: multimax.com.ar (fotos chicas, varios sobres por imagen; se recortó cada sobre). Cargadas: baño, vidrios, cocina/desengrasante, jabón líquido para diluir y con bicarbonato. Faltan: lavandina granulada y los 7 aromas de limpiador concentrado 150 ml (el sitio solo muestra lavanda, junto a otro envase).
 - Veritas: isaenz.com.ar/veritas (Wix, fotos en alta). Faltan: jabón bebé sin perfume unitario, jabones Farmaco (Sarnol, aloe) y labial.
 - Productos sin foto nueva: 844 → 788.
+
+## v2.41 — Fotos Alco (7) y Samantha (20)
+- Alco: alimentosalco.com.ar. Cargadas las 6 salsas 340 g y el puré de tomate 520 g. Falta el cóctel de frutas 820 g (el sitio tiene 4 y 5 frutas; no se sabe cuál es).
+- Samantha: samantha.com.ar/tienda (catálogo completo, versión 1000 px). Faltan: fuentón 16 L, maceta, palangana, tabla de picar, esponjas doradas 15 y 30 g (foto muy chica), secador 40 inyectado, cepillo Cepy Jean, paño microfibra tecnología (foto con fondo oscuro).
