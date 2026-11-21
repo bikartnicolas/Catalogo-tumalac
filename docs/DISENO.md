@@ -2,7 +2,7 @@
 
 ## Página
 - A4 vertical (595,28 × 841,89 pt). Fondo blanco.
-- **Marco (v2.8)**: rectángulo redondeado (radio 12) a 14 pt del borde, trazo 2,6 pt `#52BAAF`; filete interior 0,6 pt `#313133` a 20 pt; rombos carbón (con núcleo verde azulado) en las 4 esquinas.
+- **Marco (v2.8)**: rectángulo redondeado (radio 12) a 14 pt del borde, trazo 6 pt `#52BAAF`; filete interior 1,3 pt `#313133` a 23 pt; rombos carbón de 21 pt (con núcleo verde azulado) en las 4 esquinas.
 - Margen de contenido: 34 pt.
 
 ## Cabecera

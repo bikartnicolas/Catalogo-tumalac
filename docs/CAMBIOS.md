@@ -2,6 +2,17 @@
 
 > **Regla del proyecto:** todo cambio (diseño, datos, imágenes, scripts) se anota acá y en el `.md` que corresponda (`DISENO.md`, `MARCA_Y_LOGO.md`, `MEJORAS.md`, `IMAGENES_A_REVISAR.md`).
 
+## v2.9 — Noviembre 2026 (bordes más gruesos)
+
+**Pedido:** bordes más gruesos.
+
+**Hecho**
+- Línea verde azulado del marco: 2,6 pt → **6 pt**.
+- Filete carbón interior: 0,6 pt → **1,3 pt**, a 9 pt de la línea verde azulado.
+- Rombos de esquina agrandados (media diagonal 7,5 → 10,5 pt; núcleo 3 → 4,2 pt).
+- Aplica a las 85 páginas.
+- Capturas: `docs/capturas/portada_v2.9.png`, `docs/capturas/pagina2_v2.9.png`.
+
 ## v2.8 — Noviembre 2026 (nuevo borde de hoja y contacto)
 
 **Pedido:** mejorar el diseño de los bordes de la hoja; rediseñar los contactos.

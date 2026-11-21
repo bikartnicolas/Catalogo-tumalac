@@ -51,17 +51,17 @@ def marco(c):
     """Marco: línea verde azulado redondeada + filete carbón + rombos en las esquinas (eco de las facetas del logo)."""
     ins, r = 14, 12
     c.setFillColor(white); c.rect(0, 0, W, H, stroke=0, fill=1)
-    c.setStrokeColor(TEAL); c.setLineWidth(2.6)
+    c.setStrokeColor(TEAL); c.setLineWidth(6)
     c.roundRect(ins, ins, W - 2 * ins, H - 2 * ins, r, stroke=1, fill=0)
-    c.setStrokeColor(CARBON); c.setLineWidth(0.6)
-    c.roundRect(ins + 6, ins + 6, W - 2 * ins - 12, H - 2 * ins - 12, r - 5, stroke=1, fill=0)
+    c.setStrokeColor(CARBON); c.setLineWidth(1.3)
+    c.roundRect(ins + 9, ins + 9, W - 2 * ins - 18, H - 2 * ins - 18, r - 5, stroke=1, fill=0)
     off = r * (1 - 0.7071)
     for (x, y) in [(ins + off, ins + off), (W - ins - off, ins + off), (ins + off, H - ins - off), (W - ins - off, H - ins - off)]:
-        d = 7.5
+        d = 10.5
         p = c.beginPath(); p.moveTo(x, y + d); p.lineTo(x + d, y); p.lineTo(x, y - d); p.lineTo(x - d, y); p.close()
-        c.setFillColor(CARBON); c.setStrokeColor(white); c.setLineWidth(1.6)
+        c.setFillColor(CARBON); c.setStrokeColor(white); c.setLineWidth(2)
         c.drawPath(p, stroke=1, fill=1)
-        d2 = 3
+        d2 = 4.2
         p = c.beginPath(); p.moveTo(x, y + d2); p.lineTo(x + d2, y); p.lineTo(x, y - d2); p.lineTo(x - d2, y); p.close()
         c.setFillColor(TEAL); c.drawPath(p, stroke=0, fill=1)
 
