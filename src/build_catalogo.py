@@ -47,13 +47,6 @@ def es_cortada(p):
     return INCLUIR_B and bool(b)
 
 # ── Marco de página ─────────────────────────────────────────────────────
-def rombo(c, x, y, d, d2, borde=white):
-    """Rombo carbón con núcleo verde azulado (motivo del marco)."""
-    p = c.beginPath(); p.moveTo(x, y + d); p.lineTo(x + d, y); p.lineTo(x, y - d); p.lineTo(x - d, y); p.close()
-    c.setFillColor(CARBON); c.setStrokeColor(borde); c.setLineWidth(1.4); c.drawPath(p, stroke=1, fill=1)
-    p = c.beginPath(); p.moveTo(x, y + d2); p.lineTo(x + d2, y); p.lineTo(x, y - d2); p.lineTo(x - d2, y); p.close()
-    c.setFillColor(TEAL); c.drawPath(p, stroke=0, fill=1)
-
 def marco(c):
     """Marco: línea verde azulado redondeada + filete carbón + rombos en las esquinas (eco de las facetas del logo)."""
     ins, r = 14, 12
@@ -137,22 +130,20 @@ def columna(c, cx, ico, rotulo, lineas, tam=11.5, fuente='Inter-SemiBold'):
 def portada(c):
     marco(c)
     # logo: protagonista
-    lw = 490; lh = lw * LH / LW
-    ly = H - 172 - lh
+    lw = 470; lh = lw * LH / LW
+    ly = H - 215 - lh
     c.drawImage(LOGO, (W - lw) / 2, ly, lw, lh, mask='auto')
     # título
-    y = ly - 70
+    y = ly - 62
     c.setFillColor(CARBON); c.setFont('Inter-Bold', 28)
     c.drawCentredString(W / 2, y, 'CATÁLOGO DE PRODUCTOS')
     c.setFillColor(TEAL_DARK); c.setFont('Inter-SemiBold', 13)
     c.drawCentredString(W / 2, y - 25, 'Todo para tu negocio, en un solo lugar')
-    c.setStrokeColor(TEAL); c.setLineWidth(1.4)
-    c.line(W / 2 - 78, y - 42, W / 2 - 14, y - 42); c.line(W / 2 + 14, y - 42, W / 2 + 78, y - 42)
-    rombo(c, W / 2, y - 42, 7, 2.8)
+    c.setStrokeColor(TEAL); c.setLineWidth(2.4)
+    c.line(W / 2 - 60, y - 42, W / 2 + 60, y - 42)
     c.setFillColor(CARBON); c.setFont('Inter-Medium', 10.5)
     c.drawCentredString(W / 2, y - 63, 'Venta mayorista y minorista')
     # contacto: franja limpia de 4 columnas
-    c.saveState(); c.translate(0, 113)
     c.setStrokeColor(HexColor('#D9DCDD')); c.setLineWidth(0.7)
     c.line(48, 205, W / 2 - 42, 205); c.line(W / 2 + 42, 205, W - 48, 205)
     c.setFillColor(CARBON); c.setFont('Inter-Bold', 10)
@@ -166,7 +157,6 @@ def portada(c):
     c.setStrokeColor(HexColor('#D9DCDD')); c.setLineWidth(0.5)
     for i in (1, 2, 3):
         c.line(48 + ancho * i, 84, 48 + ancho * i, 182)
-    c.restoreState()
     c.showPage()
 
 # ── Página de productos ─────────────────────────────────────────────────

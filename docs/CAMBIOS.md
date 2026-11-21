@@ -2,7 +2,17 @@
 
 > **Regla del proyecto:** todo cambio (diseño, datos, imágenes, scripts) se anota acá y en el `.md` que corresponda (`DISENO.md`, `MARCA_Y_LOGO.md`, `MEJORAS.md`, `IMAGENES_A_REVISAR.md`).
 
-## v2.12 — Noviembre 2026 (rebalanceo de portada + rombo separador)
+## v2.13 — Noviembre 2026 (vuelta a la composición v2.11)
+
+**Feedback:** el cliente prefiere la versión v2.11 de la portada.
+
+**Hecho**
+- Se revirtió v2.12 (rebalanceo vertical y rombo separador). La portada vuelve a: logo 470 pt, línea verde azulada separadora, contacto anclado abajo con letras grandes.
+- `src/build_catalogo.py` restaurado al estado de v2.11.
+- Mejoras 3, 4 y 5 de la propuesta (fondo gris en contacto, etiqueta de edición, subtítulo en dos pesos) quedan **sin aplicar**; ver `MEJORAS.md`.
+- **Versión vigente de portada: v2.11 / v2.13.** Captura: `docs/capturas/portada_v2.13.png`.
+
+## v2.12 — Noviembre 2026 (rebalanceo de portada + rombo separador) — REVERTIDA en v2.13
 
 **Pedido:** aplicar mejoras 1 y 2 de la propuesta.
 

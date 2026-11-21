@@ -8,6 +8,7 @@
 - [ ] **Corregir nombres truncados** del original (ej. cód. 428963 "PASTA DE MANI C/SAL MARINA (12U X").
 
 ## Media
+- [ ] Portada (opcionales propuestos, no aplicados): fondo gris muy claro en la franja de contacto; etiqueta "EDICIÓN NOVIEMBRE 2026"; subtítulo en dos pesos. Probado y descartado: rebalanceo vertical + rombo separador (v2.12), marca de agua del isotipo (v2.10).
 - [ ] Índice / tabla de contenidos con rubros y página (y hipervínculos).
 - [ ] Portadas de rubro (una hoja de separación por categoría).
 - [ ] Marcadores (bookmarks) del PDF por rubro, para navegar desde el celular.
