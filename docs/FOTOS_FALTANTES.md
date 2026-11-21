@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **523**
+Productos sin foto: **471**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -15,47 +15,39 @@ Productos sin foto: **523**
 | BORA | 10 |
 | TOSTEX | 10 |
 | INYSA | 9 |
-| ORIETA | 9 |
 | SAMANTHA | 9 |
 | CAMPO AUSTRAL | 8 |
 | DON ALEJANDRO | 8 |
 | ESPECIES CENTURION | 8 |
-| HADIBELL | 8 |
 | MULTIMAX | 8 |
 | SOL PAMPEANO | 8 |
-| TUTTI | 8 |
 | CAYFAR | 7 |
-| DULXELITOS | 7 |
 | ATB | 6 |
-| MAPSA | 6 |
-| BONAVITA | 5 |
 | CELUSAL | 5 |
 | EL POCILLO | 5 |
 | ELEGANTE | 5 |
-| FELPITA | 5 |
 | FLORIDA | 5 |
 | FRUTAFIEL | 5 |
-| GENSER | 5 |
-| LA MERCED | 5 |
 | LOEKEMEYER | 5 |
 | PURIC AIR | 5 |
 | SAMOS | 5 |
 | UPPER CROCK | 5 |
 | CHACABUCO | 4 |
 | CHOCOLART | 4 |
+| DULXELITOS | 4 |
 | ENTRENUTS | 4 |
 | GUADIX | 4 |
 | HAS | 4 |
-| INALPA | 4 |
 | MAFALDA | 4 |
+| TUTTI | 4 |
 | ALICANTE | 3 |
 | CANALE | 3 |
-| DOÑA PUPA | 3 |
+| FELPITA | 3 |
 | MASTER CROCK | 3 |
-| NATURA | 3 |
 | NEOSOL | 3 |
 | ACAPULCO | 2 |
 | ALCAZAR | 2 |
+| BONAVITA | 2 |
 | CHASQUE | 2 |
 | CIF | 2 |
 | COLOSAL | 2 |
@@ -65,6 +57,7 @@ Productos sin foto: **523**
 | DOÑA PACHA | 2 |
 | EL SOL DE BELLA VISTA | 2 |
 | ENCUENTRO | 2 |
+| GENSER | 2 |
 | HUCAL | 2 |
 | I LOVE BICARBONATO | 2 |
 | LA TOSCANA | 2 |
@@ -112,6 +105,7 @@ Productos sin foto: **523**
 | MI CHIFUS | 1 |
 | MIRACOLO | 1 |
 | MOLTO | 1 |
+| NATURA | 1 |
 | OLIVE OIL | 1 |
 | ORLOC | 1 |
 | POOPY PETS | 1 |

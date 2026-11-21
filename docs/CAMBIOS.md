@@ -440,3 +440,13 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 ## v2.47 — Fotos de supermercados online: Deluxe (8), Chacabuco (5), Celusal (5), Biba (1)
 - Marcas sin sitio oficial con fotos: se tomaron de Jumbo, Carrefour y Más Online (fotos de 1000 px).
 - No disponibles (los supermercados muestran "imagen no disponible"): Orieta (dulces de batata y membrillo), Hadibell, Celusal salero 100 g y light 500 g. Biba almendras y quinoa: la foto trae un cartel pegado al costado.
+
+## v2.48 — Webs oficiales: Orieta (9), Hadibell (8), Mapsa (6), Inalpa (4), Dulxelitos (3), Felpita (2) + supermercados (20)
+- Orieta: orieta.com.ar (sachet, bandeja y mermeladas). El "dulce de batata prolight bandeja" usa la bandeja "sin azúcar agregada" de la web; las mermeladas "s/azúcar prolight" usan la línea "sin azúcar agregada". Revisar si corresponde.
+- Hadibell: hadibell.com.ar (8 de 8).
+- Mapsa: chocolatesmapsa.com (Micky avellana, bananita, maní, pistacho; chocolate taza 100 g y sin azúcar).
+- Inalpa: inalpa.com.ar (lentejas, arvejas, choclo, jardinera con choclo).
+- Dulxelitos: dulxelitos.com.ar (papas clásicas 1 kg, maní repelado 1 kg, maíz inflado 1 kg con la foto de la línea). Faltan papas serrano y pizza, maíz inflado 80 y 180 g.
+- Felpita: felpita.com.ar (Maxirollo 200, servilletas x70). Papel higiénico 4 x 30 m queda pendiente: la web tiene doble y simple hoja.
+- Supermercados (Carrefour, Jumbo, Más Online): La Merced (5, diseño nuevo), Genser (3), Doña Pupa (3), Natura mayonesa (2), Bonavita (3), Tutti chocolatada (1), Biba (3, se recortó el cartel lateral).
+- Pendientes sin fuente: Inysa, Sol Pampeano (pastas cortas), Tutti Sports y jugo chicle, Cayfar, ATB, Frutafiel (las fotos de supermercado son de diseño viejo), Bonavita mostachol (solo aparece el rayado).
