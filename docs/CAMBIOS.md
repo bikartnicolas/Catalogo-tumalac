@@ -405,3 +405,11 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 ## v2.41 — Fotos Alco (7) y Samantha (20)
 - Alco: alimentosalco.com.ar. Cargadas las 6 salsas 340 g y el puré de tomate 520 g. Falta el cóctel de frutas 820 g (el sitio tiene 4 y 5 frutas; no se sabe cuál es).
 - Samantha: samantha.com.ar/tienda (catálogo completo, versión 1000 px). Faltan: fuentón 16 L, maceta, palangana, tabla de picar, esponjas doradas 15 y 30 g (foto muy chica), secador 40 inyectado, cepillo Cepy Jean, paño microfibra tecnología (foto con fondo oscuro).
+
+## v2.42 — Fotos Gigante (2), Jardín (18), Bora/Borita/Bora Magic (15), Farmaco (2), VO5 (13)
+- Gigante: joseguma.com. Casi todas las fotos del sitio son grupales (varias variedades juntas); solo se cargaron lavandina 1 L y barra quitamanchas.
+- Jardín, Bora, Farmaco y VO5: isaenz.com.ar (páginas por marca, fotos en alta).
+  - Ojo: varias fotos oficiales muestran juntas las dos presentaciones (900 cc + 4 L, 500 + 330 cc) o el shampoo con su acondicionador; se usó esa misma foto para cada presentación.
+  - Faltan: desinfectante bebé X-5, suavizante Borita "B. Campo" (el sitio tiene "Brisa"), detergentes y jabones líquidos Borita (fotos grupales), suavizante bebé/tradicional 3 L.
+- Productos sin foto nueva: 754 → 704.
+- Peso del PDF: había llegado a 108 MB (GitHub no acepta más de 100 MB). Se corrigió en `src/build_catalogo.py`: las fotos nuevas se achican a 1000 px en el lado largo (alcanza para 300 ppp en la tarjeta más grande) y las imágenes se guardan en binario, sin codificación ASCII85. Resultado: 58 MB, sin pérdida visible.

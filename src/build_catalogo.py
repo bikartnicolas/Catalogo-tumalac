@@ -17,6 +17,8 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen import canvas
 from reportlab.lib.colors import HexColor, white, black
+from reportlab import rl_config
+rl_config.useA85 = 0      # imágenes en binario (sin ASCII85): el PDF pesa ~25 % menos
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'output/Catalogo_TUMALAC_v2.pdf'
@@ -383,7 +385,9 @@ def foto_nueva(p):
             nat = im.width
             bbox = ImageChops.difference(im, Image.new('RGB', im.size, (255, 255, 255))).point(lambda v: 255 if v > 14 else 0).getbbox()
             if bbox: im = im.crop(bbox)
-            im.save(out, quality=92)
+            # Tope de 1000 px en el lado largo: alcanza para 300 ppp en la tarjeta más grande y evita que el PDF supere los 100 MB.
+            im.thumbnail((1000, 1000), Image.LANCZOS)
+            im.save(out, quality=85)
             res = (str(out), im.width, im.height, nat)
             break
     _cache_fotos[cod] = res

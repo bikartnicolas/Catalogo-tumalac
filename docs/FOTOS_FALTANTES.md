@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **754**
+Productos sin foto: **704**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -12,16 +12,14 @@ Productos sin foto: **754**
 | LA PORTEÑA | 39 |
 | ESPECIES CENTURION | 32 |
 | OTROS PRODUCTOS | 27 |
-| BORA | 25 |
 | OLIVARES DEL CESAR | 20 |
-| GIGANTE | 19 |
-| JARDIN | 19 |
+| GIGANTE | 17 |
 | ENTRENUTS | 14 |
 | LA TOSCANA | 13 |
-| VO5 | 13 |
 | FLORIDA | 11 |
 | RAVANA | 11 |
 | X-5 | 11 |
+| BORA | 10 |
 | CELUSAL | 10 |
 | DELUXE | 10 |
 | DON MARCOS | 10 |
@@ -58,7 +56,6 @@ Productos sin foto: **754**
 | HAS | 4 |
 | INALPA | 4 |
 | MAFALDA | 4 |
-| VERITAS | 4 |
 | CANALE | 3 |
 | DOÑA PUPA | 3 |
 | MASTER CROCK | 3 |
@@ -90,6 +87,7 @@ Productos sin foto: **754**
 | SULLEG | 2 |
 | TUY | 2 |
 | VARIOS | 2 |
+| VERITAS | 2 |
 | ALA | 1 |
 | ALCO | 1 |
 | ALDENTE | 1 |
@@ -110,6 +108,7 @@ Productos sin foto: **754**
 | GRANJA DE ORO | 1 |
 | ILOLAY | 1 |
 | INDEPENDENCIA | 1 |
+| JARDIN | 1 |
 | LA QUESERA | 1 |
 | LADYSOFT | 1 |
 | LEKEMEYER | 1 |
