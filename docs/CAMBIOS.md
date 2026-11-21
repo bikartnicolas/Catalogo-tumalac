@@ -2,6 +2,18 @@
 
 > **Regla del proyecto:** todo cambio (diseño, datos, imágenes, scripts) se anota acá y en el `.md` que corresponda (`DISENO.md`, `MARCA_Y_LOGO.md`, `MEJORAS.md`, `IMAGENES_A_REVISAR.md`).
 
+## v2.6 — Noviembre 2026 (portada centrada en el logo)
+
+**Feedback:** se prefiere la versión v2.4 (logo + rubros); quitar "Distribución regional"; contacto más sutil; lo más importante es el logo.
+
+**Hecho**
+- Vuelve la estructura v2.4 (logo arriba, título, rubros en pastillas). Se descarta el estilo de franjas de v2.5.
+- Logo agrandado (470 pt de ancho): elemento principal de la portada.
+- Se eliminó "Distribución regional" (ahora: "Venta mayorista y minorista").
+- Contacto sutil: se quitó el panel oscuro "HACÉ TU PEDIDO". Quedan 2 líneas pequeñas (8,5 pt) con íconos: WhatsApp 2284 716374 · Instagram @tumalacdistribuidora / Av. Pellegrini 4900, Olavarría, Buenos Aires, Argentina.
+- Frase comercial reducida bajo los rubros: "Comprando por cantidad, hacemos el mejor precio."
+- Captura: `docs/capturas/portada_v2.6.png`.
+
 ## v2.5 — Noviembre 2026 (portada minimalista)
 
 **Feedback:** la portada v2.3/v2.4 no gustó; debe ser más minimalista. Referencia enviada por el cliente: portada de otra empresa con franjas diagonales redondeadas en esquinas, título enorme y año en color con sombra.

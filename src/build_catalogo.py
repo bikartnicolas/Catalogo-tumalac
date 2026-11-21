@@ -110,54 +110,61 @@ def icono_instagram(c, cx, cy, r):
     c.circle(cx, cy, r * 0.24, stroke=1, fill=0)
     c.setFillColor(white); c.circle(cx + r * 0.3, cy + r * 0.3, r * 0.06, stroke=0, fill=1)
 
-def franjas(c, origen, rot, bandas):
-    """Franjas diagonales con extremos redondeados (estilo 'gota').
-    Sistema local: x = distancia a la esquina (hacia el interior), y = a lo largo de la franja."""
-    c.saveState(); c.translate(*origen); c.rotate(rot); c.setLineCap(1); c.setLineWidth(24)
-    for (d, t0, t1, col) in bandas:
-        c.setStrokeColor(col); c.line(d, t0, d, t1)
-    c.restoreState()
+def fila_contacto(c, y, items, gap=26):
+    """Fila centrada de ítems sutiles: (función_ícono, texto, fuente, tamaño)."""
+    ancho = [20 + pdfmetrics.stringWidth(t, f, sz) for (_, t, f, sz) in items]
+    x = (W - (sum(ancho) + gap * (len(items) - 1))) / 2
+    for (ico, t, f, sz), w in zip(items, ancho):
+        ico(c, x + 7, y + 3, 7)
+        c.setFillColor(CARBON); c.setFont(f, sz); c.drawString(x + 20, y, t)
+        x += w + gap
 
 def portada(c):
     marco(c)
-    c.saveState()
-    clip = c.beginPath(); i2 = 19.5
-    clip.roundRect(i2, i2, W - 2 * i2, H - 2 * i2, 5); c.clipPath(clip, stroke=0, fill=0)
-    # esquina superior izquierda
-    sup = [(30, -90, 90, CARBON), (66, -140, 25, TEAL), (102, -160, 100, CARBON), (138, -180, 70, TEAL),
-           (174, -200, 135, CARBON)]
-    franjas(c, (0, H), -45, sup)
-    # esquina inferior derecha (misma figura, más pequeña)
-    inf = [(30, -90, 90, CARBON), (66, -140, 25, TEAL), (102, -160, 100, CARBON)]
-    franjas(c, (W, 0), 135, inf)
-    c.restoreState()
-    # logo arriba a la derecha
-    lw = 215; lh = lw * LH / LW
-    c.drawImage(LOGO, W - 44 - lw, H - 52 - lh, lw, lh, mask='auto')
+    # logo: protagonista
+    lw = 470; lh = lw * LH / LW
+    ly = H - 185 - lh
+    c.drawImage(LOGO, (W - lw) / 2, ly, lw, lh, mask='auto')
     # título
-    tam = 82
-    while pdfmetrics.stringWidth('CATÁLOGO', 'Inter-Bold', tam) > W - 110: tam -= 1
-    c.setFillColor(CARBON); c.setFont('Inter-Bold', tam)
-    c.drawCentredString(W / 2, 470, 'CATÁLOGO')
-    # año con sombra
-    c.setFont('Inter-Bold', 78)
-    c.setFillColor(HexColor('#BFE6E1')); c.drawCentredString(W / 2 + 3.5, 392 - 3.5, '2026')
-    c.setFillColor(TEAL); c.drawCentredString(W / 2, 392, '2026')
-    # frases
-    c.setFillColor(CARBON); c.setFont('Inter-Bold', 16)
-    c.drawCentredString(W / 2, 338, 'Todo para tu negocio, en un solo lugar')
-    c.setFont('Inter', 11.5)
-    c.drawCentredString(W / 2, 316, 'Venta mayorista y minorista  ·  Distribución regional')
-    # contacto minimalista (abajo a la izquierda)
-    x0 = 62
-    filas = [(icono_whatsapp, 'WhatsApp  2284 716374', 'Inter-Bold', 12),
-             (icono_pin, 'Av. Pellegrini 4900, Olavarría, Buenos Aires, Argentina', 'Inter-Medium', 9.5),
-             (icono_instagram, '@tumalacdistribuidora', 'Inter-Medium', 9.5)]
-    y = 160
-    for ico, txt, f, sz in filas:
-        ico(c, x0 + 10, y + 4, 10)
-        c.setFillColor(CARBON); c.setFont(f, sz); c.drawString(x0 + 28, y, txt)
-        y -= 30
+    y = ly - 60
+    c.setFillColor(CARBON); c.setFont('Inter-Bold', 28)
+    c.drawCentredString(W / 2, y, 'CATÁLOGO DE PRODUCTOS')
+    c.setFillColor(TEAL_DARK); c.setFont('Inter-SemiBold', 13)
+    c.drawCentredString(W / 2, y - 25, 'Todo para tu negocio, en un solo lugar')
+    c.setStrokeColor(TEAL); c.setLineWidth(2.4)
+    c.line(W / 2 - 60, y - 42, W / 2 + 60, y - 42)
+    c.setFillColor(CARBON); c.setFont('Inter-Medium', 10.5)
+    c.drawCentredString(W / 2, y - 63, 'Venta mayorista y minorista')
+    # rubros en pastillas
+    c.setFillColor(GREY); c.setFont('Inter-SemiBold', 8)
+    c.drawCentredString(W / 2, y - 98, 'NUESTROS RUBROS')
+    fila, filas, ancho_max = [], [], W - 2 * 62
+    def ancho(t): return pdfmetrics.stringWidth(t, 'Inter-Medium', 8) + 16
+    for r in RUBROS:
+        if sum(ancho(t) + 6 for t in fila) + ancho(r) > ancho_max:
+            filas.append(fila); fila = []
+        fila.append(r)
+    filas.append(fila)
+    ry = y - 126
+    c.setFont('Inter-Medium', 8)
+    for f in filas:
+        tot = sum(ancho(t) for t in f) + 6 * (len(f) - 1)
+        x = (W - tot) / 2
+        for t in f:
+            w = ancho(t)
+            c.setStrokeColor(black); c.setFillColor(white); c.setLineWidth(0.8)
+            c.roundRect(x, ry - 5, w, 18, 9, stroke=1, fill=1)
+            c.setFillColor(CARBON); c.drawCentredString(x + w / 2, ry + 1, t)
+            x += w + 6
+        ry -= 27
+    # contacto sutil
+    c.setFillColor(CARBON); c.setFont('Inter-SemiBold', 10)
+    c.drawCentredString(W / 2, 128, 'Comprando por cantidad, hacemos el mejor precio.')
+    c.setStrokeColor(TEAL); c.setLineWidth(0.8)
+    c.line(W / 2 - 110, 112, W / 2 + 110, 112)
+    fila_contacto(c, 92, [(icono_whatsapp, 'WhatsApp 2284 716374', 'Inter-Medium', 8.5),
+                          (icono_instagram, '@tumalacdistribuidora', 'Inter-Medium', 8.5)])
+    fila_contacto(c, 72, [(icono_pin, 'Av. Pellegrini 4900, Olavarría, Buenos Aires, Argentina', 'Inter-Medium', 8.5)])
     c.showPage()
 
 # ── Página de productos ─────────────────────────────────────────────────
