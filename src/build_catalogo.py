@@ -307,7 +307,7 @@ def tarjeta(c, x, y, p, CARD_W=CARD_W, CARD_H=CARD_H):
     R, pad = 5, 9 * k
     c.setFillColor(white); c.setStrokeColor(black); c.setLineWidth(0.8)
     c.roundRect(x, y, CARD_W, CARD_H, R, stroke=0, fill=1)
-    ph = CARD_H * (0.77 if k == 1 else 0.78)                                  # alto del panel de imagen
+    ph = CARD_H * (0.81 if k == 1 else 0.80)                                  # alto del panel de imagen
     py_ = y + CARD_H - ph
     c.saveState()
     pth = c.beginPath(); pth.roundRect(x, y, CARD_W, CARD_H, R); c.clipPath(pth, stroke=0, fill=0)
@@ -341,14 +341,21 @@ def tarjeta(c, x, y, p, CARD_W=CARD_W, CARD_H=CARD_H):
                 if campo == 'pres': pres = v
                 else: princ = v
                 break
-    size, lead = 8.2 * k, 9.1 * k
-    lineas = texto_envuelto(c, princ, 'Inter-Bold', size, CARD_W - 2 * pad, 2)
-    ty = py_ - 10.5 * k
+    # nombre: una línea si entra (8,2 → 7,2 pt); si no, dos líneas de 7,4 pt (texto lo más bajo posible)
+    anchoN = CARD_W - 2 * pad
+    size = 8.2 * k
+    while pdfmetrics.stringWidth(princ, 'Inter-Bold', size) > anchoN and size > 7.2 * k: size -= 0.2 * k
+    if pdfmetrics.stringWidth(princ, 'Inter-Bold', size) <= anchoN:
+        lineas, lead = [princ], 8 * k
+    else:
+        size, lead = 7.4 * k, 8 * k
+        lineas = texto_envuelto(c, princ, 'Inter-Bold', size, anchoN, 2)
+    ty = py_ - 8.6 * k
     c.setFillColor(CARBON); c.setFont('Inter-Bold', size)
     for i, l in enumerate(lineas):
         c.drawString(x + pad, ty - i * lead, l)
     # línea inferior compacta: presentación (izq., gris) + código Chess (der.)
-    cod = p['codigo']; base = y + 4.5 * k
+    cod = p['codigo']; base = y + 3.8 * k
     ancho_cod = 0
     if not cod.upper().startswith('NUEVO'):
         wnum = pdfmetrics.stringWidth(cod, 'Inter-Bold', 7.8 * k)

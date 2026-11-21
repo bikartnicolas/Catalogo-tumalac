@@ -338,3 +338,8 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - Texto compacto: nombre (hasta 2 líneas, 8,2 pt) pegado a la foto; una sola línea inferior con la presentación a la izquierda (gris) y el **código Chess a la derecha** ("CÓD. 730", número en negrita). Se quitó la línea separadora y la línea extra de presentación.
 - Presentaciones largas (≈9 de 1006) reducen la letra hasta 5,4 pt para entrar en la línea.
 - Captura: `docs/capturas/foto_mayor_v2.30.png`.
+
+## v2.31 — Bloque de texto más bajo
+- Panel de foto 77 % → 81 % del alto (80 % en tarjetas grandes); el texto ocupa menos altura.
+- Nombre en una línea cuando entra (8,2 → 7,2 pt); si no entra, dos líneas de 7,4 pt con interlineado ajustado. Línea inferior (presentación + código) más baja.
+- Captura: `docs/capturas/foto_mayor_v2.31.png`.
