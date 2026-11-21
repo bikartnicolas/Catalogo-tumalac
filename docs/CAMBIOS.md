@@ -417,3 +417,9 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 ## v2.43 — Fotos Centurión (24) y Lheritier / Pico Dulce / El Pocillo (17)
 - Centurión: productoscenturion.com.ar. El sitio solo publica miniaturas de 221 × 332 px: alcanzan para la tarjeta pero no son de alta. Faltan: esencia de vainilla (100 y 28 cc), caldos, pasas de uva, fécula de maíz y ajo en polvo (el sitio muestra "ajo deshidratado").
 - Lheritier: lheritier.com.ar (fotos de 245 × 470 px con mucho margen). Se cargaron solo las que quedan ≥ 250 px útiles. Quedan para buscar en otra fuente: turrones de 100 g, garrapiñadas, peladillas, maní/almendras/pasas con chocolate 80 g, maní confitado, caramelos duros 150 g, postre de maní 75 g, budín con chips, entre otros.
+
+## v2.44 — Fotos Entrenuts (10), La Toscana (11), Menoyo (1), Olivares del César (1)
+- Entrenuts: el sitio oficial bloquea el acceso automático (Cloudflare); se usaron las fotos de Jumbo y Carrefour. Faltan: pasta de maní con sal marina, proteica (sin sabor), ghee 150 g, miel líquida.
+- La Toscana: no tiene sitio propio con fotos; se usaron Carrefour, Jumbo y Más Online. Faltan: aceituna verde frasco 200 g (la única foto es de una bandeja) y aceite con albahaca (la foto trae un cartel pegado).
+- Menoyo (menoyo.com): aceite sabor manteca en aerosol. Los vinagres de 500 ml y 1 L no figuran (el sitio muestra 250 ml y 5 L, y no se sabe si son de alcohol o de vino).
+- Olivares del César: casi todas las fotos del sitio son grupales y con fondo gris; solo se usó la de morrones 800 g.

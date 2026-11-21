@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **663**
+Productos sin foto: **640**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -11,10 +11,8 @@ Productos sin foto: **663**
 | LA PORTEÑA | 39 |
 | LHERITIER | 29 |
 | OTROS PRODUCTOS | 27 |
-| OLIVARES DEL CESAR | 20 |
+| OLIVARES DEL CESAR | 19 |
 | GIGANTE | 17 |
-| ENTRENUTS | 14 |
-| LA TOSCANA | 13 |
 | FLORIDA | 11 |
 | RAVANA | 11 |
 | X-5 | 11 |
@@ -52,6 +50,7 @@ Productos sin foto: **663**
 | SAMOS | 5 |
 | UPPER CROCK | 5 |
 | CHOCOLART | 4 |
+| ENTRENUTS | 4 |
 | GUADIX | 4 |
 | HAS | 4 |
 | INALPA | 4 |
@@ -59,7 +58,6 @@ Productos sin foto: **663**
 | CANALE | 3 |
 | DOÑA PUPA | 3 |
 | MASTER CROCK | 3 |
-| MENOYO | 3 |
 | NATURA | 3 |
 | NEOSOL | 3 |
 | ACAPULCO | 2 |
@@ -73,6 +71,7 @@ Productos sin foto: **663**
 | ENCUENTRO | 2 |
 | HUCAL | 2 |
 | I LOVE BICARBONATO | 2 |
+| LA TOSCANA | 2 |
 | LA VIRGINIA | 2 |
 | LACTEOS GAUCHITO | 2 |
 | LIMPIALIN | 2 |
@@ -80,6 +79,7 @@ Productos sin foto: **663**
 | MATARAZZO | 2 |
 | MAÑANITA | 2 |
 | MEDITERRANEA | 2 |
+| MENOYO | 2 |
 | PERSEGUIDO | 2 |
 | PLAYADITO | 2 |
 | PRIMER PREMIO | 2 |
