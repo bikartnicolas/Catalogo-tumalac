@@ -307,7 +307,7 @@ def tarjeta(c, x, y, p, CARD_W=CARD_W, CARD_H=CARD_H):
     R, pad = 5, 9 * k
     c.setFillColor(white); c.setStrokeColor(black); c.setLineWidth(0.8)
     c.roundRect(x, y, CARD_W, CARD_H, R, stroke=0, fill=1)
-    ph = CARD_H * (0.71 if k == 1 else 0.74)                                  # alto del panel de imagen
+    ph = CARD_H * (0.77 if k == 1 else 0.78)                                  # alto del panel de imagen
     py_ = y + CARD_H - ph
     c.saveState()
     pth = c.beginPath(); pth.roundRect(x, y, CARD_W, CARD_H, R); c.clipPath(pth, stroke=0, fill=0)
@@ -341,25 +341,29 @@ def tarjeta(c, x, y, p, CARD_W=CARD_W, CARD_H=CARD_H):
                 if campo == 'pres': pres = v
                 else: princ = v
                 break
-    size, lead = 8.4 * k, 9.4 * k
+    size, lead = 8.2 * k, 9.1 * k
     lineas = texto_envuelto(c, princ, 'Inter-Bold', size, CARD_W - 2 * pad, 2)
-    ty = py_ - 12 * k
+    ty = py_ - 10.5 * k
     c.setFillColor(CARBON); c.setFont('Inter-Bold', size)
     for i, l in enumerate(lineas):
         c.drawString(x + pad, ty - i * lead, l)
-    if pres:
-        pl = texto_envuelto(c, pres, 'Inter', 7.6 * k, CARD_W - 2 * pad, 1)[0]
-        c.setFillColor(GREY); c.setFont('Inter', 7.6 * k)
-        c.drawString(x + pad, ty - len(lineas) * lead + 0.5, pl)
-    # pie: línea fina + código
-    c.setStrokeColor(LINEA); c.setLineWidth(0.5); c.line(x + pad, y + 12.3 * k, x + CARD_W - pad, y + 12.3 * k)
-    cod = p['codigo']
+    # línea inferior compacta: presentación (izq., gris) + código Chess (der.)
+    cod = p['codigo']; base = y + 4.5 * k
+    ancho_cod = 0
     if not cod.upper().startswith('NUEVO'):
-        c.setFillColor(GREY); c.setFont('Inter-Medium', 6.3 * k)
-        c.drawString(x + pad, y + 4.2 * k, 'CÓD.')
-        c.setFillColor(CARBON); c.setFont('Inter-Bold', 7.6 * k)
-        c.drawString(x + pad + 19 * k, y + 4 * k, cod)
-    else:
+        wnum = pdfmetrics.stringWidth(cod, 'Inter-Bold', 7.8 * k)
+        wlab = pdfmetrics.stringWidth('CÓD. ', 'Inter-Medium', 6.2 * k)
+        ancho_cod = wnum + wlab
+        xr = x + CARD_W - pad
+        c.setFillColor(CARBON); c.setFont('Inter-Bold', 7.8 * k); c.drawRightString(xr, base, cod)
+        c.setFillColor(GREY); c.setFont('Inter-Medium', 6.2 * k); c.drawRightString(xr - wnum, base, 'CÓD. ')
+    if pres:
+        disp = CARD_W - 2 * pad - ancho_cod - 6 * k
+        tam = 7.4 * k
+        while pdfmetrics.stringWidth(pres, 'Inter', tam) > disp and tam > 5.4 * k: tam -= 0.2
+        pl = texto_envuelto(c, pres, 'Inter', tam, disp, 1)[0]
+        c.setFillColor(GREY); c.setFont('Inter', tam); c.drawString(x + pad, base, pl)
+    if cod.upper().startswith('NUEVO'):
         # cinta "NUEVO" (producto nuevo ingreso, sin código aún)
         tw = pdfmetrics.stringWidth('NUEVO', 'Inter-Bold', 6.8 * k) + 12 * k
         c.setFillColor(TEAL); c.roundRect(x + pad, py_ + ph - 6 * k - 13 * k, tw, 13 * k, 3, stroke=0, fill=1)

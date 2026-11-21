@@ -332,3 +332,9 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - Pedido de Nico: quitar los recuadros de los productos. Se quita el borde negro de la tarjeta; quedan foto, línea fina, nombre, presentación y código.
 - Nota: el pedido original pedía recuadros con línea negra. Se revierte poniendo `RECUADRO = True` en `src/build_catalogo.py`.
 - Captura: `docs/capturas/sin_recuadro_v2.29.png`.
+
+## v2.30 — Más espacio para la foto, texto compacto
+- Panel de foto 71 % → 77 % del alto de la tarjeta (78 % en tarjetas grandes).
+- Texto compacto: nombre (hasta 2 líneas, 8,2 pt) pegado a la foto; una sola línea inferior con la presentación a la izquierda (gris) y el **código Chess a la derecha** ("CÓD. 730", número en negrita). Se quitó la línea separadora y la línea extra de presentación.
+- Presentaciones largas (≈9 de 1006) reducen la letra hasta 5,4 pt para entrar en la línea.
+- Captura: `docs/capturas/foto_mayor_v2.30.png`.
