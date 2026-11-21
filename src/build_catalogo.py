@@ -247,8 +247,6 @@ def cabecera(c, seccion):
     dibujar_logo(c, M - 4, H - M - lh - 2, lw, lh)
     c.setFillColor(CARBON); c.setFont('Inter-Bold', 13)
     c.drawRightString(W - M, H - M - 14, 'CATÁLOGO COMERCIAL')
-    c.setFillColor(GREY); c.setFont('Inter', 8)
-    c.drawRightString(W - M, H - M - 27, 'Productos sin precios')
 
 def banda(c, y_top, marca, cont=False):
     """Encabezado de marca: acento vertical verde azulado, nombre grande en carbón,

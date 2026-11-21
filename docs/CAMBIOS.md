@@ -310,3 +310,7 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - Se usa en la portada y en la cabecera de todas las hojas. Los PNG originales quedan como respaldo.
 - Limitación: el vector sale del PNG; si algún borde de la letra tiene una pequeña irregularidad, viene del original. Lo ideal es pedir el logo en vector (.ai/.svg/.pdf) al diseñador y reemplazarlo.
 - Capturas: `docs/capturas/portada_v2.25_logo_vectorial.png`, `docs/capturas/cabecera_v2.25_logo_vectorial.png`.
+
+## v2.26 — Cabecera sin "Productos sin precios"
+- Pedido de Nico: se quita la leyenda "Productos sin precios" de la esquina superior derecha. Queda solo "CATÁLOGO COMERCIAL".
+- Captura: `docs/capturas/cabecera_v2.26.png`.
