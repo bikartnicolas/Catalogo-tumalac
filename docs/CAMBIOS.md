@@ -343,3 +343,12 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - Panel de foto 77 % → 81 % del alto (80 % en tarjetas grandes); el texto ocupa menos altura.
 - Nombre en una línea cuando entra (8,2 → 7,2 pt); si no entra, dos líneas de 7,4 pt con interlineado ajustado. Línea inferior (presentación + código) más baja.
 - Captura: `docs/capturas/foto_mayor_v2.31.png`.
+
+## v2.32 — Preparación para impresión en papel fotográfico (mejoras 3, 4 y 5; la 2 quitada)
+3. Fotos a 300 ppp: cada foto se remuestrea a 300 ppp (LANCZOS + enfoque suave) en `assets/products_print/` (se regenera sola, no se sube a git). Evita el pixelado; **no recupera detalle**. Informe de nitidez real en `docs/CALIDAD_FOTOS.md`: mediana 141 ppi; 61 fotos < 100 ppi, 371 entre 100 y 150.
+4. Márgenes de seguridad: marco a 22 pt (7,8 mm) del borde (antes 14 pt); margen de contenido 42 pt. 4 filas por hoja siguen entrando (tarjetas algo más bajas). Pie y cabecera reubicados.
+5. Texto mínimo 7 pt: código, cinta NUEVO y presentación (las largas pasan a línea propia en vez de achicarse).
+- Pestañas de letra (mejora 2): se implementaron y se **quitaron a pedido de Nico** (`PESTANIAS = False`).
+- Archivo de salida más pesado (~64 MB) por la resolución de impresión.
+- Pendiente de confirmar: tamaño de papel, encuadernado (margen extra del lado del anillado) y quién imprime.
+- Captura: `docs/capturas/impresion_v2.32.png`.

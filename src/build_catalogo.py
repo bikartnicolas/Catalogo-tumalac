@@ -90,7 +90,7 @@ def _marco_bicolor(c, x0, y0, x1, y1, k, col_ai, col_bd, grosor):
 def marco(c):
     """Marco chaflanado (esquinas cortadas como las facetas del logo) y bicolor:
     exterior verde azulado arriba/izquierda + carbón abajo/derecha; filete interior con los colores invertidos."""
-    ins, k, d = 14, 20, 7.5
+    ins, k, d = 22, 20, 7.5      # 22 pt = 7,8 mm de margen de seguridad (impresión)
     c.setFillColor(white); c.rect(0, 0, W, H, stroke=0, fill=1)
     _marco_bicolor(c, ins, ins, W - ins, H - ins, k, TEAL, CARBON, 4)
     _marco_bicolor(c, ins + d, ins + d, W - ins - d, H - ins - d, k - d * (2 - 2 ** 0.5), CARBON, TEAL, 1)
@@ -190,15 +190,14 @@ def portada(c):
     c.showPage()
 
 # ── Página de productos ─────────────────────────────────────────────────
-M = 34                       # margen de contenido (dentro del marco)
-GAP = 9
+M = 42                       # margen de contenido (dentro del marco)
+GAP = 8
 COLS, ROWS = 3, 4
 CARD_W = (W - 2 * M - GAP * (COLS - 1)) / COLS
-TOP = H - 116                # base de la cabecera
-BOT = 62
-CARD_H = (TOP - BOT - GAP * (ROWS - 1)) / ROWS
-BAND_H, TOP_PAG = 24, H - 82
-BOT_ALTO = TOP_PAG - BOT          # banda por marca y tope del área de contenido
+BOT = 74
+BAND_H, TOP_PAG = 24, H - 84
+BOT_ALTO = TOP_PAG - BOT
+CARD_H = (BOT_ALTO - BAND_H - GAP * (ROWS - 1)) / ROWS      # 4 filas + encabezado de marca por hoja          # banda por marca y tope del área de contenido
 SIN_MARCA = 'OTROS PRODUCTOS'
 
 def _agrupar():
@@ -225,7 +224,7 @@ def armar_paginas():
     Si una marca no entra en una hoja, sigue en la siguiente con '· continuación'.
     Devuelve páginas = lista de (marca, filas); fila = [(marca, etiqueta, productos)]."""
     grupos, nombres = _agrupar()
-    por_hoja = int((BOT_ALTO - BAND_H) // (CARD_H + GAP))
+    por_hoja = ROWS
     global CUENTA
     CUENTA = {m: len(v) for m, v in grupos.items()}
     pags = []
@@ -244,10 +243,10 @@ TOTAL = len(PAGINAS) + 1   # incluye portada
 
 
 def cabecera(c, seccion):
-    lh = 40; lw = lh * LW / LH
-    dibujar_logo(c, M - 4, H - M - lh - 2, lw, lh)
+    lh = 36; lw = lh * LW / LH
+    dibujar_logo(c, M - 4, H - 44 - lh, lw, lh)
     c.setFillColor(CARBON); c.setFont('Inter-Bold', 13)
-    c.drawRightString(W - M, H - M - 14, 'CATÁLOGO COMERCIAL')
+    c.drawRightString(W - M, H - 58, 'CATÁLOGO COMERCIAL')
 
 def banda(c, y_top, marca, cont=False):
     """Encabezado de marca: acento vertical verde azulado, nombre grande en carbón,
@@ -270,13 +269,29 @@ def banda(c, y_top, marca, cont=False):
         c.drawRightString(x1, by + 7.5, f'{n} producto' + ('' if n == 1 else 's'))
     c.setStrokeColor(CARBON); c.setLineWidth(1.1); c.line(x0, by, x1, by)
 
+PESTANIAS = False       # pestaña con la letra en el borde (quitada a pedido de Nico)
+
+def pestania(c, marca):
+    """Pestaña con la inicial de la marca sobre el borde derecho; su altura varía con la letra,
+    así las pestañas quedan escalonadas al hojear."""
+    ini = (marca.strip()[:1].upper() if marca != SIN_MARCA else '#')
+    letras = sorted({(m.strip()[:1].upper() if m != SIN_MARCA else '#') for m, _ in PAGINAS}, key=lambda z: (z == '#', z))
+    n = len(letras); i = letras.index(ini)
+    th, y_ini, y_fin = 26, H - 120, 120
+    paso = min(34, (y_ini - y_fin) / max(n - 1, 1))
+    ty_ = y_ini - i * paso
+    tw_ = 34
+    c.setFillColor(TEAL); c.roundRect(W - tw_, ty_ - th, tw_ + 8, th, 6, stroke=0, fill=1)
+    c.setFillColor(white); c.setFont('Inter-Bold', 13)
+    c.drawCentredString(W - 17, ty_ - th / 2 - 4.6, ini)
+
 def pie(c, n):
     c.setStrokeColor(TEAL); c.setLineWidth(0.8)
-    c.line(M, 46, W - M, 46)
+    c.line(M, 58, W - M, 58)
     c.setFillColor(GREY); c.setFont('Inter', 7.5)
-    c.drawString(M, 34, 'TUMALAC DISTRIBUIDORA  ·  Instagram @tumalacdistribuidora')
+    c.drawString(M, 46, 'TUMALAC DISTRIBUIDORA  ·  Instagram @tumalacdistribuidora')
     c.setFillColor(CARBON); c.setFont('Inter-SemiBold', 8)
-    c.drawRightString(W - M, 34, n)
+    c.drawRightString(W - M, 46, n)
 
 RECUADRO = False        # True = tarjeta con borde negro (versión anterior)
 PANEL = white
@@ -300,6 +315,25 @@ def placeholder(c, x, y, w, h, marca='', k=1.0):
     lw_ = 46 * k; lh_ = lw_ * LH / LW
     dibujar_logo(c, cx - lw_ / 2, y + 6 * k, lw_, lh_, alpha=0.3)
 
+PRINT_DIR = ROOT / 'assets/products_print'
+PPI_META = {}          # código -> (ppi nativo en la hoja, marca) para el informe de calidad
+
+def imagen_impresion(p, dw, dh):
+    """Foto remuestreada a 300 ppp (LANCZOS + enfoque suave) para el tamaño en que se imprime.
+    No agrega detalle: solo evita el pixelado. El ppi nativo real se informa en docs/CALIDAD_FOTOS.md."""
+    PRINT_DIR.mkdir(exist_ok=True)
+    out = PRINT_DIR / (Path(p['imagen_limpia']).stem + '.jpg')
+    nat = Image.open(ROOT / p['imagen']).size[0]
+    PPI_META[p['codigo']] = (nat / (dw / 72), (p.get('marca') or '').strip() or SIN_MARCA, p['nombre'])
+    if not out.exists():
+        from PIL import ImageFilter
+        im = Image.open(ROOT / p['imagen_limpia']).convert('RGB')
+        tw = max(int(dw / 72 * 300), im.width)
+        th = int(tw * im.height / im.width)
+        im = im.resize((tw, th), Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=1.6, percent=70, threshold=2))
+        im.save(out, quality=90)
+    return str(out)
+
 def tarjeta(c, x, y, p, CARD_W=CARD_W, CARD_H=CARD_H):
     k = CARD_W / globals()['CARD_W']   # 1 = tarjeta estándar; >1 = tarjeta grande (marcas con 1–2 productos)
     # y = base de la tarjeta. Diseño: panel de imagen gris muy claro arriba, texto alineado a la izquierda,
@@ -321,7 +355,7 @@ def tarjeta(c, x, y, p, CARD_W=CARD_W, CARD_H=CARD_H):
         iw, ih = p['img_ancho'], p['img_alto']
         esc = min(bw / iw, bh / ih)
         dw, dh = iw * esc, ih * esc
-        c.drawImage(str(ROOT / p['imagen_limpia']), bx + (bw - dw) / 2, by + (bh - dh) / 2, dw, dh)
+        c.drawImage(imagen_impresion(p, dw, dh), bx + (bw - dw) / 2, by + (bh - dh) / 2, dw, dh)
     c.setStrokeColor(LINEA); c.setLineWidth(0.5); c.line(x if RECUADRO else x + pad, py_, x + CARD_W - (0 if RECUADRO else pad), py_)
     # acento verde azulado sobre el panel
     c.setFillColor(TEAL); c.rect(x + pad, py_ - 0.2, 16, 1.6, stroke=0, fill=1)
@@ -348,7 +382,7 @@ def tarjeta(c, x, y, p, CARD_W=CARD_W, CARD_H=CARD_H):
     if pdfmetrics.stringWidth(princ, 'Inter-Bold', size) <= anchoN:
         lineas, lead = [princ], 8 * k
     else:
-        size, lead = 7.4 * k, 8 * k
+        size, lead = 7.2 * k, 8 * k
         lineas = texto_envuelto(c, princ, 'Inter-Bold', size, anchoN, 2)
     ty = py_ - 8.6 * k
     c.setFillColor(CARBON); c.setFont('Inter-Bold', size)
@@ -359,27 +393,51 @@ def tarjeta(c, x, y, p, CARD_W=CARD_W, CARD_H=CARD_H):
     ancho_cod = 0
     if not cod.upper().startswith('NUEVO'):
         wnum = pdfmetrics.stringWidth(cod, 'Inter-Bold', 7.8 * k)
-        wlab = pdfmetrics.stringWidth('CÓD. ', 'Inter-Medium', 6.2 * k)
+        wlab = pdfmetrics.stringWidth('CÓD. ', 'Inter-Medium', 7 * k)
         ancho_cod = wnum + wlab
         xr = x + CARD_W - pad
         c.setFillColor(CARBON); c.setFont('Inter-Bold', 7.8 * k); c.drawRightString(xr, base, cod)
-        c.setFillColor(GREY); c.setFont('Inter-Medium', 6.2 * k); c.drawRightString(xr - wnum, base, 'CÓD. ')
+        c.setFillColor(GREY); c.setFont('Inter-Medium', 7 * k); c.drawRightString(xr - wnum, base, 'CÓD. ')
     if pres:
-        disp = CARD_W - 2 * pad - ancho_cod - 6 * k
         tam = 7.4 * k
-        while pdfmetrics.stringWidth(pres, 'Inter', tam) > disp and tam > 5.4 * k: tam -= 0.2
-        pl = texto_envuelto(c, pres, 'Inter', tam, disp, 1)[0]
-        c.setFillColor(GREY); c.setFont('Inter', tam); c.drawString(x + pad, base, pl)
+        disp = CARD_W - 2 * pad - ancho_cod - 6 * k
+        if pdfmetrics.stringWidth(pres, 'Inter', 7 * k) <= disp:
+            while pdfmetrics.stringWidth(pres, 'Inter', tam) > disp and tam > 7 * k: tam -= 0.2
+            c.setFillColor(GREY); c.setFont('Inter', tam); c.drawString(x + pad, base, pres)
+        elif len(lineas) == 1:        # presentación larga: línea propia entre el nombre y el código
+            pl = texto_envuelto(c, pres, 'Inter', 7 * k, CARD_W - 2 * pad, 1)[0]
+            c.setFillColor(GREY); c.setFont('Inter', 7 * k); c.drawString(x + pad, ty - lead + 0.4, pl)
+        else:
+            pl = texto_envuelto(c, pres, 'Inter', 7 * k, disp, 1)[0]
+            c.setFillColor(GREY); c.setFont('Inter', 7 * k); c.drawString(x + pad, base, pl)
     if cod.upper().startswith('NUEVO'):
         # cinta "NUEVO" (producto nuevo ingreso, sin código aún)
-        tw = pdfmetrics.stringWidth('NUEVO', 'Inter-Bold', 6.8 * k) + 12 * k
+        tw = pdfmetrics.stringWidth('NUEVO', 'Inter-Bold', 7 * k) + 12 * k
         c.setFillColor(TEAL); c.roundRect(x + pad, py_ + ph - 6 * k - 13 * k, tw, 13 * k, 3, stroke=0, fill=1)
-        c.setFillColor(white); c.setFont('Inter-Bold', 6.8 * k)
+        c.setFillColor(white); c.setFont('Inter-Bold', 7 * k)
         c.drawString(x + pad + 6 * k, py_ + ph - 6 * k - 9.3 * k, 'NUEVO')
     # borde negro final por encima del panel
     if RECUADRO:
         c.setStrokeColor(black); c.setLineWidth(0.8)
         c.roundRect(x, y, CARD_W, CARD_H, R, stroke=1, fill=0)
+
+def informe_calidad():
+    import collections, statistics
+    v = sorted(PPI_META.values(), key=lambda t: t[0])
+    if not v: return
+    ppi = [t[0] for t in v]
+    def n(a, b): return sum(1 for q in ppi if a <= q < b)
+    por_marca = collections.defaultdict(list)
+    for q, m, _ in v: por_marca[m].append(q)
+    peores = sorted(por_marca.items(), key=lambda kv: statistics.median(kv[1]))[:15]
+    txt = ["# Calidad de fotos para impresión", "",
+           "Generado por `src/build_catalogo.py`. ppi = píxeles reales de la foto original por pulgada en el tamaño en que sale impresa (ideal para papel fotográfico: 300).", "",
+           f"- Fotos con imagen en el catálogo: {len(v)}", f"- Mediana: {statistics.median(ppi):.0f} ppi",
+           f"- Menos de 100 ppi: {n(0, 100)}", f"- 100–150 ppi: {n(100, 150)}", f"- 150–200 ppi: {n(150, 200)}", f"- 200 o más: {n(200, 1e9)}", "",
+           "El remuestreo a 300 ppp con enfoque suave evita el pixelado pero no recupera detalle. Para nitidez real hacen falta fotos nuevas.", "",
+           "## Marcas con las fotos más blandas (mediana ppi)", ""]
+    txt += [f"- {m}: {statistics.median(q):.0f} ppi ({len(q)} fotos)" for m, q in peores]
+    (ROOT / 'docs/CALIDAD_FOTOS.md').write_text('\n'.join(txt) + '\n', encoding='utf-8')
 
 def main():
     OUT.parent.mkdir(exist_ok=True)
@@ -406,8 +464,10 @@ def main():
             y -= chh - CARD_H
             y -= CARD_H + GAP
         pie(c, marca_pag)
+        if PESTANIAS: pestania(c, marca_pag)
         c.showPage()
     c.save()
+    informe_calidad()
     print('OK', OUT, TOTAL, 'páginas')
 
 if __name__ == '__main__':
