@@ -273,3 +273,12 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - Duplicados: 16 códigos se repetían en el catálogo original (ej. 430018–430023, 430031); con mismo código y nombre se muestra uno solo. Código 427570 aparece con dos nombres distintos en el original: se mantienen ambos, revisar.
 - Limitación: quedan huecos al pie de algunas hojas (la siguiente marca no entra). Se puede compactar con tarjetas más bajas o mezclando marcas en una fila.
 - Capturas: `docs/capturas/marcas_v2.20_paginas2-6.png`.
+
+## v2.21 — Compactación, orden por código y tipografía
+1. Compactación: las puntas de marca (1–2 productos) comparten fila con la marca siguiente; cada marca tiene su banda sobre sus columnas. Páginas: 120 → 104.
+2. Orden: dentro de cada marca, de menor a mayor código ("NUEVO INGRESO" al final).
+3. Imagen protagonista: zona de imagen 64 % → 67 % del alto de la tarjeta; se quitó el separador.
+4. Tipografía: nombre Inter Bold 8,6 pt (hasta 2 líneas); presentación Inter 7,8 pt gris; código 6,8 pt gris.
+5. Estructura pensada para agregar marcas: ver `docs/AGREGAR_MARCAS.md`.
+6. Captura: `docs/capturas/compacto_v2.21_paginas2-4.png`.
+- Revisión de fotos: ver `docs/IMAGENES_A_REVISAR.md` (hallazgo: la mayoría de las fotos del original vienen cortadas de origen).

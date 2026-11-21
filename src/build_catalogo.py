@@ -185,9 +185,7 @@ CARD_H = (TOP - BOT - GAP * (ROWS - 1)) / ROWS
 BAND_H, TOP_PAG = 20, H - 86          # banda por marca y tope del área de contenido
 SIN_MARCA = 'OTROS PRODUCTOS'
 
-def armar_paginas():
-    """Marcas en orden alfabético ('Otros productos' al final). Devuelve páginas: lista de
-    elementos ('banda', texto) / ('fila', [productos])."""
+def _agrupar():
     grupos, vistos = {}, set()
     for p in datos:
         k = (p['codigo'], p['nombre'])
@@ -195,27 +193,47 @@ def armar_paginas():
             if k in vistos: continue          # repetido en el catálogo original
             vistos.add(k)
         grupos.setdefault((p.get('marca') or '').strip() or SIN_MARCA, []).append(p)
+    def clave(p):
+        c = p['codigo'].strip()
+        return (0, int(c), '') if c.isdigit() else (1, 0, c)   # menor a mayor; 'NUEVO INGRESO' al final
+    for m in grupos: grupos[m].sort(key=clave)
     nombres = sorted((m for m in grupos if m != SIN_MARCA), key=lambda m: m.upper())
     if SIN_MARCA in grupos: nombres.append(SIN_MARCA)
-    pags, cur, y = [], [], TOP_PAG
-    def nueva():
-        nonlocal cur, y
-        if cur: pags.append(cur)
-        cur, y = [], TOP_PAG
+    return grupos, nombres
+
+def armar_paginas():
+    """Marcas alfabéticas ('Otros productos' al final). Las puntas de marca (1-2 productos) se juntan
+    en la misma fila con la marca siguiente. Fila = [(marca, etiqueta_o_None, productos)].
+    Devuelve páginas = lista de filas."""
+    grupos, nombres = _agrupar()
+    filas, abierta, libre = [], [], COLS
+    def cerrar():
+        nonlocal abierta, libre
+        if abierta: filas.append(abierta)
+        abierta, libre = [], COLS
     for m in nombres:
         prods = grupos[m]
-        filas = [prods[i:i + COLS] for i in range(0, len(prods), COLS)]
-        primera = True
-        while filas:
-            need = BAND_H + GAP + CARD_H * min(2, len(filas)) + GAP * (min(2, len(filas)) - 1)  # banda + hasta 2 filas
-            if y - need < BOT: nueva()
-            cur.append(('banda', m if primera else m + '  ·  continuación'))
-            y -= BAND_H + GAP; primera = False
-            while filas and y - CARD_H >= BOT - 0.01:
-                cur.append(('fila', filas.pop(0))); y -= CARD_H + GAP
-            # (si quedan filas, el while externo abre otra página)
-            if filas: nueva()
-    nueva()
+        chunks = [prods[i:i + COLS] for i in range(0, len(prods), COLS)]
+        for i, ch in enumerate(chunks):
+            etiqueta = m if i == 0 else None
+            if len(ch) == COLS:
+                cerrar(); filas.append([(m, etiqueta, ch)])
+            else:
+                if libre < len(ch): cerrar()
+                abierta.append((m, etiqueta, ch)); libre -= len(ch)
+                if libre == 0: cerrar()
+    cerrar()
+    pags, cur, y = [], [], TOP_PAG
+    for fila in filas:
+        h = CARD_H + (BAND_H + GAP if any(e for _, e, _ in fila) else 0)
+        if cur and y - h < BOT - 0.01:
+            pags.append(cur); cur, y = [], TOP_PAG
+        if not cur and any(e is None for _, e, _ in fila):          # continuación de marca en hoja nueva
+            fila = [(m, e or (m + '  ·  continuación'), ch) for m, e, ch in fila if True]
+            fila = [(m, e, ch) if i == 0 or e != m + '  ·  continuación' else (m, None, ch) for i, (m, e, ch) in enumerate(fila)]
+            h = CARD_H + BAND_H + GAP
+        cur.append(fila); y -= h + GAP
+    if cur: pags.append(cur)
     return pags
 
 PAGINAS = armar_paginas()
@@ -230,14 +248,17 @@ def cabecera(c, seccion):
     c.setFillColor(GREY); c.setFont('Inter', 8)
     c.drawRightString(W - M, H - M - 27, 'Productos sin precios')
 
-def banda(c, y_top, texto):
+def banda(c, y_top, texto, x, ancho):
     bh = 20
     by = y_top - bh
     c.setFillColor(CARBON); c.setStrokeColor(black); c.setLineWidth(0.9)
-    c.roundRect(M, by, W - 2 * M, bh, 5, stroke=1, fill=1)
-    c.setFillColor(TEAL); c.roundRect(M, by, 7, bh, 3, stroke=0, fill=1)
-    c.setFillColor(white); c.setFont('Inter-SemiBold', 9)
-    c.drawString(M + 15, by + 6.5, texto)
+    c.roundRect(x, by, ancho, bh, 5, stroke=1, fill=1)
+    c.setFillColor(TEAL); c.roundRect(x, by, 7, bh, 3, stroke=0, fill=1)
+    c.setFillColor(white)
+    tam = 9
+    while pdfmetrics.stringWidth(texto, 'Inter-SemiBold', tam) > ancho - 22 and tam > 6: tam -= 0.25
+    c.setFont('Inter-SemiBold', tam)
+    c.drawString(x + 15, by + 6.5, texto)
 
 def pie(c, n):
     c.setStrokeColor(TEAL); c.setLineWidth(0.8)
@@ -261,8 +282,8 @@ def tarjeta(c, x, y, p):
     c.setFillColor(white); c.setStrokeColor(black); c.setLineWidth(0.9)
     c.roundRect(x, y, CARD_W, CARD_H, 6, stroke=1, fill=1)
     # zona de imagen (se ajusta sin deformar: "contain")
-    pad = 9
-    img_h = CARD_H * 0.64
+    pad = 8
+    img_h = CARD_H * 0.67
     bx, bw = x + pad, CARD_W - 2 * pad
     by = y + CARD_H - pad - img_h
     if es_cortada(p):
@@ -272,9 +293,6 @@ def tarjeta(c, x, y, p):
       esc = min(bw / iw, img_h / ih)
       dw, dh = iw * esc, ih * esc
       c.drawImage(str(ROOT / p['imagen_limpia']), bx + (bw - dw) / 2, by + (img_h - dh) / 2, dw, dh)
-    # separador fino
-    c.setStrokeColor(HexColor('#D9DCDD')); c.setLineWidth(0.5)
-    c.line(x + pad, by - 5, x + CARD_W - pad, by - 5)
     # nombre (principal) + presentación (gris, línea aparte)
     import re as _re
     toks = p['nombre'].split()
@@ -291,16 +309,16 @@ def tarjeta(c, x, y, p):
                 if campo == 'pres': pres = v
                 else: princ = v
                 break
-    size, lead = 7.8, 9.4
+    size, lead = 8.6, 10
     lineas = texto_envuelto(c, princ, 'Inter-Bold', size, CARD_W - 2 * pad, 2)
-    ty = by - 5 - 12
+    ty = by - 12
     c.setFillColor(CARBON); c.setFont('Inter-Bold', size)
     for i, l in enumerate(lineas):
         c.drawCentredString(x + CARD_W / 2, ty - i * lead, l)
     if pres:
-        pl = texto_envuelto(c, pres, 'Inter', 7, CARD_W - 2 * pad, 1)[0]
-        c.setFillColor(GREY); c.setFont('Inter', 7)
-        c.drawCentredString(x + CARD_W / 2, ty - len(lineas) * lead - 1, pl)
+        pl = texto_envuelto(c, pres, 'Inter', 7.8, CARD_W - 2 * pad, 1)[0]
+        c.setFillColor(GREY); c.setFont('Inter', 7.8)
+        c.drawCentredString(x + CARD_W / 2, ty - len(lineas) * lead + 0.5, pl)
     # código discreto en la esquina inferior derecha
     cod = p['codigo']
     txt = cod if cod.upper().startswith('NUEVO') else f'Cód. {cod}'
@@ -313,17 +331,23 @@ def main():
     c.setTitle('Catálogo comercial TUMALAC'); c.setAuthor('TUMALAC Distribuidora')
     c.setSubject('Catálogo de productos sin precios · Noviembre 2026')
     portada(c)
-    for n, elems in enumerate(PAGINAS, start=2):
+    for n, filas in enumerate(PAGINAS, start=2):
         marco(c)
         cabecera(c, '')
         y = TOP_PAG
-        for tipo, v in elems:
-            if tipo == 'banda':
-                banda(c, y, v); y -= BAND_H + GAP
-            else:
-                for col, p in enumerate(v):
-                    tarjeta(c, M + col * (CARD_W + GAP), y - CARD_H, p)
-                y -= CARD_H + GAP
+        for fila in filas:
+            if any(e for _, e, _ in fila):
+                col = 0
+                for _, e, ch in fila:
+                    if e:
+                        banda(c, y, e, M + col * (CARD_W + GAP), len(ch) * CARD_W + (len(ch) - 1) * GAP)
+                    col += len(ch)
+                y -= BAND_H + GAP
+            col = 0
+            for _, _, ch in fila:
+                for p in ch:
+                    tarjeta(c, M + col * (CARD_W + GAP), y - CARD_H, p); col += 1
+            y -= CARD_H + GAP
         pie(c, n)
         c.showPage()
     c.save()
