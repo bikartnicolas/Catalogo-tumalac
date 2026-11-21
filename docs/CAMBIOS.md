@@ -2,6 +2,17 @@
 
 > **Regla del proyecto:** todo cambio (diseño, datos, imágenes, scripts) se anota acá y en el `.md` que corresponda (`DISENO.md`, `MARCA_Y_LOGO.md`, `MEJORAS.md`, `IMAGENES_A_REVISAR.md`).
 
+## v2.10 — Noviembre 2026 (prueba: marca de agua en portada)
+
+**Pedido:** aplicar la opción 2 (faceta del logo como marca de agua) para evaluar.
+
+**Hecho**
+- Nuevo archivo `assets/logo/isotipo_marca_agua.png`: isotipo del logo (sin texto) con opacidad 11 %, conserva colores de marca.
+- Portada: isotipo ampliado (400 pt), abajo a la derecha, recortado por el marco, detrás del contacto.
+- Se probó primero detrás del logo/título (470 pt) y se descartó: competía con el logo.
+- Es una **prueba**; se revierte quitando el bloque "marca de agua" de `portada()` en `src/build_catalogo.py`.
+- Captura: `docs/capturas/portada_v2.10.png`.
+
 ## v2.9 — Noviembre 2026 (bordes más gruesos)
 
 **Pedido:** bordes más gruesos.

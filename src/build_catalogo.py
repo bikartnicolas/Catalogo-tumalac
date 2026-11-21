@@ -127,8 +127,17 @@ def columna(c, cx, ico, rotulo, lineas, tam=9.5, fuente='Inter-SemiBold'):
         c.setFont(fuente, sz)
         c.drawCentredString(cx, 119 - i * 13, t)
 
+MARCA_AGUA = ImageReader(str(ROOT / 'assets/logo/isotipo_marca_agua.png'))
+MW, MH = Image.open(ROOT / 'assets/logo/isotipo_marca_agua.png').size
+
 def portada(c):
     marco(c)
+    # marca de agua: isotipo del logo ampliado, muy tenue, recortado por el marco
+    c.saveState()
+    clip = c.beginPath(); clip.roundRect(23, 23, W - 46, H - 46, 7); c.clipPath(clip, stroke=0, fill=0)
+    mw = 400; mh = mw * MH / MW
+    c.drawImage(MARCA_AGUA, W - mw + 95, 92, mw, mh, mask='auto')
+    c.restoreState()
     # logo: protagonista
     lw = 470; lh = lw * LH / LW
     ly = H - 215 - lh
