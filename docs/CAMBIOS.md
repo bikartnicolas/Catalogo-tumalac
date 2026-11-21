@@ -413,3 +413,7 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
   - Faltan: desinfectante bebé X-5, suavizante Borita "B. Campo" (el sitio tiene "Brisa"), detergentes y jabones líquidos Borita (fotos grupales), suavizante bebé/tradicional 3 L.
 - Productos sin foto nueva: 754 → 704.
 - Peso del PDF: había llegado a 108 MB (GitHub no acepta más de 100 MB). Se corrigió en `src/build_catalogo.py`: las fotos nuevas se achican a 1000 px en el lado largo (alcanza para 300 ppp en la tarjeta más grande) y las imágenes se guardan en binario, sin codificación ASCII85. Resultado: 58 MB, sin pérdida visible.
+
+## v2.43 — Fotos Centurión (24) y Lheritier / Pico Dulce / El Pocillo (17)
+- Centurión: productoscenturion.com.ar. El sitio solo publica miniaturas de 221 × 332 px: alcanzan para la tarjeta pero no son de alta. Faltan: esencia de vainilla (100 y 28 cc), caldos, pasas de uva, fécula de maíz y ajo en polvo (el sitio muestra "ajo deshidratado").
+- Lheritier: lheritier.com.ar (fotos de 245 × 470 px con mucho margen). Se cargaron solo las que quedan ≥ 250 px útiles. Quedan para buscar en otra fuente: turrones de 100 g, garrapiñadas, peladillas, maní/almendras/pasas con chocolate 80 g, maní confitado, caramelos duros 150 g, postre de maní 75 g, budín con chips, entre otros.

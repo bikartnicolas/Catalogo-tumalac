@@ -2,15 +2,14 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **704**
+Productos sin foto: **663**
 
 | Marca | Productos sin foto |
 |---|---|
 | CUMANA | 52 |
 | ALICANTE | 46 |
-| LHERITIER | 46 |
 | LA PORTEÑA | 39 |
-| ESPECIES CENTURION | 32 |
+| LHERITIER | 29 |
 | OTROS PRODUCTOS | 27 |
 | OLIVARES DEL CESAR | 20 |
 | GIGANTE | 17 |
@@ -33,6 +32,7 @@ Productos sin foto: **704**
 | TUTTI | 9 |
 | CAMPO AUSTRAL | 8 |
 | DON ALEJANDRO | 8 |
+| ESPECIES CENTURION | 8 |
 | HADIBELL | 8 |
 | MULTIMAX | 8 |
 | SOL PAMPEANO | 8 |
