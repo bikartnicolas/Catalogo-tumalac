@@ -31,7 +31,7 @@ for n, f in [('Inter', 'Regular'), ('Inter-Medium', 'Medium'),
 W, H = A4
 LOGO_VEC = json.loads((ROOT / 'assets/logo/logo_vector.json').read_text())
 
-def dibujar_logo(c, x, y, w, h):
+def dibujar_logo(c, x, y, w, h, alpha=1.0):
     """Logo vectorizado (nítido a cualquier tamaño). (x, y) = esquina inferior izquierda."""
     sx, sy = w / LOGO_VEC['w'], h / LOGO_VEC['h']
     P = lambda px, py: (x + px * sx, y + h - py * sy)
@@ -43,7 +43,8 @@ def dibujar_logo(c, x, y, w, h):
                 if sg[0] == 'L': path.lineTo(*P(sg[1], sg[2])); path.lineTo(*P(sg[3], sg[4]))
                 else: path.curveTo(*P(sg[1], sg[2]), *P(sg[3], sg[4]), *P(sg[5], sg[6]))
             path.close()
-        c.setFillColor(col); c.drawPath(path, stroke=0, fill=1, fillMode=0)
+        c.saveState(); c.setFillAlpha(alpha)
+        c.setFillColor(col); c.drawPath(path, stroke=0, fill=1, fillMode=0); c.restoreState()
 LW, LH = Image.open(ROOT / 'assets/logo/logo_tumalac.png').size
 
 datos = json.loads((ROOT / 'data/productos.json').read_text(encoding='utf-8'))
@@ -280,14 +281,23 @@ def pie(c, n):
 PANEL = white
 LINEA = HexColor('#E2E5E5')
 
-def placeholder(c, x, y, w, h):
-    cx, cy = x + w / 2, y + h / 2
-    c.setStrokeColor(HexColor('#B9BEC0')); c.setLineWidth(1)
-    c.roundRect(cx - 12, cy - 6, 24, 18, 2, stroke=1, fill=0)          # icono de foto
-    c.circle(cx - 4, cy + 4, 2, stroke=1, fill=0)
-    c.line(cx - 12, cy - 2, cx - 5, cy - 0.5); c.line(cx - 5, cy - 0.5, cx + 1, cy + 3); c.line(cx + 1, cy + 3, cx + 12, cy - 4)
-    c.setFillColor(HexColor('#9AA0A3')); c.setFont('Inter-Medium', 6.8)
-    c.drawCentredString(cx, cy - 17, 'IMAGEN NO DISPONIBLE')
+def placeholder(c, x, y, w, h, marca='', k=1.0):
+    """Sin foto: monograma de la marca (inicial en círculo verde azulado suave) + nombre de la marca
+    y logo Tumalac tenue abajo."""
+    cx, cy = x + w / 2, y + h / 2 + 8 * k
+    r = min(w, h) * 0.22
+    inicial = (marca.strip()[:1] or 'T').upper()
+    c.setFillColor(HexColor('#E6F4F2')); c.circle(cx, cy, r, stroke=0, fill=1)
+    c.setStrokeColor(TEAL); c.setLineWidth(1.2); c.circle(cx, cy, r, stroke=1, fill=0)
+    c.setFillColor(TEAL_DARK); c.setFont('Inter-Bold', r * 1.15)
+    c.drawCentredString(cx, cy - r * 0.40, inicial)
+    if marca and marca != SIN_MARCA:
+        nm = marca.upper(); tam = 7.4 * k
+        while pdfmetrics.stringWidth(nm, 'Inter-SemiBold', tam) > w - 16 and tam > 5: tam -= 0.3
+        c.setFillColor(GREY); c.setFont('Inter-SemiBold', tam)
+        c.drawCentredString(cx, cy - r - 11 * k, nm)
+    lw_ = 46 * k; lh_ = lw_ * LH / LW
+    dibujar_logo(c, cx - lw_ / 2, y + 6 * k, lw_, lh_, alpha=0.3)
 
 def tarjeta(c, x, y, p, CARD_W=CARD_W, CARD_H=CARD_H):
     k = CARD_W / globals()['CARD_W']   # 1 = tarjeta estándar; >1 = tarjeta grande (marcas con 1–2 productos)
@@ -305,7 +315,7 @@ def tarjeta(c, x, y, p, CARD_W=CARD_W, CARD_H=CARD_H):
     ip = 7
     bx, bw, by, bh = x + ip, CARD_W - 2 * ip, py_ + ip, ph - 2 * ip
     if es_cortada(p):
-        placeholder(c, x, py_, CARD_W, ph)
+        placeholder(c, x, py_, CARD_W, ph, (p.get('marca') or '').strip(), k)
     else:
         iw, ih = p['img_ancho'], p['img_alto']
         esc = min(bw / iw, bh / ih)

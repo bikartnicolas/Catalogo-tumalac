@@ -321,3 +321,9 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 5. Producto "NUEVO INGRESO": cinta verde azulada "NUEVO" sobre la foto (sin texto de código en el pie).
 - Se corrigió un error: la variable de escala se pisaba con la del parseo del nombre (texto gigante en algunas tarjetas).
 - Capturas: `docs/capturas/tarjetas_v2.27.png`, `docs/capturas/tarjetas_v2.27_nuevo.png`.
+
+## v2.28 — Monograma de marca en lugar de "IMAGEN NO DISPONIBLE"
+- Producto sin foto (o con foto cortada): círculo verde azulado suave con la **inicial de la marca**, nombre de la marca debajo y logo Tumalac tenue abajo.
+- Se quitaron el ícono de foto y el texto "IMAGEN NO DISPONIBLE".
+- Al llegar la foto completa de un producto, el monograma se reemplaza solo (según `bordes_cortados` / `imagen_limpia`).
+- Captura: `docs/capturas/monograma_v2.28.png`.
