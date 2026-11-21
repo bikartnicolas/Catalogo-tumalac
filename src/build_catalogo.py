@@ -29,7 +29,21 @@ for n, f in [('Inter', 'Regular'), ('Inter-Medium', 'Medium'),
     pdfmetrics.registerFont(TTFont(n, str(ROOT / f'assets/fonts/Inter-{f}.ttf')))
 
 W, H = A4
-LOGO = ImageReader(str(ROOT / 'assets/logo/logo_tumalac.png'))
+LOGO_VEC = json.loads((ROOT / 'assets/logo/logo_vector.json').read_text())
+
+def dibujar_logo(c, x, y, w, h):
+    """Logo vectorizado (nítido a cualquier tamaño). (x, y) = esquina inferior izquierda."""
+    sx, sy = w / LOGO_VEC['w'], h / LOGO_VEC['h']
+    P = lambda px, py: (x + px * sx, y + h - py * sy)
+    for nom, col in (('carbon', CARBON), ('teal', TEAL)):
+        path = c.beginPath()
+        for ct in LOGO_VEC['capas'][nom]:
+            path.moveTo(*P(*ct['start']))
+            for sg in ct['segs']:
+                if sg[0] == 'L': path.lineTo(*P(sg[1], sg[2])); path.lineTo(*P(sg[3], sg[4]))
+                else: path.curveTo(*P(sg[1], sg[2]), *P(sg[3], sg[4]), *P(sg[5], sg[6]))
+            path.close()
+        c.setFillColor(col); c.drawPath(path, stroke=0, fill=1, fillMode=0)
 LW, LH = Image.open(ROOT / 'assets/logo/logo_tumalac.png').size
 
 datos = json.loads((ROOT / 'data/productos.json').read_text(encoding='utf-8'))
@@ -147,7 +161,7 @@ def portada(c):
     # logo: protagonista
     lw = 470; lh = lw * LH / LW
     ly = H - 215 - lh
-    c.drawImage(LOGO, (W - lw) / 2, ly, lw, lh, mask='auto')
+    dibujar_logo(c, (W - lw) / 2, ly, lw, lh)
     # título
     y = ly - 62
     c.setFillColor(CARBON); c.setFont('Inter-Bold', 28)
@@ -230,7 +244,7 @@ TOTAL = len(PAGINAS) + 1   # incluye portada
 
 def cabecera(c, seccion):
     lh = 40; lw = lh * LW / LH
-    c.drawImage(LOGO, M - 4, H - M - lh - 2, lw, lh, mask='auto')
+    dibujar_logo(c, M - 4, H - M - lh - 2, lw, lh)
     c.setFillColor(CARBON); c.setFont('Inter-Bold', 13)
     c.drawRightString(W - M, H - M - 14, 'CATÁLOGO COMERCIAL')
     c.setFillColor(GREY); c.setFont('Inter', 8)

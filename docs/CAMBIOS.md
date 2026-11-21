@@ -303,3 +303,10 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - Hojas siguientes de la misma marca: etiqueta verde azulada "CONTINUACIÓN" junto al nombre.
 - Encabezado más bajo (24 pt) y área útil +4 pt: **entran 4 filas por hoja** (antes se estaban armando hojas de 3 filas). Páginas: 191 → 169.
 - Captura: `docs/capturas/etiquetas_marca_v2.24.png`.
+
+## v2.25 — Logo vectorial (nitidez)
+- Consulta de Nico: ¿el logo se ve borroso? Sí, levemente: la fuente es un PNG de 1536×1024 con bordes suaves (no hay archivo mejor en el catálogo original) y el recorte por canal alfa dejaba un halo.
+- Solución: logo **vectorizado** (2 colores: carbón y verde azulado) con `src/vectorizar_logo.py` → `assets/logo/logo_vector.json`. Se dibuja como trazos en el PDF: nítido a cualquier zoom o impresión.
+- Se usa en la portada y en la cabecera de todas las hojas. Los PNG originales quedan como respaldo.
+- Limitación: el vector sale del PNG; si algún borde de la letra tiene una pequeña irregularidad, viene del original. Lo ideal es pedir el logo en vector (.ai/.svg/.pdf) al diseñador y reemplazarlo.
+- Capturas: `docs/capturas/portada_v2.25_logo_vectorial.png`, `docs/capturas/cabecera_v2.25_logo_vectorial.png`.
