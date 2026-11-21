@@ -389,3 +389,9 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - Cargadas: cóctel 820 g, ananá rodajas, champiñones laminados 284 g, tomate perita 400 g, palmito trozos 800 g, morrón 185 g, atún desmenuzado natural, lomito de atún natural, harina de coco 1 kg, harina de almendra s/piel 1 kg, semillas de zapallo 1 kg.
 - No se cargaron: frutos secos y semillas en paquetes chicos (120–250 g): el sitio solo muestra la bolsa de 1 kg y ningún supermercado online los tiene. La mayoría ya muestra la foto del catálogo original. Tampoco: maíz frito 1 kg (el sitio muestra otro sabor), morrón 750 g, champiñón entero 800 g, espárragos 330 g, tomate 2,9 kg, pistachos, frutillas, atún desmenuzado sin especificar.
 - Productos sin foto nueva: 910 → 898. Captura: `docs/capturas/cumana_v2.38.png`.
+
+## v2.39 — Fotos La Virginia (25/27) y Granix (23/23 únicos)
+- La Virginia: tienda oficial www.lavirginia.com.ar (API de la tienda). Fotos en alta (1000–2560 px). Se borró el sello suelto "Sin TACC" en 4 fotos (café en saquitos e instantáneos). Faltan: cappuccino en saquitos (757) y café instantáneo doy pack (429998), sin equivalente en el sitio.
+  - Ojo: el sitio muestra una sola presentación por producto (ej. café molido en paquete de 500 g/1 kg, frasco de 170 g); se usó esa foto también para las presentaciones chicas (125/250 g, 50/100 g).
+- Granix: tiendagranix.com.ar (mapa del sitio). 23 productos, todos con foto de 1024 px salvo bizcochitos sésamo (392 px). Frutigran avena-sésamo-amaranto → se usó "Sésamo, amaranto y girasol" (variedad actual).
+- Productos sin foto nueva: 898 → 844.

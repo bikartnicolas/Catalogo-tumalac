@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **898**
+Productos sin foto: **844**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -12,9 +12,7 @@ Productos sin foto: **898**
 | LA PORTEÑA | 39 |
 | TOSTEX | 39 |
 | ESPECIES CENTURION | 32 |
-| GRANIX | 29 |
 | SAMANTHA | 29 |
-| LA VIRGINIA | 27 |
 | OTROS PRODUCTOS | 27 |
 | VERITAS | 26 |
 | BORA | 25 |
@@ -79,6 +77,7 @@ Productos sin foto: **898**
 | ENCUENTRO | 2 |
 | HUCAL | 2 |
 | I LOVE BICARBONATO | 2 |
+| LA VIRGINIA | 2 |
 | LACTEOS GAUCHITO | 2 |
 | LIMPIALIN | 2 |
 | MAROLIO | 2 |
