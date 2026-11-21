@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **844**
+Productos sin foto: **788**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -10,11 +10,9 @@ Productos sin foto: **844**
 | ALICANTE | 46 |
 | LHERITIER | 46 |
 | LA PORTEÑA | 39 |
-| TOSTEX | 39 |
 | ESPECIES CENTURION | 32 |
 | SAMANTHA | 29 |
 | OTROS PRODUCTOS | 27 |
-| VERITAS | 26 |
 | BORA | 25 |
 | OLIVARES DEL CESAR | 20 |
 | GIGANTE | 19 |
@@ -22,7 +20,6 @@ Productos sin foto: **844**
 | ALCO | 15 |
 | ENTRENUTS | 14 |
 | LA TOSCANA | 13 |
-| MULTIMAX | 13 |
 | VO5 | 13 |
 | FLORIDA | 11 |
 | RAVANA | 11 |
@@ -31,6 +28,7 @@ Productos sin foto: **844**
 | DELUXE | 10 |
 | DON MARCOS | 10 |
 | EL SOL DE BELLA VISTA | 10 |
+| TOSTEX | 10 |
 | CHACABUCO | 9 |
 | INYSA | 9 |
 | LIVIAN | 9 |
@@ -39,6 +37,7 @@ Productos sin foto: **844**
 | CAMPO AUSTRAL | 8 |
 | DON ALEJANDRO | 8 |
 | HADIBELL | 8 |
+| MULTIMAX | 8 |
 | SOL PAMPEANO | 8 |
 | CAYFAR | 7 |
 | DULXELITOS | 7 |
@@ -60,6 +59,7 @@ Productos sin foto: **844**
 | HAS | 4 |
 | INALPA | 4 |
 | MAFALDA | 4 |
+| VERITAS | 4 |
 | CANALE | 3 |
 | DOÑA PUPA | 3 |
 | MASTER CROCK | 3 |

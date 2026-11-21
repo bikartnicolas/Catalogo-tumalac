@@ -395,3 +395,9 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
   - Ojo: el sitio muestra una sola presentación por producto (ej. café molido en paquete de 500 g/1 kg, frasco de 170 g); se usó esa foto también para las presentaciones chicas (125/250 g, 50/100 g).
 - Granix: tiendagranix.com.ar (mapa del sitio). 23 productos, todos con foto de 1024 px salvo bizcochitos sésamo (392 px). Frutigran avena-sésamo-amaranto → se usó "Sésamo, amaranto y girasol" (variedad actual).
 - Productos sin foto nueva: 898 → 844.
+
+## v2.40 — Fotos Tostex (28), Multimax (5) y Veritas (22)
+- Tostex: tostex.com.ar (páginas Cintitas y Dulces, packshots 3D). Faltan 10: chips choc 120 g (la foto del sitio mide 160 px), banana y DDL, coco y chips, chips colores 120 g, polvorones, merengues, cintitas anchas (sin sabor), galletas dulces c/avena, cookies chewy chips (solo está la de colores), galletita avena y semillas.
+- Multimax: multimax.com.ar (fotos chicas, varios sobres por imagen; se recortó cada sobre). Cargadas: baño, vidrios, cocina/desengrasante, jabón líquido para diluir y con bicarbonato. Faltan: lavandina granulada y los 7 aromas de limpiador concentrado 150 ml (el sitio solo muestra lavanda, junto a otro envase).
+- Veritas: isaenz.com.ar/veritas (Wix, fotos en alta). Faltan: jabón bebé sin perfume unitario, jabones Farmaco (Sarnol, aloe) y labial.
+- Productos sin foto nueva: 844 → 788.
