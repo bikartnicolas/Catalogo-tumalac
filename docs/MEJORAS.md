@@ -1,7 +1,8 @@
 # Mejoras pendientes / ideas
 
 ## Alta prioridad
-- [ ] **DECISIÓN PENDIENTE — fotos cortadas (requisito: ninguna imagen cortada).** Opciones: (a) el cliente/proveedores aportan fotos completas y se reemplazan; (b) las fotos cortadas se reemplazan por una tarjeta neutra "Imagen no disponible" hasta tener foto nueva; (c) se mantienen tal cual. Ver `IMAGENES_A_REVISAR.md`.
+- [ ] **Curar la lista de fotos cortadas** (archivo `data/fotos_cortadas.json` con códigos, revisado a ojo) para eliminar falsos positivos/negativos del detector automático. Decisión del cliente: placeholder hasta tener foto completa (ya implementado, ver `CAMBIOS.md` v2.2).
+- [x] (RESUELTO v2.2) ~~DECISIÓN PENDIENTE — fotos cortadas (requisito: ninguna imagen cortada).** Opciones: (a) el cliente/proveedores aportan fotos completas y se reemplazan; (b) las fotos cortadas se reemplazan por una tarjeta neutra "Imagen no disponible" hasta tener foto nueva; (c) se mantienen tal cual. Ver `IMAGENES_A_REVISAR.md`.
 - [ ] **Reemplazar fotos cortadas de origen** (ver [`IMAGENES_A_REVISAR.md`](IMAGENES_A_REVISAR.md)). Es la mejora visual que más falta: el recorte ya viene en la foto original y no se puede revertir por software.
 - [ ] **Secciones por producto.** El original solo guarda el rubro por página (ej. "LACTEOS / FIAMBRES Y EMBUTIDOS"), por lo que hay productos bajo un rubro equivocado (ej. pág. 6: pastas El Sol bajo "LACTEOS"). Agregar campo `rubro` a cada producto en `data/productos.json` y paginar por rubro.
 - [ ] **Corregir nombres truncados** del original (ej. cód. 428963 "PASTA DE MANI C/SAL MARINA (12U X").

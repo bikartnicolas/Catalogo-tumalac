@@ -5,7 +5,7 @@ Diseño: fondo blanco · tarjetas con borde negro · marco de página con los
 colores del logo (verde azulado #52BAAF + carbón #313133) · tipografía Inter.
 Uso: python3 src/build_catalogo.py  ->  output/Catalogo_TUMALAC_v2.pdf
 """
-import json
+import json, sys
 from itertools import groupby
 from pathlib import Path
 from PIL import Image
@@ -35,6 +35,16 @@ LW, LH = Image.open(ROOT / 'assets/logo/logo_tumalac.png').size
 datos = json.loads((ROOT / 'data/productos.json').read_text(encoding='utf-8'))
 paginas = [(k, list(g)) for k, g in groupby(datos, key=lambda p: p['pagina_original'])]
 TOTAL = paginas[-1][0]
+
+# Fotos cortadas de origen: se reemplazan por un placeholder hasta tener foto completa.
+# Grupo A = cortadas a los costados (certeza alta). Grupo B = borde inferior/superior.
+# Por defecto solo A; con --incluir-b también B (ver docs/IMAGENES_A_REVISAR.md).
+INCLUIR_B = '--incluir-b' in sys.argv
+
+def es_cortada(p):
+    b = set(p.get('bordes_cortados', []))
+    if b & {'derecha', 'izquierda'}: return True
+    return INCLUIR_B and bool(b)
 
 # ── Marco de página ─────────────────────────────────────────────────────
 def marco(c):
@@ -135,6 +145,15 @@ def pie(c, n):
     c.setFillColor(CARBON); c.setFont('Inter-SemiBold', 8)
     c.drawRightString(W - M, 34, f'{n} / {TOTAL}')
 
+def placeholder(c, x, y, w, h):
+    c.setFillColor(HexColor('#F3F5F5')); c.setStrokeColor(HexColor('#D9DCDD')); c.setLineWidth(0.6)
+    c.roundRect(x + 6, y + 4, w - 12, h - 8, 5, stroke=1, fill=1)
+    cx, cy = x + w / 2, y + h / 2
+    c.setFillColor(TEAL); c.roundRect(cx - 14, cy + 4, 28, 3, 1.5, stroke=0, fill=1)
+    c.setFillColor(GREY); c.setFont('Inter-SemiBold', 7.5)
+    c.drawCentredString(cx, cy - 10, 'IMAGEN')
+    c.drawCentredString(cx, cy - 20, 'NO DISPONIBLE')
+
 def tarjeta(c, x, y, p):
     # y = base de la tarjeta
     c.setFillColor(white); c.setStrokeColor(black); c.setLineWidth(0.9)
@@ -144,10 +163,13 @@ def tarjeta(c, x, y, p):
     img_h = CARD_H * 0.60
     bx, bw = x + pad, CARD_W - 2 * pad
     by = y + CARD_H - pad - img_h
-    iw, ih = p['img_ancho'], p['img_alto']
-    esc = min(bw / iw, img_h / ih)
-    dw, dh = iw * esc, ih * esc
-    c.drawImage(str(ROOT / p['imagen_limpia']), bx + (bw - dw) / 2, by + (img_h - dh) / 2, dw, dh)
+    if es_cortada(p):
+        placeholder(c, bx, by, bw, img_h)
+    else:
+      iw, ih = p['img_ancho'], p['img_alto']
+      esc = min(bw / iw, img_h / ih)
+      dw, dh = iw * esc, ih * esc
+      c.drawImage(str(ROOT / p['imagen_limpia']), bx + (bw - dw) / 2, by + (img_h - dh) / 2, dw, dh)
     # separador fino
     c.setStrokeColor(HexColor('#D9DCDD')); c.setLineWidth(0.5)
     c.line(x + pad, by - 5, x + CARD_W - pad, by - 5)

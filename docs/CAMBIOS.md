@@ -2,6 +2,20 @@
 
 > **Regla del proyecto:** todo cambio (diseño, datos, imágenes, scripts) se anota acá y en el `.md` que corresponda (`DISENO.md`, `MARCA_Y_LOGO.md`, `MEJORAS.md`, `IMAGENES_A_REVISAR.md`).
 
+## v2.2 — Noviembre 2026 (placeholder para fotos cortadas)
+
+**Decisión del cliente:** reemplazar por un placeholder las fotos cortadas hasta tener una foto completa.
+
+**Hecho**
+- `src/build_catalogo.py`: las fotos marcadas como cortadas se dibujan como tarjeta neutra "IMAGEN NO DISPONIBLE" (gris claro + acento verde azulado); nombre y código se mantienen.
+- Por defecto se aplica al **grupo A** (cortadas a los costados: 267 productos). Con `python3 src/build_catalogo.py --incluir-b` se extiende al grupo B (borde inferior/superior, hasta 835 en total).
+- PDF regenerado (≈ 11,8 MB).
+
+**Limitaciones conocidas (honestas)**
+- La detección es automática y **no es perfecta**: hay falsos positivos (ej. quesos redondos completos como Pategrás quedaron con placeholder) y falsos negativos (potes cortados por abajo, ej. untables Manfrey, siguen mostrando la foto).
+- Se aplicó solo el grupo A porque el grupo B (568 + 181 con borde inferior) incluye muchos productos completos con encuadre ajustado; aplicarlo dejaría ~83 % del catálogo sin foto.
+- Para garantizar "ninguna imagen cortada" hace falta una revisión manual (lista curada de códigos) o fotos nuevas. Ver `MEJORAS.md`.
+
 ## v2.1 — Noviembre 2026 (ronda de feedback)
 
 **Feedback recibido del cliente**

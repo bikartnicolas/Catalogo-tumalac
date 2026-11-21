@@ -26,3 +26,6 @@
 
 ## Tipografía
 - **Inter** (SIL OFL). Pesos usados: Regular, Medium, SemiBold, Bold. Archivos TTF en `assets/fonts/`.
+
+## Placeholder de imagen
+- Se usa cuando la foto viene cortada de origen: caja gris `#F3F5F5` con borde `#D9DCDD`, acento verde azulado y el texto "IMAGEN / NO DISPONIBLE" (Inter SemiBold 7,5, gris). Mantiene nombre y código.
