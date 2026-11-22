@@ -450,3 +450,12 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - Felpita: felpita.com.ar (Maxirollo 200, servilletas x70). Papel higiénico 4 x 30 m queda pendiente: la web tiene doble y simple hoja.
 - Supermercados (Carrefour, Jumbo, Más Online): La Merced (5, diseño nuevo), Genser (3), Doña Pupa (3), Natura mayonesa (2), Bonavita (3), Tutti chocolatada (1), Biba (3, se recortó el cartel lateral).
 - Pendientes sin fuente: Inysa, Sol Pampeano (pastas cortas), Tutti Sports y jugo chicle, Cayfar, ATB, Frutafiel (las fotos de supermercado son de diseño viejo), Bonavita mostachol (solo aparece el rayado).
+
+## v2.49 — Lheritier / Pico Dulce (8), El Pocillo (1), ATB (1)
+- Lheritier / Pico Dulce (Jumbo, Carrefour y Más Online, con el diseño actual): caramelos duros de menta, miel y limón y cherry-mentol de 150 g; postre de maní de 75 g; Pico Dulce masticable, duro tradicional y Tubicolor de 150 g; chupetín Bola Loca de 160 g (la foto es frutilla y sandía; revisar si "FRUT" es eso).
+- El Pocillo: malta en pote de 170 g (Jumbo).
+- ATB: turrón de maní de 25 g (obleas-atb.com.ar). Las obleas de 92 g no se cargaron: en la web salen todos los sabores en una sola foto. Cubanitos: no figuran.
+- Cumaná: la web solo muestra las bolsas de 1 kg y ningún supermercado online vende los paquetes chicos, así que siguen pendientes.
+- La Porteña: la web solo tiene fotos chicas (ver v2.37), así que siguen pendientes.
+- Lheritier: siguen pendientes los artículos de 80 y 100 g (turrones, garrapiñadas, peladillas, maní con chocolate, confitado). Las fotos que había en Jumbo ya no están disponibles.
+- Productos sin foto: 471 → 461.

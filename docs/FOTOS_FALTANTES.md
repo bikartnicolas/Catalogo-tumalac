@@ -2,14 +2,14 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **471**
+Productos sin foto: **461**
 
 | Marca | Productos sin foto |
 |---|---|
 | CUMANA | 52 |
 | LA PORTEÑA | 39 |
-| LHERITIER | 29 |
 | OTROS PRODUCTOS | 27 |
+| LHERITIER | 20 |
 | OLIVARES DEL CESAR | 19 |
 | GIGANTE | 17 |
 | BORA | 10 |
@@ -22,7 +22,7 @@ Productos sin foto: **471**
 | MULTIMAX | 8 |
 | SOL PAMPEANO | 8 |
 | CAYFAR | 7 |
-| ATB | 6 |
+| ATB | 5 |
 | CELUSAL | 5 |
 | EL POCILLO | 5 |
 | ELEGANTE | 5 |
