@@ -639,3 +639,8 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - Confituras 80 g: maní c/chocolate, maní confitado, garrapiñada de maní (2 códigos), garrapiñada de almendras, almendras c/chocolate, peladillas; pasa de uva usa la bolsa "Pasas de uva con chocolate".
 - Turrones: maní c/miel 100 g (foto de 120 g) y 250 g, coco, maní c/chocolate, maní c/frutas, almendras. Budín con chips: budín con pepitas de chocolate.
 - Caramelo masticable 300 g: Pico Dulce masticable. Caramelos duro flor 150 g: Pico Dulce Flow 150 g. Mini paletas Play Pop (sin el cartel "Nuevo"). Salsa Pico Dulce: salsa de chocolate 200 g.
+
+## v2.99 — Gigante completa (10 fotos)
+- Fuente: catálogo PDF de Guma (joseguma.com, NUEVO-CATALAGO-1.pdf). Imágenes extraídas con su transparencia, sobre blanco.
+- Suavizantes doypack 900: Notas de Suavidad (428036) y Capullos Violetas (428037). Lavavajilla glicerina 750 (428031).
+- Ultra 445 ml: frutilla, pomelo, kiwi. Ultra 273 ml (frutilla, limón, pomelo, kiwi): misma botella, al 80 % para que se vea más chica que la de 445.
