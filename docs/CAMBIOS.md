@@ -507,3 +507,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v2.61
 - Canale (3): puré de tomate 520 g (430014), peras en trozos 340 g (430017) y duraznos en trozos 340 g (430016), fotos provistas por Nico. La de duraznos es chica (250 px).
+
+## v2.62
+- ATB: turrón de maní 25 g (429835) reemplazado por la foto que pasó Nico.
