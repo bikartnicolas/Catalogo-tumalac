@@ -659,3 +659,8 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v3.03 — El Sol de Bella Vista completa
 - elsoldebellavista.com: ñoquis 500 g (bolsa de ñoquis de papa, al 80 % para diferenciarlo del de 1 kg) y ravioles pollo y verdeo 1 kg. Las otras 8 ya tenían la foto oficial.
+
+## v3.04 — Tostex completa
+- tostex.com.ar: banana & chips 240 g (banana y ddl), coco & chips 240 g.
+- Chips c/chocolate y chips de colores 120 g: misma foto que la de 270 g, al 80 %.
+- Similares (no están en la web): galletita avena y semillas → Tostex avena y miel 270 g; polvorones → Smams polvorones vainilla; merengues → La Amistad mini merengues.
