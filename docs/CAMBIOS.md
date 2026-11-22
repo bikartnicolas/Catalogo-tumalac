@@ -495,3 +495,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v2.57
 - Alcázar: el vinagre de 500 ml (426151) se veía más grande que el de 1 L. Nuevo `data/escala_fotos.json` (código → factor) que achica la foto y la apoya en la misma base; 426151 al 78 %.
+
+## v2.58
+- Colosal: reemplazadas sal fina 500 g (426087) y sal gruesa 1000 g (426088) por las fotos del paquete que pasó Nico (las que se trabajan).
