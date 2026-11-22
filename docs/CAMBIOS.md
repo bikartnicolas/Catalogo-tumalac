@@ -633,3 +633,9 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - Parecidos de la web: budinera nº 22, tostador enlozado con difusor, jarro enlozado nº 10 (jarrón aluminio), escoba plástica (escoba eco), cepillo lava autos (hidrolavacoches), bolsa residuos 60x90 (bolsa roja), cesto a pedal 22 L (recipiente residuo), cabo forrado (cabo metálico).
 - 12 genéricas de supermercados online: rejillas americana/cocina/pabilo, franela, repasador toalla, pizzera, vertedor doble y 750 cc, pisapapas, mamaderas (2), hermético rectangular. Vaso sorbito: misma foto del vaso sorbito chico.
 - La manguera cristal mantiene la foto del catálogo original.
+
+## v2.98 — Lheritier completa (19 fotos)
+- Fuente: catálogos PDF de lheritier.com.ar (527 general y 528 Fiestas). Productos recortados de la página y fondo de rayas quitado (rembg).
+- Confituras 80 g: maní c/chocolate, maní confitado, garrapiñada de maní (2 códigos), garrapiñada de almendras, almendras c/chocolate, peladillas; pasa de uva usa la bolsa "Pasas de uva con chocolate".
+- Turrones: maní c/miel 100 g (foto de 120 g) y 250 g, coco, maní c/chocolate, maní c/frutas, almendras. Budín con chips: budín con pepitas de chocolate.
+- Caramelo masticable 300 g: Pico Dulce masticable. Caramelos duro flor 150 g: Pico Dulce Flow 150 g. Mini paletas Play Pop (sin el cartel "Nuevo"). Salsa Pico Dulce: salsa de chocolate 200 g.

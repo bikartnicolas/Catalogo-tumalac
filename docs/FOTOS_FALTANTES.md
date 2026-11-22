@@ -2,11 +2,10 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **213**
+Productos sin foto: **194**
 
 | Marca | Productos sin foto |
 |---|---|
-| LHERITIER | 19 |
 | OTROS PRODUCTOS | 19 |
 | GIGANTE | 10 |
 | DON ALEJANDRO | 8 |
