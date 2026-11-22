@@ -589,3 +589,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v2.87
 - Celusal: sal fina light estuche 500 g (428990) y sal gruesa estuche 1 kg (429081), fotos provistas por Nico.
+
+## v2.88
+- Genser sal fina salero sport 300 g (429083), foto provista por Nico.
