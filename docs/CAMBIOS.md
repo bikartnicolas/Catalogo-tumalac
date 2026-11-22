@@ -568,3 +568,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v2.80
 - Borita suavizante aroma a bebé 900 cm³ (428210): reemplazada la foto vieja (doypack + bidón 4 L, diseño anterior) por el doypack actual que pasó Nico.
+
+## v2.81
+- Quitado del catálogo: fiambre cocido de cerdo para emparedados Campo Austral (429075), a pedido de Nico. Nuevo `data/productos_excluidos.json` (lista de códigos a ocultar).

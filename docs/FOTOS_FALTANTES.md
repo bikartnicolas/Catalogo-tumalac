@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **339**
+Productos sin foto: **338**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -30,13 +30,13 @@ Productos sin foto: **339**
 | EL POCILLO | 4 |
 | GUADIX | 4 |
 | HAS | 4 |
-| CAMPO AUSTRAL | 3 |
 | CELUSAL | 3 |
 | ELEGANTE | 3 |
 | ENTRENUTS | 3 |
 | FELPITA | 3 |
 | MASTER CROCK | 3 |
 | TUTTI | 3 |
+| CAMPO AUSTRAL | 2 |
 | CHACABUCO | 2 |
 | CHASQUE | 2 |
 | CONDOR | 2 |

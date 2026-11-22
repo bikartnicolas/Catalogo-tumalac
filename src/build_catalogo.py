@@ -52,6 +52,11 @@ def dibujar_logo(c, x, y, w, h, alpha=1.0):
 LW, LH = Image.open(ROOT / 'assets/logo/logo_tumalac.png').size
 
 datos = json.loads((ROOT / 'data/productos.json').read_text(encoding='utf-8'))
+# Productos quitados del catálogo a pedido (data/productos_excluidos.json: lista de códigos)
+_px = ROOT / 'data/productos_excluidos.json'
+if _px.exists():
+    _exc = {str(c).strip() for c in json.loads(_px.read_text(encoding='utf-8'))}
+    datos = [p for p in datos if p['codigo'].strip() not in _exc]
 descripcion.MARCAS = {(p.get('marca') or '').strip().upper() for p in datos if p.get('marca')}
 
 # Fotos cortadas de origen: se reemplazan por un placeholder hasta tener foto completa.
