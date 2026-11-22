@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **434**
+Productos sin foto: **433**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -42,7 +42,6 @@ Productos sin foto: **434**
 | FRUTAFIEL | 3 |
 | MASTER CROCK | 3 |
 | NEOSOL | 3 |
-| ALICANTE | 2 |
 | BONAVITA | 2 |
 | CHACABUCO | 2 |
 | CHASQUE | 2 |
@@ -74,6 +73,7 @@ Productos sin foto: **434**
 | VARIOS | 2 |
 | VERITAS | 2 |
 | ALCAZAR | 1 |
+| ALICANTE | 1 |
 | BIOHAS | 1 |
 | CARA DE PERRO | 1 |
 | CREMAC | 1 |
