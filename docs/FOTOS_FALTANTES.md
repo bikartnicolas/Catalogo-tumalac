@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **336**
+Productos sin foto: **335**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -55,7 +55,6 @@ Productos sin foto: **336**
 | VARIOS | 2 |
 | ALCAZAR | 1 |
 | BIOHAS | 1 |
-| CARA DE PERRO | 1 |
 | DESTICLOR | 1 |
 | DOS SANTOS PEREIRA | 1 |
 | DOÑA ANA | 1 |

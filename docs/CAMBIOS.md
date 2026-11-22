@@ -574,3 +574,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v2.82
 - Campo Austral: mortadela bocha (429155) y panceta salada cocida y ahumada entera (429074), fotos provistas por Nico.
+
+## v2.83
+- Cara de Perro Malbec (429212): foto de la botella Cabernet Sauvignon provista por Nico (misma línea; Nico pidió usarla igual). Fondo gris con pedestal.
