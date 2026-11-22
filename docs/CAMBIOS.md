@@ -583,3 +583,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v2.85
 - Quitada la mermelada de damasco Cayfar (1117), a pedido de Nico.
+
+## v2.86
+- Cayfar tomate triturado lata 8 kg (40), foto provista por Nico. Cayfar queda completo.
