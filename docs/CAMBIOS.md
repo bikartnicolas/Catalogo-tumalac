@@ -484,3 +484,7 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 ## v2.54
 - Chacabuco (2): harina semolín 1 kg (429441) y premezcla pan de queso 300 g (429443), de alimentoschacabuco.com. Imágenes chicas (~300 px de alto).
 - Don Alejandro: la web (micatalogodigital) solo tiene flyers con escenas de comida, sin fotos limpias de producto; no se cargó nada.
+
+## v2.55
+- Colosal (1): sal fina doypack 500 g (426087), de colosal.com.ar. La sal gruesa 1 kg no está en la web (solo doypack 500 g y salero).
+- Marca ALA excluida del catálogo (agregada a `data/marcas_excluidas.json`), a pedido de Nico. 168 páginas.
