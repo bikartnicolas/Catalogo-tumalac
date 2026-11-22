@@ -82,6 +82,23 @@
   "desc_excel": "QUESO TYBO SOBRERO"
  },
  {
+  "orden": 5.1,
+  "pagina_original": 2,
+  "seccion_pagina": "LACTEOS",
+  "codigo": "428203",
+  "nombre": "MOZZARELLA CILINDRO CREMAC",
+  "imagen": "assets/products/p02_0005.jpg",
+  "imagen_limpia": "assets/products_clean/p02_0005.jpg",
+  "img_ancho": 238,
+  "img_alto": 132,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "derecha"
+  ],
+  "marca": "SOBRERO",
+  "desc_excel": "MOZZARELLA CILINDRO CREMAC"
+ },
+ {
   "orden": 6,
   "pagina_original": 2,
   "seccion_pagina": "LACTEOS",

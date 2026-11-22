@@ -607,3 +607,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v2.92
 - Cremac y Sobrero unificadas en una sola hoja "SOBRERO Y CAGNOLO" (3 productos). Nuevo `data/marcas_unificadas.json` (marca -> hoja). 165 páginas.
+
+## v2.93
+- Sobrero y Cagnolo: fotos de Nico para queso cremoso Cremac (142) y tybo (945); agregada la mozzarella cilindro Cremac (428203, tomada de la plantilla de precios) con su foto. Hoja con 4 productos, todos con foto.
