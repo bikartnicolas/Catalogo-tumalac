@@ -544,3 +544,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - Segunda vuelta: Coto Digital (5 fotos) y búsqueda con abreviaturas expandidas en los supermercados (3 fotos): Smudis naranja-frutilla 1 L, Genser sal finas hierbas 250 g, Leberwurst Campo Austral 200 g, Mañanita 500 g, danbo El Prado, atún Cumaná desmenuzado 170 g, Elegante higiénico hoja simple x4, I Love percarbonato 40 g.
 - Control de bordes (regla de oro): se quitaron 7 fotos que venían cortadas de origen (aceite Cocinero 250/500, Celusal light, Genser 90 g, rollo Elegante x3, pasta de maní Protein, Elegante Confort). Faltan 345.
 - Fuentes agotadas para el resto: webs oficiales sin catálogo (Sol Pampeano, Centurión, Has, Upper Crock, Cayfar, Samos, Puric Air, Guadix, Chocolart no responden o son otra empresa); Google/Bing Imágenes bloqueados desde el servidor.
+
+## v2.73
+- Acapulco ananá en trozos (429028): la foto tenía fondo transparente y salía negro; ahora fondo blanco. Revisadas todas las fotos nuevas: era la única.

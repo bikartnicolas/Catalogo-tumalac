@@ -26,5 +26,5 @@ El remuestreo a 300 ppp con enfoque suave evita el pixelado pero no recupera det
 - MASTER CROCK: 173 ppi (1 fotos)
 - PROBO: 218 ppi (1 fotos)
 - ESPECIES CENTURION: 225 ppi (26 fotos)
-- ACAPULCO: 240 ppi (2 fotos)
 - DON MARCOS: 269 ppi (10 fotos)
+- FLORIDA: 288 ppi (8 fotos)
