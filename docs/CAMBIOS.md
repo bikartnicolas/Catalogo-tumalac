@@ -562,3 +562,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v2.78
 - Borita jabón líquido para diluir 500 ml (428247), foto provista por Nico.
+
+## v2.79
+- Borita jabón líquido hipoalergénico 800 cc (429076), foto provista por Nico (chica, ~225 px).

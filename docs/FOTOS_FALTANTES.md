@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **340**
+Productos sin foto: **339**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -16,9 +16,9 @@ Productos sin foto: **340**
 | ESPECIES CENTURION | 8 |
 | SAMANTHA | 8 |
 | SOL PAMPEANO | 8 |
-| BORA | 7 |
 | CAYFAR | 7 |
 | TOSTEX | 7 |
+| BORA | 6 |
 | INYSA | 6 |
 | FLORIDA | 5 |
 | PURIC AIR | 5 |
