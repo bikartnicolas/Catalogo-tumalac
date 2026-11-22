@@ -480,3 +480,7 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v2.53
 - Frutafiel (2): agua mineral 5 L (429303) y gaseosa sabor lima limón 3 L (429299), de frutafiel.com.
+
+## v2.54
+- Chacabuco (2): harina semolín 1 kg (429441) y premezcla pan de queso 300 g (429443), de alimentoschacabuco.com. Imágenes chicas (~300 px de alto).
+- Don Alejandro: la web (micatalogodigital) solo tiene flyers con escenas de comida, sin fotos limpias de producto; no se cargó nada.

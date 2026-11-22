@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **448**
+Productos sin foto: **446**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -31,7 +31,6 @@ Productos sin foto: **448**
 | PURIC AIR | 5 |
 | SAMOS | 5 |
 | UPPER CROCK | 5 |
-| CHACABUCO | 4 |
 | CHOCOLART | 4 |
 | DULXELITOS | 4 |
 | ENTRENUTS | 4 |
@@ -48,6 +47,7 @@ Productos sin foto: **448**
 | ACAPULCO | 2 |
 | ALCAZAR | 2 |
 | BONAVITA | 2 |
+| CHACABUCO | 2 |
 | CHASQUE | 2 |
 | CIF | 2 |
 | COLOSAL | 2 |
