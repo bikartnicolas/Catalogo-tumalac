@@ -488,3 +488,7 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 ## v2.55
 - Colosal (1): sal fina doypack 500 g (426087), de colosal.com.ar. La sal gruesa 1 kg no está en la web (solo doypack 500 g y salero).
 - Marca ALA excluida del catálogo (agregada a `data/marcas_excluidas.json`), a pedido de Nico. 168 páginas.
+
+## v2.56
+- Colosal: sal gruesa (426088) con el doypack de 500 g (Nico confirmó que trabajan los paquetes; el catálogo dice 1 kg).
+- Acapulco (1): palmitos en trozos 800 g (429026), de distribuidoraalpes.com.ar; tiene marca de agua tenue "Alpes" sobre la lata. El ananá en trozos 850 g no está en esa web.
