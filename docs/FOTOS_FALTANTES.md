@@ -2,13 +2,12 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **168**
+Productos sin foto: **160**
 
 | Marca | Productos sin foto |
 |---|---|
 | OTROS PRODUCTOS | 19 |
 | DON ALEJANDRO | 8 |
-| SAMANTHA | 8 |
 | TOSTEX | 7 |
 | BORA | 6 |
 | INYSA | 6 |

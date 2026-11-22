@@ -652,3 +652,7 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 ## v3.01 — Sol Pampeano completa
 - Fotos de Nico: mostachol (liso y rayado), celentano, foratti, moño, dedales.
 - Codo y codito: se usa la foto del celentano (mismo tipo de fideo, sin foto propia).
+
+## v3.02 — Samantha completa
+- Web oficial samantha.com.ar: esponja dorada 15 g y 30 g, secador todogoma 40 (secador 40 inyectado), cepillo para ropa (Cepy Jean).
+- Similares de La Porteña (Samantha no los publica): fuentón 16 L, palangana 9 L, maceta teja 30 cm (nº 31). Tabla de picar grande: tabla Star 37x26 (supermercado).
