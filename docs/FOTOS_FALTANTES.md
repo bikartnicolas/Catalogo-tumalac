@@ -2,13 +2,12 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **270**
+Productos sin foto: **253**
 
 | Marca | Productos sin foto |
 |---|---|
 | LA PORTEÑA | 39 |
 | LHERITIER | 19 |
-| OLIVARES DEL CESAR | 19 |
 | OTROS PRODUCTOS | 19 |
 | GIGANTE | 10 |
 | DON ALEJANDRO | 8 |
@@ -41,6 +40,7 @@ Productos sin foto: **270**
 | LACTEOS GAUCHITO | 2 |
 | MAFALDA | 2 |
 | NEOSOL | 2 |
+| OLIVARES DEL CESAR | 2 |
 | PERSEGUIDO | 2 |
 | PLAYADITO | 2 |
 | SULLEG | 2 |

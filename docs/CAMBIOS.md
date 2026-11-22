@@ -617,3 +617,10 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - Rótulo editado sobre el doypack de 120 g (mix c/pasas): nueces mariposa, nueces extra light, pistachos (4), avellanas, goji, mix frutos secos 120/250 g y mix c/pasas 250 g.
 - Rótulo editado en bolsa 1 kg: maíz frito clásico/queso/barbacoa, harina de almendra con piel. Avena: "TRADICIONAL" → "INSTANTÁNEA".
 - Cumaná: 0 faltantes.
+
+## v2.95 — Olivares del César con fotos oficiales (18/20)
+- Fuente: www.olivaresdelcesar.com.ar (fotos de artículos). Se quitó el fondo gris (normalización por fondo estimado) y se recortó cada envase sin cortar.
+- Frasco verdes: verde 00 1/2/5 kg. Frasco descarozadas: 1/2/5 kg. Frasco rellenas: c/morrón 2 kg y 2,8 kg. Balde negras: negra 00 1/2 kg y en aceite.
+- Rodajas: bidón recortado de la foto grupal. Pepinillos: grupo sin el balde de atrás. Cebollitas, pickles, ajíes y anchoas: foto grupal oficial.
+- Morrones 800 g: se reemplazó por la misma foto sin fondo gris.
+- Sin foto: sachets 80 g y 100 g (la web no los tiene).
