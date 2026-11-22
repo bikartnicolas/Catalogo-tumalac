@@ -44,7 +44,7 @@ Productos sin foto: **316**
 | NEOSOL | 2 |
 | PERSEGUIDO | 2 |
 | PLAYADITO | 2 |
-| SOBRERO | 2 |
+| SOBRERO Y CAGNOLO | 2 |
 | SULLEG | 2 |
 | VARIOS | 2 |
 | ALCAZAR | 1 |

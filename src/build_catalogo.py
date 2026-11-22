@@ -58,6 +58,13 @@ if _px.exists():
     _exc = {str(c).strip() for c in json.loads(_px.read_text(encoding='utf-8'))}
     datos = [p for p in datos if p['codigo'].strip() not in _exc]
 descripcion.MARCAS = {(p.get('marca') or '').strip().upper() for p in datos if p.get('marca')}
+# Marcas unificadas en una misma hoja (data/marcas_unificadas.json: marca -> nombre de la hoja)
+_mu = ROOT / 'data/marcas_unificadas.json'
+if _mu.exists():
+    _map = {k.upper(): v for k, v in json.loads(_mu.read_text(encoding='utf-8')).items()}
+    for p in datos:
+        m_ = (p.get('marca') or '').strip().upper()
+        if m_ in _map: p['marca'] = _map[m_]
 
 # Fotos cortadas de origen: se reemplazan por un placeholder hasta tener foto completa.
 # Grupo A = cortadas a los costados (certeza alta). Grupo B = borde inferior/superior.

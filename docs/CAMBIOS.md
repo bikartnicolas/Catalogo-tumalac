@@ -604,3 +604,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 ## v2.91
 - Condor cepillo dental Classic Flex x3 (430158), foto provista por Nico (recortado el logo suelto y fondo gris pasado a blanco). Falta el Plus x3 (430159).
 - Condor cepillo dental Plus x3 (430159), foto provista por Nico. Condor completo.
+
+## v2.92
+- Cremac y Sobrero unificadas en una sola hoja "SOBRERO Y CAGNOLO" (3 productos). Nuevo `data/marcas_unificadas.json` (marca -> hoja). 165 páginas.
