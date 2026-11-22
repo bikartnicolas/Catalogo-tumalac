@@ -513,3 +513,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v2.63
 - Aldente: agregados al catálogo fideo tirabuzón (428058) y mostachol (428059), 15U x 500 g, tomados de `plantillaPreciosCompleta.xlsx`, con las fotos que pasó Nico. La hoja Aldente queda con 3 productos.
+
+## v2.64
+- Marcas con 1 solo producto: la tarjeta (grande) va alineada a la izquierda en vez de centrada, para dejar lugar a productos nuevos. Las de 2 productos siguen centradas.

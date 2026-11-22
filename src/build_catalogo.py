@@ -535,7 +535,7 @@ def main():
             esc = 1.4 if CUENTA.get(m_, 99) <= 2 else 1.0           # marcas con 1–2 productos: tarjetas grandes
             cw, chh = CARD_W * esc, CARD_H * esc
             for _, _, ch in fila:
-                x0 = (W - (len(ch) * cw + (len(ch) - 1) * GAP)) / 2 if esc > 1 else M
+                x0 = (W - (len(ch) * cw + (len(ch) - 1) * GAP)) / 2 if esc > 1 and CUENTA.get(m_, 99) > 1 else M   # 1 producto: a la izquierda, deja lugar para sumar
                 for col, p in enumerate(ch):
                     tarjeta(c, x0 + col * (cw + GAP), y - chh, p, cw, chh)
             y -= chh - CARD_H
