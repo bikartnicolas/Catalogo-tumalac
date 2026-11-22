@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **436**
+Productos sin foto: **435**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -73,7 +73,6 @@ Productos sin foto: **436**
 | TUY | 2 |
 | VARIOS | 2 |
 | VERITAS | 2 |
-| ACAPULCO | 1 |
 | ALCAZAR | 1 |
 | ALCO | 1 |
 | BIOHAS | 1 |
