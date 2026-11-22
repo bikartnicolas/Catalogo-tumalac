@@ -624,3 +624,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - Rodajas: bidón recortado de la foto grupal. Pepinillos: grupo sin el balde de atrás. Cebollitas, pickles, ajíes y anchoas: foto grupal oficial.
 - Morrones 800 g: se reemplazó por la misma foto sin fondo gris.
 - Sin foto: sachets 80 g y 100 g (la web no los tiene).
+
+## v2.96 — Olivares: sachets
+- Fotos de Nico: sachet descarozadas 80 g (430051) y verdes enteras 100 g (430052). Olivares del César completa.
