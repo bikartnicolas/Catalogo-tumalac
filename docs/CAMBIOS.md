@@ -550,3 +550,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v2.74
 - ATB cubanitos 160 g (429834): foto de cubanitos sueltos provista por Nico (sin paquete).
+
+## v2.75
+- Bonavita rigatti 500 g (427258), foto provista por Nico.
