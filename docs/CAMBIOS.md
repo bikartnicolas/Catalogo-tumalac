@@ -599,3 +599,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 ## v2.90
 - Chasque perros adultos: 22 kg (428916) y 10 kg (428923) con la foto de Nico (bolsa "Carne"; en la de 10 kg se reemplazó "22Kg" por "10Kg").
 - Quitada la hoja Chocolart (marca excluida), a pedido de Nico.
+- Quitada la hoja Cif (marca excluida), a pedido de Nico.
