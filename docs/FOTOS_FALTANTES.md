@@ -2,11 +2,11 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **347**
+Productos sin foto: **345**
 
 | Marca | Productos sin foto |
 |---|---|
-| CUMANA | 46 |
+| CUMANA | 44 |
 | LA PORTEÑA | 39 |
 | LHERITIER | 19 |
 | OLIVARES DEL CESAR | 19 |
@@ -25,24 +25,24 @@ Productos sin foto: **347**
 | PURIC AIR | 5 |
 | SAMOS | 5 |
 | UPPER CROCK | 5 |
-| CAMPO AUSTRAL | 4 |
 | CHOCOLART | 4 |
 | DULXELITOS | 4 |
 | EL POCILLO | 4 |
 | GUADIX | 4 |
 | HAS | 4 |
+| CAMPO AUSTRAL | 3 |
+| CELUSAL | 3 |
+| ELEGANTE | 3 |
+| ENTRENUTS | 3 |
 | FELPITA | 3 |
 | MASTER CROCK | 3 |
 | TUTTI | 3 |
-| CELUSAL | 2 |
 | CHACABUCO | 2 |
 | CHASQUE | 2 |
 | CONDOR | 2 |
 | DOMINANTE | 2 |
 | DOÑA PACHA | 2 |
 | EL SOL DE BELLA VISTA | 2 |
-| ELEGANTE | 2 |
-| ENTRENUTS | 2 |
 | FRUTAFIEL | 2 |
 | HUCAL | 2 |
 | LA TOSCANA | 2 |
@@ -70,12 +70,10 @@ Productos sin foto: **347**
 | GENSER | 1 |
 | GENTLEMAN | 1 |
 | GOLDEN SAFT | 1 |
-| I LOVE BICARBONATO | 1 |
 | ILOLAY | 1 |
 | INDEPENDENCIA | 1 |
 | LA VIRGINIA | 1 |
 | LEKEMEYER | 1 |
-| MAÑANITA | 1 |
 | MERECIDO | 1 |
 | MI CHIFUS | 1 |
 | MIRACOLO | 1 |
