@@ -656,3 +656,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 ## v3.02 — Samantha completa
 - Web oficial samantha.com.ar: esponja dorada 15 g y 30 g, secador todogoma 40 (secador 40 inyectado), cepillo para ropa (Cepy Jean).
 - Similares de La Porteña (Samantha no los publica): fuentón 16 L, palangana 9 L, maceta teja 30 cm (nº 31). 430223 es "Recipiente p/residuo 22 L" (según la lista de precios; el nombre interno decía tabla de picar): se usa el cesto a pedal 22 L de La Porteña.
+
+## v3.03 — El Sol de Bella Vista completa
+- elsoldebellavista.com: ñoquis 500 g (bolsa de ñoquis de papa, al 80 % para diferenciarlo del de 1 kg) y ravioles pollo y verdeo 1 kg. Las otras 8 ya tenían la foto oficial.

@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **160**
+Productos sin foto: **158**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -27,7 +27,6 @@ Productos sin foto: **160**
 | TUTTI | 3 |
 | DOMINANTE | 2 |
 | DOÑA PACHA | 2 |
-| EL SOL DE BELLA VISTA | 2 |
 | FRUTAFIEL | 2 |
 | HUCAL | 2 |
 | LA TOSCANA | 2 |
