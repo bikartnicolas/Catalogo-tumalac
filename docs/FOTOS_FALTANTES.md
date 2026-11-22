@@ -2,11 +2,10 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **251**
+Productos sin foto: **213**
 
 | Marca | Productos sin foto |
 |---|---|
-| LA PORTEÑA | 39 |
 | LHERITIER | 19 |
 | OTROS PRODUCTOS | 19 |
 | GIGANTE | 10 |
@@ -61,6 +60,7 @@ Productos sin foto: **251**
 | GOLDEN SAFT | 1 |
 | ILOLAY | 1 |
 | INDEPENDENCIA | 1 |
+| LA PORTEÑA | 1 |
 | LA VIRGINIA | 1 |
 | LEKEMEYER | 1 |
 | MERECIDO | 1 |

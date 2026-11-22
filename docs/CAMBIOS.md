@@ -627,3 +627,9 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v2.96 — Olivares: sachets
 - Fotos de Nico: sachet descarozadas 80 g (430051) y verdes enteras 100 g (430052). Olivares del César completa.
+
+## v2.97 — La Porteña completa
+- 25 fotos de industrialaportena.com.ar (mismo producto o el más parecido del catálogo web). Las fotos chicas se ampliaron a 500 px con enfoque suave.
+- Parecidos de la web: budinera nº 22, tostador enlozado con difusor, jarro enlozado nº 10 (jarrón aluminio), escoba plástica (escoba eco), cepillo lava autos (hidrolavacoches), bolsa residuos 60x90 (bolsa roja), cesto a pedal 22 L (recipiente residuo), cabo forrado (cabo metálico).
+- 12 genéricas de supermercados online: rejillas americana/cocina/pabilo, franela, repasador toalla, pizzera, vertedor doble y 750 cc, pisapapas, mamaderas (2), hermético rectangular. Vaso sorbito: misma foto del vaso sorbito chico.
+- La manguera cristal mantiene la foto del catálogo original.
