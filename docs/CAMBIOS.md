@@ -670,3 +670,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v3.06 — Florida completa
 - plasticosflorida.com.ar (API de la tienda): bañera bebé 35 L (bañadera 35 L), cesto rectangular para ropa, maceta etrusca nº 24 (teja nº 24), maceta cuadrada nº 35, maceta jardinera nº 45. Fondo emparejado a blanco y recortadas sin cortar.
+
+## v3.07 — Se quita la marca Samos
+- Agregada a `data/marcas_excluidas.json` (pedido de Nico).

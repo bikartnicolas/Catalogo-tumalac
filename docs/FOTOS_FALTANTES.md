@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **142**
+Productos sin foto: **137**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -11,7 +11,6 @@ Productos sin foto: **142**
 | BORA | 6 |
 | INYSA | 6 |
 | PURIC AIR | 5 |
-| SAMOS | 5 |
 | UPPER CROCK | 5 |
 | ATB | 4 |
 | DULXELITOS | 4 |
