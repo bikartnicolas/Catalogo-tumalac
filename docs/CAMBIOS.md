@@ -516,3 +516,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v2.64
 - Marcas con 1 solo producto: la tarjeta (grande) va alineada a la izquierda en vez de centrada, para dejar lugar a productos nuevos. Las de 2 productos siguen centradas.
+
+## v2.65
+- Aldente spaghetti 500 g (428060): la foto vieja venía cortada abajo; reemplazada por la de Más Online (paquete completo).

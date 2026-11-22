@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **437**
+Productos sin foto: **436**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -76,7 +76,6 @@ Productos sin foto: **437**
 | ACAPULCO | 1 |
 | ALCAZAR | 1 |
 | ALCO | 1 |
-| ALDENTE | 1 |
 | BIOHAS | 1 |
 | CARA DE PERRO | 1 |
 | CREMAC | 1 |
