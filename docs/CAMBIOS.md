@@ -474,3 +474,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
   - Cintitas anchas y galletas dulces con avena: el catálogo no indica el sabor.
 - Bora / Borita (10): no están en la web de isaenz.com.ar ni en los supermercados online. Siguen pendientes.
 - Productos sin foto: 454 → 453.
+
+## v2.52
+- Inysa (3): aceite de oliva, jugo de limón y edulcorante en sobre, de distribuidorapg.com.ar. Fotos de la caja de 200/400 u; el aceite de oliva se usó para 428892.
