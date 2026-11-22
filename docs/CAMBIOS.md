@@ -664,3 +664,9 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - tostex.com.ar: banana & chips 240 g (banana y ddl), coco & chips 240 g.
 - Chips c/chocolate y chips de colores 120 g: misma foto que la de 270 g, al 80 %.
 - Similares (no están en la web): galletita avena y semillas → Tostex avena y miel 270 g; polvorones → Smams polvorones vainilla; merengues → La Amistad mini merengues.
+
+## v3.05 — El Pocillo completa
+- lheritier.com.ar (cat. 12): endulzante sucralosa 180 ml, endulzante clásico 180 ml y 400 ml, cebada 115 g (pack oferta; se usa para cebada fortificada 115 g).
+
+## v3.06 — Florida completa
+- plasticosflorida.com.ar (API de la tienda): bañera bebé 35 L (bañadera 35 L), cesto rectangular para ropa, maceta etrusca nº 24 (teja nº 24), maceta cuadrada nº 35, maceta jardinera nº 45. Fondo emparejado a blanco y recortadas sin cortar.
