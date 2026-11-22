@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **324**
+Productos sin foto: **318**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -24,7 +24,6 @@ Productos sin foto: **324**
 | SAMOS | 5 |
 | UPPER CROCK | 5 |
 | ATB | 4 |
-| CHOCOLART | 4 |
 | DULXELITOS | 4 |
 | EL POCILLO | 4 |
 | GUADIX | 4 |
@@ -34,7 +33,6 @@ Productos sin foto: **324**
 | FELPITA | 3 |
 | MASTER CROCK | 3 |
 | TUTTI | 3 |
-| CHASQUE | 2 |
 | CONDOR | 2 |
 | DOMINANTE | 2 |
 | DOÑA PACHA | 2 |
