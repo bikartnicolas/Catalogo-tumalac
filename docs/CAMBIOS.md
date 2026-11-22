@@ -532,3 +532,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v2.69
 - Alicante: condimento para pescados 25 g (731), foto provista por Nico (sin el sello Sin TACC suelto).
+
+## v2.70
+- Alicante: cocina en bolsa pimentón (4041), foto provista por Nico.
