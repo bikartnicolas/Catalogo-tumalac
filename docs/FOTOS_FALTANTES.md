@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **343**
+Productos sin foto: **342**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -11,8 +11,8 @@ Productos sin foto: **343**
 | LHERITIER | 19 |
 | OLIVARES DEL CESAR | 19 |
 | OTROS PRODUCTOS | 19 |
-| BORA | 10 |
 | GIGANTE | 10 |
+| BORA | 9 |
 | DON ALEJANDRO | 8 |
 | ESPECIES CENTURION | 8 |
 | SAMANTHA | 8 |

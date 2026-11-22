@@ -553,3 +553,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v2.75
 - Bonavita rigatti 500 g (427258), foto provista por Nico.
+
+## v2.76
+- Borita suavizante brisa de campo (428212), foto provista por Nico (doypack 900 cm³; el Excel dice "90 CM3").
