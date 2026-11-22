@@ -559,3 +559,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v2.77
 - Borita jabón líquido ropa Ecodaily 800 cc (428226), foto provista por Nico. El envase dice también "Hipoalergénico"; el 429076 (hipoalergénico 800 cc) queda sin foto hasta confirmar si es el mismo.
+
+## v2.78
+- Borita jabón líquido para diluir 500 ml (428247), foto provista por Nico.
