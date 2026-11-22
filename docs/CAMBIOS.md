@@ -648,3 +648,7 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 ## v3.00 — Centurión completa (8 fotos)
 - Web oficial productoscenturion.com.ar: ajo deshidratado 25 g (ajo en polvo), pasas de uva, esencia de vainilla 28 cc y 100 cc (foto de la línea con los 3 tamaños, ampliada).
 - Similares (sin foto en la web): caldos gallina/carne/verdura x12 → cajas genéricas Primer Precio (Toledo); fécula de maíz → Dicomere.
+
+## v3.01 — Sol Pampeano completa
+- Fotos de Nico: mostachol (liso y rayado), celentano, foratti, moño, dedales.
+- Codo y codito: se usa la foto del celentano (mismo tipo de fideo, sin foto propia).
