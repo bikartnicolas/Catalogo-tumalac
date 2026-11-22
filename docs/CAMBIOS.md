@@ -519,3 +519,7 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v2.65
 - Aldente spaghetti 500 g (428060): la foto vieja venía cortada abajo; reemplazada por la de Más Online (paquete completo).
+
+## v2.66
+- Regla de oro: ninguna imagen cortada. Las fotos del catálogo original con borde inferior/superior cortado (grupo B, 252 sin foto nueva) ahora salen como placeholder "Sin foto" por defecto (`--solo-a` vuelve al comportamiento anterior).
+- Revisadas las fotos nuevas que tocan el borde del archivo (23): son recortes ajustados al envase, no cortes del producto.

@@ -56,8 +56,8 @@ descripcion.MARCAS = {(p.get('marca') or '').strip().upper() for p in datos if p
 
 # Fotos cortadas de origen: se reemplazan por un placeholder hasta tener foto completa.
 # Grupo A = cortadas a los costados (certeza alta). Grupo B = borde inferior/superior.
-# Por defecto solo A; con --incluir-b también B (ver docs/IMAGENES_A_REVISAR.md).
-INCLUIR_B = '--incluir-b' in sys.argv
+# Regla de oro (Nico): ninguna imagen cortada. Por defecto A y B; con --solo-a se vuelve a mostrar B.
+INCLUIR_B = '--solo-a' not in sys.argv
 
 def es_cortada(p):
     b = set(p.get('bordes_cortados', []))
