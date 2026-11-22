@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **450**
+Productos sin foto: **448**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -27,7 +27,6 @@ Productos sin foto: **450**
 | EL POCILLO | 5 |
 | ELEGANTE | 5 |
 | FLORIDA | 5 |
-| FRUTAFIEL | 5 |
 | LOEKEMEYER | 5 |
 | PURIC AIR | 5 |
 | SAMOS | 5 |
@@ -43,6 +42,7 @@ Productos sin foto: **450**
 | ALICANTE | 3 |
 | CANALE | 3 |
 | FELPITA | 3 |
+| FRUTAFIEL | 3 |
 | MASTER CROCK | 3 |
 | NEOSOL | 3 |
 | ACAPULCO | 2 |

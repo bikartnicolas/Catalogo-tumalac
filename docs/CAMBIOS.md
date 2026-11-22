@@ -477,3 +477,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v2.52
 - Inysa (3): aceite de oliva, jugo de limón y edulcorante en sobre, de distribuidorapg.com.ar. Fotos de la caja de 200/400 u; el aceite de oliva se usó para 428892.
+
+## v2.53
+- Frutafiel (2): agua mineral 5 L (429303) y gaseosa sabor lima limón 3 L (429299), de frutafiel.com.
