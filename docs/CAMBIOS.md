@@ -592,3 +592,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v2.88
 - Genser sal fina salero sport 300 g (429083), foto provista por Nico.
+
+## v2.89
+- Chacabuco harina integral + semillas (429440), foto provista por Nico (envase 750 g; el Excel dice 1 kg). La premezcla semillas 300 g (429444) sigue sin foto.
