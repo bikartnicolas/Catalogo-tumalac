@@ -673,3 +673,8 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v3.07 — Se quita la marca Samos
 - Agregada a `data/marcas_excluidas.json` (pedido de Nico).
+
+## v3.08 — Upper Crock, Master Crock, Hucal, Biohas y Purific Air
+- hucalbalanceados.com: Upper Crock criadores 21 kg, cachorros 10 kg (bolsa celeste), adulto raza pequeña 15 kg (bolsa amarilla adulto); Biohas criadores 20 kg.
+- Similares: Master Crock raza pequeña y adultos → bolsa Upper Crock adulto; gatos Upper Crock, gatos urinary y Master Crock urinary → Simpli Crock gatos (misma empresa, la web no tiene esas bolsas); piedras sanitarias 10/20 kg → foto de la web (gato en piedras).
+- Purific Air (lacoopeencasa.coop): pote ropa limpia y lavanda 300 g; neutro → repuesto neutro; pinox → pote ropa limpia; relax → pote lavanda.

@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **137**
+Productos sin foto: **121**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -10,8 +10,6 @@ Productos sin foto: **137**
 | DON ALEJANDRO | 8 |
 | BORA | 6 |
 | INYSA | 6 |
-| PURIC AIR | 5 |
-| UPPER CROCK | 5 |
 | ATB | 4 |
 | DULXELITOS | 4 |
 | GUADIX | 4 |
@@ -19,12 +17,10 @@ Productos sin foto: **137**
 | ELEGANTE | 3 |
 | ENTRENUTS | 3 |
 | FELPITA | 3 |
-| MASTER CROCK | 3 |
 | TUTTI | 3 |
 | DOMINANTE | 2 |
 | DOÑA PACHA | 2 |
 | FRUTAFIEL | 2 |
-| HUCAL | 2 |
 | LA TOSCANA | 2 |
 | LACTEOS GAUCHITO | 2 |
 | MAFALDA | 2 |
@@ -34,7 +30,6 @@ Productos sin foto: **137**
 | SULLEG | 2 |
 | VARIOS | 2 |
 | ALCAZAR | 1 |
-| BIOHAS | 1 |
 | CHACABUCO | 1 |
 | DESTICLOR | 1 |
 | DOS SANTOS PEREIRA | 1 |
