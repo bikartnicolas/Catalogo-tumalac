@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **440**
+Productos sin foto: **437**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -38,7 +38,6 @@ Productos sin foto: **440**
 | HAS | 4 |
 | MAFALDA | 4 |
 | TUTTI | 4 |
-| CANALE | 3 |
 | FELPITA | 3 |
 | FRUTAFIEL | 3 |
 | MASTER CROCK | 3 |

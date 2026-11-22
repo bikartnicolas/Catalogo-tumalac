@@ -504,3 +504,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v2.60
 - Alcázar: foto nueva del vinagre 500 ml (426151) provista por Nico; escala 75 % para que el de 1 L se vea más grande.
+
+## v2.61
+- Canale (3): puré de tomate 520 g (430014), peras en trozos 340 g (430017) y duraznos en trozos 340 g (430016), fotos provistas por Nico. La de duraznos es chica (250 px).
