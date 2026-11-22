@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **330**
+Productos sin foto: **329**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -35,7 +35,6 @@ Productos sin foto: **330**
 | FELPITA | 3 |
 | MASTER CROCK | 3 |
 | TUTTI | 3 |
-| CAYFAR | 2 |
 | CHACABUCO | 2 |
 | CHASQUE | 2 |
 | CONDOR | 2 |
@@ -55,6 +54,7 @@ Productos sin foto: **330**
 | VARIOS | 2 |
 | ALCAZAR | 1 |
 | BIOHAS | 1 |
+| CAYFAR | 1 |
 | DESTICLOR | 1 |
 | DOS SANTOS PEREIRA | 1 |
 | DOÑA ANA | 1 |
