@@ -1496,6 +1496,40 @@
   "desc_excel": "FIDEO SPAGHETTI (20U X 500GR) ALDENTE"
  },
  {
+  "orden": 89.1,
+  "pagina_original": 9,
+  "seccion_pagina": "PASTAS/PANIFICADOS",
+  "codigo": "428058",
+  "nombre": "FIDEO TIRABUZON (15U X 500GR) ALDENTE",
+  "imagen": "assets/products/p09_0089.jpg",
+  "imagen_limpia": "assets/products_clean/p09_0089.jpg",
+  "img_ancho": 208,
+  "img_alto": 360,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "ALDENTE",
+  "desc_excel": "FIDEO TIRABUZON (15U X 500GR) ALDENTE"
+ },
+ {
+  "orden": 89.2,
+  "pagina_original": 9,
+  "seccion_pagina": "PASTAS/PANIFICADOS",
+  "codigo": "428059",
+  "nombre": "FIDEO MOSTACHOL (15U X 500GR) ALDENTE",
+  "imagen": "assets/products/p09_0089.jpg",
+  "imagen_limpia": "assets/products_clean/p09_0089.jpg",
+  "img_ancho": 208,
+  "img_alto": 360,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "ALDENTE",
+  "desc_excel": "FIDEO MOSTACHOL (15U X 500GR) ALDENTE"
+ },
+ {
   "orden": 90,
   "pagina_original": 9,
   "seccion_pagina": "PASTAS/PANIFICADOS",

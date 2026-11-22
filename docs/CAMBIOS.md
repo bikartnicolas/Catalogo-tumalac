@@ -510,3 +510,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v2.62
 - ATB: turrón de maní 25 g (429835) reemplazado por la foto que pasó Nico.
+
+## v2.63
+- Aldente: agregados al catálogo fideo tirabuzón (428058) y mostachol (428059), 15U x 500 g, tomados de `plantillaPreciosCompleta.xlsx`, con las fotos que pasó Nico. La hoja Aldente queda con 3 productos.
