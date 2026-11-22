@@ -547,3 +547,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v2.73
 - Acapulco ananá en trozos (429028): la foto tenía fondo transparente y salía negro; ahora fondo blanco. Revisadas todas las fotos nuevas: era la única.
+
+## v2.74
+- ATB cubanitos 160 g (429834): foto de cubanitos sueltos provista por Nico (sin paquete).
