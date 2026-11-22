@@ -610,3 +610,10 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v2.93
 - Sobrero y Cagnolo: fotos de Nico para queso cremoso Cremac (142) y tybo (945); agregada la mozzarella cilindro Cremac (428203, tomada de la plantilla de precios) con su foto. Hoja con 4 productos, todos con foto.
+
+## v2.94 — Cumaná completa (44 fotos)
+- Fuente: www.cumana.com.ar (bolsas oficiales de 1 kg y latas) + fotos Cumaná ya cargadas.
+- Paquetes chicos sin foto propia: se usa la bolsa oficial del mismo producto, o fotos ya cargadas del mismo producto en otro tamaño (lino, quinoa, harinas, zapallo, tomate 2,9 kg).
+- Rótulo editado sobre el doypack de 120 g (mix c/pasas): nueces mariposa, nueces extra light, pistachos (4), avellanas, goji, mix frutos secos 120/250 g y mix c/pasas 250 g.
+- Rótulo editado en bolsa 1 kg: maíz frito clásico/queso/barbacoa, harina de almendra con piel. Avena: "TRADICIONAL" → "INSTANTÁNEA".
+- Cumaná: 0 faltantes.
