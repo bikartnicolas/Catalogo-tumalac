@@ -459,3 +459,9 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - La Porteña: la web solo tiene fotos chicas (ver v2.37), así que siguen pendientes.
 - Lheritier: siguen pendientes los artículos de 80 y 100 g (turrones, garrapiñadas, peladillas, maní con chocolate, confitado). Las fotos que había en Jumbo ya no están disponibles.
 - Productos sin foto: 471 → 461.
+
+## v2.50 — Gigante (7)
+- Fotos de Carrefour y Jumbo: lavandina 2 L, limpiadores líquidos de limón y lavanda de 900 cc, suavizantes Savia del Bosque y Rocío de Primavera de 900 cc, suavizante Fórmula Económica de 900 cc (azul) y de 800 cc (rosa).
+- Siguen pendientes: detergente glicerina 750 cc, detergentes Ultra (273 y 445 ml) y suavizantes Notas de Suavidad y Capullos Violetas. Jumbo tenía las fotos con el diseño viejo y ya no están disponibles.
+- Olivares del César (19): la web solo tiene fotos grupales sobre fondo gris y no hay venta online en supermercados. Siguen pendientes.
+- Productos sin foto: 461 → 454.
