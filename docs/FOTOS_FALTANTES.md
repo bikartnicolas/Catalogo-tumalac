@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **442**
+Productos sin foto: **441**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -38,13 +38,13 @@ Productos sin foto: **442**
 | HAS | 4 |
 | MAFALDA | 4 |
 | TUTTI | 4 |
-| ALICANTE | 3 |
 | CANALE | 3 |
 | FELPITA | 3 |
 | FRUTAFIEL | 3 |
 | MASTER CROCK | 3 |
 | NEOSOL | 3 |
 | ALCAZAR | 2 |
+| ALICANTE | 2 |
 | BONAVITA | 2 |
 | CHACABUCO | 2 |
 | CHASQUE | 2 |

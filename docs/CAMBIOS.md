@@ -498,3 +498,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v2.58
 - Colosal: reemplazadas sal fina 500 g (426087) y sal gruesa 1000 g (426088) por las fotos del paquete que pasó Nico (las que se trabajan).
+
+## v2.59
+- Alicante: caldo/sabor en polvo puerro (725), foto provista por Nico. (La descripción del Excel dice "CALDO PUERRO (12U X B)LA VIRGINIA".)
