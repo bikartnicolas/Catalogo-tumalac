@@ -492,3 +492,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 ## v2.56
 - Colosal: sal gruesa (426088) con el doypack de 500 g (Nico confirmó que trabajan los paquetes; el catálogo dice 1 kg).
 - Acapulco (1): palmitos en trozos 800 g (429026), de distribuidoraalpes.com.ar; tiene marca de agua tenue "Alpes" sobre la lata. El ananá en trozos 850 g no está en esa web.
+
+## v2.57
+- Alcázar: el vinagre de 500 ml (426151) se veía más grande que el de 1 L. Nuevo `data/escala_fotos.json` (código → factor) que achica la foto y la apoya en la misma base; 426151 al 78 %.

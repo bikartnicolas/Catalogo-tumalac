@@ -370,6 +370,10 @@ def imagen_impresion(p, dw, dh):
         im.save(out, quality=90)
     return str(out)
 
+# Escala por producto (data/escala_fotos.json): achica la foto para respetar tamaños relativos (ej. 500 ml vs 1 L).
+_ef = ROOT / 'data/escala_fotos.json'
+ESCALA_FOTOS = {k: v for k, v in json.loads(_ef.read_text(encoding='utf-8')).items() if not k.startswith('_')} if _ef.exists() else {}
+
 def foto_nueva(p):
     """Devuelve (ruta, ancho_px, alto_px) de la foto nueva del producto (recortada y lista), o None."""
     cod = p['codigo'].strip()
@@ -415,13 +419,17 @@ def tarjeta(c, x, y, p, CARD_W=CARD_W, CARD_H=CARD_H):
         iw, ih = p['img_ancho'], p['img_alto']
         esc = min(bw / iw, bh / ih)
         dw, dh = iw * esc, ih * esc
-        c.drawImage(imagen_impresion(p, dw, dh), bx + (bw - dw) / 2, by + (bh - dh) / 2, dw, dh)
+        f_ = ESCALA_FOTOS.get(p['codigo'].strip(), 1.0); dw, dh = dw * f_, dh * f_
+        oy = (bh - dh) / 2 if f_ == 1.0 else (bh - ih * esc) / 2   # escalada: apoyada en la misma base
+        c.drawImage(imagen_impresion(p, dw, dh), bx + (bw - dw) / 2, by + oy, dw, dh)
     else:
         iw, ih = nf[1], nf[2]
         esc = min(bw / iw, bh / ih)
         dw, dh = iw * esc, ih * esc
+        f_ = ESCALA_FOTOS.get(p['codigo'].strip(), 1.0); dw, dh = dw * f_, dh * f_
+        oy = (bh - dh) / 2 if f_ == 1.0 else (bh - ih * esc) / 2
         PPI_META[p['codigo']] = (nf[3] / (dw / 72), (p.get('marca') or '').strip() or SIN_MARCA, p['nombre'])
-        c.drawImage(nf[0], bx + (bw - dw) / 2, by + (bh - dh) / 2, dw, dh)
+        c.drawImage(nf[0], bx + (bw - dw) / 2, by + oy, dw, dh)
     c.setStrokeColor(LINEA); c.setLineWidth(0.5); c.line(x if RECUADRO else x + pad, py_, x + CARD_W - (0 if RECUADRO else pad), py_)
     # acento verde azulado sobre el panel
     c.setFillColor(TEAL); c.rect(x + pad, py_ - 0.2, 16, 1.6, stroke=0, fill=1)
