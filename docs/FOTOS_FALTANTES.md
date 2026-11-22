@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **328**
+Productos sin foto: **326**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -29,7 +29,6 @@ Productos sin foto: **328**
 | EL POCILLO | 4 |
 | GUADIX | 4 |
 | HAS | 4 |
-| CELUSAL | 3 |
 | ELEGANTE | 3 |
 | ENTRENUTS | 3 |
 | FELPITA | 3 |
@@ -54,6 +53,7 @@ Productos sin foto: **328**
 | VARIOS | 2 |
 | ALCAZAR | 1 |
 | BIOHAS | 1 |
+| CELUSAL | 1 |
 | DESTICLOR | 1 |
 | DOS SANTOS PEREIRA | 1 |
 | DOÑA ANA | 1 |

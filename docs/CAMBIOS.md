@@ -586,3 +586,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v2.86
 - Cayfar tomate triturado lata 8 kg (40), foto provista por Nico. Cayfar queda completo.
+
+## v2.87
+- Celusal: sal fina light estuche 500 g (428990) y sal gruesa estuche 1 kg (429081), fotos provistas por Nico.
