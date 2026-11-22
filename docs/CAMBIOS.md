@@ -571,3 +571,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v2.81
 - Quitado del catálogo: fiambre cocido de cerdo para emparedados Campo Austral (429075), a pedido de Nico. Nuevo `data/productos_excluidos.json` (lista de códigos a ocultar).
+
+## v2.82
+- Campo Austral: mortadela bocha (429155) y panceta salada cocida y ahumada entera (429074), fotos provistas por Nico.
