@@ -2,13 +2,12 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **184**
+Productos sin foto: **176**
 
 | Marca | Productos sin foto |
 |---|---|
 | OTROS PRODUCTOS | 19 |
 | DON ALEJANDRO | 8 |
-| ESPECIES CENTURION | 8 |
 | SAMANTHA | 8 |
 | SOL PAMPEANO | 8 |
 | TOSTEX | 7 |

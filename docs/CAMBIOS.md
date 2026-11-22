@@ -644,3 +644,7 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - Fuente: catálogo PDF de Guma (joseguma.com, NUEVO-CATALAGO-1.pdf). Imágenes extraídas con su transparencia, sobre blanco.
 - Suavizantes doypack 900: Notas de Suavidad (428036) y Capullos Violetas (428037). Lavavajilla glicerina 750 (428031).
 - Ultra 445 ml: frutilla, pomelo, kiwi. Ultra 273 ml (frutilla, limón, pomelo, kiwi): misma botella, al 80 % para que se vea más chica que la de 445.
+
+## v3.00 — Centurión completa (8 fotos)
+- Web oficial productoscenturion.com.ar: ajo deshidratado 25 g (ajo en polvo), pasas de uva, esencia de vainilla 28 cc y 100 cc (foto de la línea con los 3 tamaños, ampliada).
+- Similares (sin foto en la web): caldos gallina/carne/verdura x12 → cajas genéricas Primer Precio (Toledo); fécula de maíz → Dicomere.
