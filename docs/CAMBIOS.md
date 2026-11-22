@@ -465,3 +465,12 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - Siguen pendientes: detergente glicerina 750 cc, detergentes Ultra (273 y 445 ml) y suavizantes Notas de Suavidad y Capullos Violetas. Jumbo tenía las fotos con el diseño viejo y ya no están disponibles.
 - Olivares del César (19): la web solo tiene fotos grupales sobre fondo gris y no hay venta online en supermercados. Siguen pendientes.
 - Productos sin foto: 461 → 454.
+
+## v2.51 — Tostex (1)
+- Tostex: Cookies Chewy Chips de 160 g (Más Online). Se usó la de colores, porque es la única de 160 g; la de chocolate pesa 256 g.
+- Siguen pendientes de Tostex:
+  - Chips de colores y chips con chocolate de 120 g: los supermercados solo tienen las de 270 a 300 g.
+  - Banana y DDL, coco y chips, polvorones, merengues, y avena y semillas de 88 g.
+  - Cintitas anchas y galletas dulces con avena: el catálogo no indica el sabor.
+- Bora / Borita (10): no están en la web de isaenz.com.ar ni en los supermercados online. Siguen pendientes.
+- Productos sin foto: 454 → 453.

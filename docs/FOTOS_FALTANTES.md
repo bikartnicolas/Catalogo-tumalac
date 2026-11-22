@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **454**
+Productos sin foto: **453**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -13,9 +13,9 @@ Productos sin foto: **454**
 | OLIVARES DEL CESAR | 19 |
 | BORA | 10 |
 | GIGANTE | 10 |
-| TOSTEX | 10 |
 | INYSA | 9 |
 | SAMANTHA | 9 |
+| TOSTEX | 9 |
 | CAMPO AUSTRAL | 8 |
 | DON ALEJANDRO | 8 |
 | ESPECIES CENTURION | 8 |
