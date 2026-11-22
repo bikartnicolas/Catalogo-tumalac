@@ -501,3 +501,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v2.59
 - Alicante: caldo/sabor en polvo puerro (725), foto provista por Nico. (La descripción del Excel dice "CALDO PUERRO (12U X B)LA VIRGINIA".)
+
+## v2.60
+- Alcázar: foto nueva del vinagre 500 ml (426151) provista por Nico; escala 75 % para que el de 1 L se vea más grande.
