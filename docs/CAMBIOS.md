@@ -577,3 +577,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v2.83
 - Cara de Perro Malbec (429212): foto de la botella Cabernet Sauvignon provista por Nico (misma línea; Nico pidió usarla igual). Fondo gris con pedestal.
+
+## v2.84
+- Cayfar (5): mermelada ciruela (1116) y durazno (1115), cajón membrillo (1109), batata (1111) y batata/cacao (1112) 5 kg, fotos provistas por Nico. Fondos grises aclarados a blanco. Faltan tomate lata 8 kg (40) y mermelada damasco (1117).

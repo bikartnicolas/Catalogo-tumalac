@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **335**
+Productos sin foto: **330**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -16,7 +16,6 @@ Productos sin foto: **335**
 | ESPECIES CENTURION | 8 |
 | SAMANTHA | 8 |
 | SOL PAMPEANO | 8 |
-| CAYFAR | 7 |
 | TOSTEX | 7 |
 | BORA | 6 |
 | INYSA | 6 |
@@ -36,6 +35,7 @@ Productos sin foto: **335**
 | FELPITA | 3 |
 | MASTER CROCK | 3 |
 | TUTTI | 3 |
+| CAYFAR | 2 |
 | CHACABUCO | 2 |
 | CHASQUE | 2 |
 | CONDOR | 2 |
