@@ -526,3 +526,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v2.67
 - Acapulco: ananá en trozos 850 g (429028), foto provista por Nico.
+
+## v2.68
+- Alco: cóctel de frutas 820 g (430011), foto provista por Nico.
