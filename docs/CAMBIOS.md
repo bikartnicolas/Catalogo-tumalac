@@ -729,3 +729,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.43: Golden Saft (cerveza lager 1 L, 429836) con foto de Nico y unificada con Frutafiel en la hoja "FRUTAFIEL Y GOLDEN SAFT".
 - v3.44: dulce de leche Granja de Oro (428272) pasa a la hoja de Manfrey.
 - v3.45: Guadix (espátula 430153, pinza ensalada 430194, espumadera 430212, pinza para hielo 430193) con fotos de Nico y unida a la hoja de La Porteña. La pinza para hielo usa la foto de una pinza de pasta (similar).
+- v3.46: Has: criadores premium 24% 20 kg (428909, con la foto de Adultos premium 24%, de la misma línea) y criadores 18% 20 kg (428918) con fotos de Nico. Quedan sin foto Has cachorros (428919) y gatos (428920).
