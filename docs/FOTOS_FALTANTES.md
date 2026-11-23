@@ -2,13 +2,12 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **120**
+Productos sin foto: **115**
 
 | Marca | Productos sin foto |
 |---|---|
 | OTROS PRODUCTOS | 19 |
 | DON ALEJANDRO | 8 |
-| BORA | 6 |
 | INYSA | 6 |
 | ATB | 4 |
 | DULXELITOS | 4 |
@@ -30,6 +29,7 @@ Productos sin foto: **120**
 | SULLEG | 2 |
 | VARIOS | 2 |
 | ALCAZAR | 1 |
+| BORA | 1 |
 | CHACABUCO | 1 |
 | DESTICLOR | 1 |
 | DOS SANTOS PEREIRA | 1 |
