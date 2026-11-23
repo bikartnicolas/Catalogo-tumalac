@@ -757,3 +757,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.71: Se quitan los productos 424624 (Mr. Trapo piso gris LP), 426298 y 427137 (aceites de oliva Cocinero) y 420015 (durazno en mitades 820 g). Veritas protector labial con manteca de cacao (428773) con foto de Nico. Quedan 27 sin foto.
 - v3.72: Se quita Molto puré de tomate 520 g (427521).
 - v3.73: Dominante (2 arroces) pasa a la hoja de Don Marcos. El Pocillo (5 productos) pasa a la hoja de Lheritier.
+- v3.74: Fotos de Centurión cargadas (429253 gallina, 429254 carne, 429255 verdura); quedan sin foto solo fécula 428155.
