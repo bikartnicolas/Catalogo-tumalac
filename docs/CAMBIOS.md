@@ -703,3 +703,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.17: se quita el cóctel 4 frutas Dos Santos Pereira (213), su única hoja (pedido de Nico).
 - v3.18: Doña Pacha premezcla pizza y premezcla universal 500 g (fotos de Nico). Doña Pacha completa.
 - v3.19: quitada marca DSG.
+- v3.20: Dulxelitos completa (web oficial): papas sabor serrano/pizza con foto de las clásicas 1 kg, maíz inflado 80 g y 180 g con la bolsa de 80 g (180 g a escala 1.0, 80 g a 0.8).
