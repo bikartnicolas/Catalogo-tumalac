@@ -808,3 +808,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.22: Rejilla americana (424690): foto nueva sin etiqueta de terceros.
 - v4.23: Azúcar Doña Ana (428667): foto nueva recortada sobre blanco.
 - v4.24: Lácteos Gauchito: agregado queso sardo sin pintar (167) con foto.
+- v4.25: Manfrey: leche sachet entera (30110) y descremada (429756) x 1 lt con foto.

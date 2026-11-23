@@ -17530,5 +17530,39 @@
   "bordes_cortados": [],
   "marca": "LACTEOS GAUCHITO",
   "desc_excel": "QUESO SARDO EL GAUCHITO SIN PINTAR"
+ },
+ {
+  "orden": 1039,
+  "pagina_original": 3,
+  "seccion_pagina": "LACTEOS",
+  "codigo": "30110",
+  "nombre": "LECHE SACHET ENT (18U X 1LT) MANFREY",
+  "imagen": "assets/fotos_nuevas/30110.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/30110.jpg",
+  "img_ancho": 244,
+  "img_alto": 344,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "MANFREY",
+  "desc_excel": "LECHE SACHET ENT (18U X 1LT) MANFREY"
+ },
+ {
+  "orden": 1040,
+  "pagina_original": 3,
+  "seccion_pagina": "LACTEOS",
+  "codigo": "429756",
+  "nombre": "LECHE SACHET DESC (18U X 1LT) MANFREY",
+  "imagen": "assets/fotos_nuevas/429756.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/429756.jpg",
+  "img_ancho": 244,
+  "img_alto": 344,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "MANFREY",
+  "desc_excel": "LECHE SACHET DESC (18U X 1LT) MANFREY"
  }
 ]
