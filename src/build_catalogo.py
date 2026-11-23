@@ -264,8 +264,20 @@ def _agrupar():
         for h, anc in json.loads(_hd.read_text(encoding='utf-8')).items():
             if h in nombres and anc in nombres:
                 nombres.remove(h); nombres.insert(nombres.index(anc) + 1, h)
+    global CATEGORIAS
+    _cf = ROOT / 'data/categorias.json'                # {"CATEGORÍA": [hojas]}: agrupa las hojas por categoría (en ese orden)
+    CATEGORIAS = json.loads(_cf.read_text(encoding='utf-8')) if _cf.exists() else {}
+    if CATEGORIAS:
+        ordenadas = []
+        for cat, hojas in CATEGORIAS.items():
+            ordenadas += [h for h in hojas if h in nombres]
+        sueltas = [h for h in nombres if h not in ordenadas]
+        if sueltas: print('AVISO: hojas sin categoría:', sueltas)
+        nombres = ordenadas + sueltas
     if SIN_MARCA in grupos: nombres.append(SIN_MARCA)
     return grupos, nombres
+
+CATEGORIAS = {}
 
 def armar_paginas():
     """UNA MARCA POR HOJA (para poder quitar una marca borrando sus hojas).
@@ -277,7 +289,12 @@ def armar_paginas():
     global CUENTA
     CUENTA = {m: len(v) for m, v in grupos.items()}
     pags = []
+    cat_de = {h: cat for cat, hojas in CATEGORIAS.items() for h in hojas}
+    cat_actual = None
     for m in nombres:
+        if CATEGORIAS and cat_de.get(m) != cat_actual and m in cat_de:
+            cat_actual = cat_de[m]
+            pags.append(('__CAT__', (cat_actual, [h for h in CATEGORIAS[cat_actual] if h in grupos])))
         prods = grupos[m]
         filas = [prods[i:i + COLS] for i in range(0, len(prods), COLS)]
         for k in range(0, len(filas), por_hoja):
@@ -544,6 +561,37 @@ def informe_calidad():
     txt += [f"- {m}: {statistics.median(q):.0f} ppi ({len(q)} fotos)" for m, q in peores]
     (ROOT / 'docs/CALIDAD_FOTOS.md').write_text('\n'.join(txt) + '\n', encoding='utf-8')
 
+def portada_categoria(c, titulo, hojas):
+    """Hoja separadora de categoría: título grande y lista de marcas que incluye."""
+    lh = 36; lw = lh * LW / LH
+    dibujar_logo(c, M - 4, H - 44 - lh, lw, lh)
+    c.setFillColor(CARBON); c.setFont('Inter-Bold', 13)
+    c.drawRightString(W - M, H - 58, 'CATÁLOGO COMERCIAL')
+    y = H / 2 + 70
+    c.setFillColor(CARBON); c.setFont('Inter-Bold', 30)
+    ancho = W - 2 * M - 20
+    palabras, lineas, cur = titulo.split(' '), [], ''
+    for w_ in palabras:
+        t = (cur + ' ' + w_).strip()
+        if pdfmetrics.stringWidth(t, 'Inter-Bold', 30) > ancho and cur: lineas.append(cur); cur = w_
+        else: cur = t
+    lineas.append(cur)
+    for ln in lineas:
+        c.drawCentredString(W / 2, y, ln); y -= 38
+    c.setStrokeColor(TEAL); c.setLineWidth(2.4)
+    c.line(W / 2 - 60, y + 6, W / 2 + 60, y + 6)
+    y -= 26
+    c.setFillColor(GREY); c.setFont('Inter-Medium', 10.5)
+    txt = ' · '.join(hojas)
+    palabras, cur = txt.split(' '), ''
+    for w_ in palabras:
+        t = (cur + ' ' + w_).strip()
+        if pdfmetrics.stringWidth(t, 'Inter-Medium', 10.5) > ancho and cur:
+            c.drawCentredString(W / 2, y, cur); y -= 15; cur = w_
+        else: cur = t
+    c.drawCentredString(W / 2, y, cur)
+    pie(c, '')
+
 def main():
     OUT.parent.mkdir(exist_ok=True)
     c = canvas.Canvas(str(OUT), pagesize=A4)
@@ -552,6 +600,8 @@ def main():
     portada(c)
     for marca_pag, filas in PAGINAS:
         marco(c)
+        if marca_pag == '__CAT__':
+            portada_categoria(c, *filas); c.showPage(); continue
         cabecera(c, '')
         y = TOP_PAG
         for fila in filas:
