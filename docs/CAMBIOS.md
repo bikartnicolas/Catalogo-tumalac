@@ -760,3 +760,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.74: Fotos de Centurión cargadas (429253 gallina, 429254 carne, 429255 verdura); quedan sin foto solo fécula 428155.
 - v3.75: Don Alejandro F.Cocido de pollo 427765 sin foto (placeholder). Se borró también la foto nueva 427765.jpg.
 - v3.76: Independencia (azúcar 429974) pasa a la hoja de Doña Ana.
+- v3.77: Foto de Inysa azúcar en sobres 428897 cargada.
