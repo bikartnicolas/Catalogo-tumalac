@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **79**
+Productos sin foto: **76**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -14,7 +14,6 @@ Productos sin foto: **79**
 | GUADIX | 4 |
 | HAS | 4 |
 | ENTRENUTS | 3 |
-| FELPITA | 3 |
 | TUTTI | 3 |
 | FRUTAFIEL | 2 |
 | LA TOSCANA | 2 |
