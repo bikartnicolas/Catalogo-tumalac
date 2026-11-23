@@ -753,3 +753,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.67: Cacao dulce Orloc 1 kg (428951) con foto de Nico. Poopy Pets (428921, foto de Nico) pasa a la hoja de Upper Crock/Hucal/Has junto a las piedras sanitarias. Puric Air pasa a la hoja de Multimax e I Love Bicarbonato. Se quita Skip (428298).
 - v3.68: Suka rallador plano (430215) con foto de Nico; pasa a la hoja de La Porteña.
 - v3.69: Sulleg papel higiénico x 6 (430070) con foto de Nico. Tecnocom manguera 15 m (430202) con foto de Nico; pasa a la hoja de La Porteña.
+- v3.70: Tutti Sports isotónicas (cool blue 428738, frutas tropicales 428737, manzana 428736) con fotos de Nico. Tuy pasa a la hoja de La Virginia. Quedan 31 sin foto.

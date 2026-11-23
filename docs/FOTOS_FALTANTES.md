@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **34**
+Productos sin foto: **31**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -10,7 +10,6 @@ Productos sin foto: **34**
 | ATB | 4 |
 | DON ALEJANDRO | 4 |
 | ESPECIES CENTURION | 4 |
-| TUTTI | 3 |
 | LA PORTEÑA | 2 |
 | LACTEOS GAUCHITO | 2 |
 | ALCAZAR | 1 |
