@@ -804,3 +804,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.18: Encuentro: té (427960) y mate cocido (427961) x25 saquitos con foto; hoja Encuentro debajo de Mañanita y Playadito. Quitado el rótulo 'CONTINUACIÓN' de las hojas. 121 páginas.
 - v4.19: Hoja Ilolay debajo de Manfrey.
 - v4.20: Hoja Sol Pampeano debajo de Bonavita.
+- v4.21: Hoja Genser debajo de Celusal.
