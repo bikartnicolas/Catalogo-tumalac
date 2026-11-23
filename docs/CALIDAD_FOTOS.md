@@ -5,9 +5,9 @@ Generado por `src/build_catalogo.py`. ppi = píxeles reales de la foto original 
 - Fotos con imagen en el catálogo: 859
 - Mediana: 540 ppi
 - Menos de 100 ppi: 9
-- 100–150 ppi: 19
+- 100–150 ppi: 21
 - 150–200 ppi: 18
-- 200 o más: 813
+- 200 o más: 811
 
 El remuestreo a 300 ppp con enfoque suave evita el pixelado pero no recupera detalle. Para nitidez real hacen falta fotos nuevas.
 
@@ -21,9 +21,9 @@ El remuestreo a 300 ppp con enfoque suave evita el pixelado pero no recupera det
 - DOÑA AURORA: 84 ppi (1 fotos)
 - ATB: 121 ppi (6 fotos)
 - TAMBOLAC: 127 ppi (1 fotos)
+- HUCAL: 141 ppi (2 fotos)
 - PROBO: 218 ppi (1 fotos)
 - ESPECIES CENTURION: 226 ppi (32 fotos)
-- HUCAL: 239 ppi (2 fotos)
 - DON MARCOS: 269 ppi (10 fotos)
 - ACAPULCO: 291 ppi (2 fotos)
 - NEOSOL: 291 ppi (2 fotos)
