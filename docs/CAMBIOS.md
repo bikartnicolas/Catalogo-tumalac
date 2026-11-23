@@ -800,3 +800,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.14: Las Brisas: fotos de jugo naranja (430101) y naranja/frutilla (430114).
 - v4.15: VO5 unificada con Hadibell ('HADIBELL Y VO5', 21 productos) para que el código 429032 no ocupe una hoja solo. 119 páginas.
 - v4.16: Nueva marca ABEDUL: mermelada monoporción (430143) con foto. Hadibell y VO5 vuelven a hojas separadas; quitado el código 429032 para que VO5 no tenga hoja de un solo producto. 120 páginas.
+- v4.17: Aldente, Bonavita y Sol Pampeano en hojas separadas. 121 páginas.
