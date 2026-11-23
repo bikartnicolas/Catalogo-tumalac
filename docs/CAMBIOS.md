@@ -766,3 +766,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.80: Agregado Neosol galletitas dulces monoporción x25g (429904) con foto; no estaba en productos.json.
 - v3.81: Agregado Probo morcilla envasada al vacío (418758) con foto; no estaba en productos.json.
 - v3.82: Hoja Sol Pampeano, Bonavita y Aldente ordenada por marca (Aldente, Bonavita, Sol Pampeano). Se agregó data/hojas_orden_por_marca.json para poder hacerlo en otras hojas unificadas.
+- v3.83: Agregados 5 vinos Selada (429213, 429214, 429215, 429216, 429222) y foto de 429223, con fotos de seladawines.com. Hoja nueva 'EON Y SELADA' (Eon y Selada unificadas).
