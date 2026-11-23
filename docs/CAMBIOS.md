@@ -758,4 +758,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.72: Se quita Molto puré de tomate 520 g (427521).
 - v3.73: Dominante (2 arroces) pasa a la hoja de Don Marcos. El Pocillo (5 productos) pasa a la hoja de Lheritier.
 - v3.74: Fotos de Centurión cargadas (429253 gallina, 429254 carne, 429255 verdura); quedan sin foto solo fécula 428155.
-- v3.75: Don Alejandro F.Cocido de pollo 427765 sin foto (placeholder).
+- v3.75: Don Alejandro F.Cocido de pollo 427765 sin foto (placeholder). Se borró también la foto nueva 427765.jpg.

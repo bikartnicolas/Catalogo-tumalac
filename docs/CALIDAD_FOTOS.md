@@ -2,12 +2,12 @@
 
 Generado por `src/build_catalogo.py`. ppi = píxeles reales de la foto original por pulgada en el tamaño en que sale impresa (ideal para papel fotográfico: 300).
 
-- Fotos con imagen en el catálogo: 922
+- Fotos con imagen en el catálogo: 921
 - Mediana: 528 ppi
 - Menos de 100 ppi: 6
 - 100–150 ppi: 12
 - 150–200 ppi: 21
-- 200 o más: 883
+- 200 o más: 882
 
 El remuestreo a 300 ppp con enfoque suave evita el pixelado pero no recupera detalle. Para nitidez real hacen falta fotos nuevas.
 
