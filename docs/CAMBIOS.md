@@ -678,3 +678,7 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - hucalbalanceados.com: Upper Crock criadores 21 kg, cachorros 10 kg (bolsa celeste), adulto raza pequeña 15 kg (bolsa amarilla adulto); Biohas criadores 20 kg.
 - Similares: Master Crock raza pequeña y adultos → bolsa Upper Crock adulto; gatos Upper Crock, gatos urinary y Master Crock urinary → Simpli Crock gatos (misma empresa, la web no tiene esas bolsas); piedras sanitarias 10/20 kg → foto de la web (gato en bandeja sanitaria).
 - Purific Air (lacoopeencasa.coop): pote ropa limpia y lavanda 300 g; neutro → repuesto neutro; pinox → pote ropa limpia; relax → pote lavanda.
+
+## v3.09 — Piedras sanitarias y gatos Crock
+- Piedras sanitarias 10/20 kg: foto de Nico (piedras blancas).
+- Se quitan las fotos de Simpli Crock gatos en Upper Crock gatos, Upper Urinary y Master Crock Urinary (no correspondían); quedan sin foto.
