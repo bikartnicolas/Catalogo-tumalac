@@ -18,7 +18,7 @@ El remuestreo a 300 ppp con enfoque suave evita el pixelado pero no recupera det
 - SULLEG: 222 ppi (2 fotos)
 - ESPECIES CENTURION: 226 ppi (31 fotos)
 - ORLOC: 273 ppi (11 fotos)
-- DOÑA ANA: 286 ppi (2 fotos)
+- DOÑA ANA E INDEPENDENCIA: 286 ppi (2 fotos)
 - PROBO: 289 ppi (2 fotos)
 - ORIETA: 295 ppi (9 fotos)
 - SOBRERO Y CAGNOLO: 302 ppi (4 fotos)

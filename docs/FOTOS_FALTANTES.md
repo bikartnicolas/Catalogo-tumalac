@@ -11,7 +11,7 @@ Productos sin foto: **21**
 | LACTEOS GAUCHITO | 2 |
 | OTROS PRODUCTOS | 2 |
 | ALCAZAR | 1 |
-| DOÑA ANA | 1 |
+| DOÑA ANA E INDEPENDENCIA | 1 |
 | ESPECIES CENTURION | 1 |
 | LA PORTEÑA | 1 |
 | LA TOSCANA Y OLIVE OIL | 1 |
