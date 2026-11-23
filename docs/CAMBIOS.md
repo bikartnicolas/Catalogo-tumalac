@@ -716,3 +716,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.30: 1507 (mayonesa 500 g) y 426193 (mayonesa 3 kg) pasan de VARIOS a la marca NATURA.
 - v3.31: mayonesa Natura 500 g (1507) y 3 kg (426193) con fotos de Nico.
 - v3.32: Cayfar: quitado el fondo gris de 1111, 1112, 1115 y 1116. El Gallego (429550) y Gallardo (428002, marca asignada) quedan unificados en una sola hoja "EL GALLEGO Y GALLARDO"; ambas sin foto (Instagram bloquea el acceso y la búsqueda web no las encontró).
+- v3.33: tomate triturado Gallardo (428002) y El Gallego (429550) con fotos de Nico (marca de agua de PhotoRoom recortada; El Gallego recortado de la escena).
