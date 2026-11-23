@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **110**
+Productos sin foto: **108**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -17,7 +17,6 @@ Productos sin foto: **110**
 | ENTRENUTS | 3 |
 | FELPITA | 3 |
 | TUTTI | 3 |
-| DOÑA PACHA | 2 |
 | FRUTAFIEL | 2 |
 | LA TOSCANA | 2 |
 | LACTEOS GAUCHITO | 2 |
