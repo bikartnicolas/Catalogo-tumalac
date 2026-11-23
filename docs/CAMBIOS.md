@@ -802,3 +802,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.16: Nueva marca ABEDUL: mermelada monoporción (430143) con foto. Hadibell y VO5 vuelven a hojas separadas; quitado el código 429032 para que VO5 no tenga hoja de un solo producto. 120 páginas.
 - v4.17: Aldente, Bonavita y Sol Pampeano en hojas separadas. 121 páginas.
 - v4.18: Encuentro: té (427960) y mate cocido (427961) x25 saquitos con foto; hoja Encuentro debajo de Mañanita y Playadito. Quitado el rótulo 'CONTINUACIÓN' de las hojas. 121 páginas.
+- v4.19: Hoja Ilolay debajo de Manfrey.
