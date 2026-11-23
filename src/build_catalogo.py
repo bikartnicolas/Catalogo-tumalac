@@ -315,6 +315,8 @@ def cabecera(c, seccion):
     c.setFillColor(CARBON); c.setFont('Inter-Bold', 13)
     c.drawRightString(W - M, H - 58, 'CATÁLOGO COMERCIAL')
 
+MOSTRAR_CONTINUACION = False   # rótulo 'CONTINUACIÓN' en hojas siguientes (quitado a pedido de Nico)
+
 def banda(c, y_top, marca, cont=False):
     """Encabezado de marca: acento vertical verde azulado, nombre grande en carbón,
     cantidad de productos a la derecha y línea fina inferior."""
@@ -327,7 +329,7 @@ def banda(c, y_top, marca, cont=False):
     c.setFillColor(CARBON); c.setFont('Inter-Bold', tam)
     c.drawString(x0 + 12, by + 7, nombre)
     xw = x0 + 12 + pdfmetrics.stringWidth(nombre, 'Inter-Bold', tam)
-    if cont:
+    if cont and MOSTRAR_CONTINUACION:
         c.setFillColor(TEAL_DARK); c.setFont('Inter-SemiBold', 8)
         c.drawString(xw + 8, by + 7.5, 'CONTINUACIÓN')
     n = CUENTA.get(marca, 0)

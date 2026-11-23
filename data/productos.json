@@ -17481,5 +17481,39 @@
   ],
   "marca": "ABEDUL",
   "desc_excel": "MERMELADA (V/SABORES) X 108U ABEDUL"
+ },
+ {
+  "orden": 1036,
+  "pagina_original": 47,
+  "seccion_pagina": "CAFE, TE Y YERBA",
+  "codigo": "427960",
+  "nombre": "TE (10U X 25 SAQ) ENCUENTRO",
+  "imagen": "assets/fotos_nuevas/427960.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/427960.jpg",
+  "img_ancho": 368,
+  "img_alto": 342,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "ENCUENTRO",
+  "desc_excel": "TE (10U X 25 SAQ) ENCUENTRO"
+ },
+ {
+  "orden": 1037,
+  "pagina_original": 47,
+  "seccion_pagina": "CAFE, TE Y YERBA",
+  "codigo": "427961",
+  "nombre": "MATE COCIDO (10U X 25 SAQ) ENCUENTRO",
+  "imagen": "assets/fotos_nuevas/427961.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/427961.jpg",
+  "img_ancho": 368,
+  "img_alto": 342,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "ENCUENTRO",
+  "desc_excel": "MATE COCIDO (10U X 25 SAQ) ENCUENTRO"
  }
 ]
