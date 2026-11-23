@@ -697,3 +697,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 ## v3.13 — Borita (fotos de Nico)
 - Suavizante bebé 3 L, jabón Ecodaily 3 L, jabón + toque de suavizante 800 cc (sin el cartel lateral) y 3 L, suavizante tradicional (doypack 900 cc, usado en tradicional 3 L).
 - Falta: detergente Bora 135 cc (428204).
+- v3.14: detergente Bora 135 cc (428204) con foto de Nico. Bora completa.
