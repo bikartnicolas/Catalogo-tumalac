@@ -17464,5 +17464,22 @@
   ],
   "marca": "LAS BRISAS",
   "desc_excel": "JUGO NARANJA/FRUT (4U X 500CC) LAS BRISAS"
+ },
+ {
+  "orden": 1035,
+  "pagina_original": 52,
+  "seccion_pagina": "BEBIDAS / CONDIMENTOS Y ESPECIAS",
+  "codigo": "430143",
+  "nombre": "MERMELADA (V/SABORES) X 108U",
+  "imagen": "assets/fotos_nuevas/430143.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/430143.jpg",
+  "img_ancho": 142,
+  "img_alto": 324,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "ABEDUL",
+  "desc_excel": "MERMELADA (V/SABORES) X 108U ABEDUL"
  }
 ]
