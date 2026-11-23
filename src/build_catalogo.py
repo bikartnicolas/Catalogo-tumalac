@@ -259,6 +259,11 @@ def _agrupar():
         if m.upper() in por_marca: grupos[m].sort(key=lambda p: (p.get('_marca_orig', ''),) + clave(p))
         else: grupos[m].sort(key=clave)
     nombres = sorted((m for m in grupos if m != SIN_MARCA), key=lambda m: m.upper())
+    _hd = ROOT / 'data/hojas_despues_de.json'          # {"hoja": "hoja ancla"}: ubica una hoja justo después de otra
+    if _hd.exists():
+        for h, anc in json.loads(_hd.read_text(encoding='utf-8')).items():
+            if h in nombres and anc in nombres:
+                nombres.remove(h); nombres.insert(nombres.index(anc) + 1, h)
     if SIN_MARCA in grupos: nombres.append(SIN_MARCA)
     return grupos, nombres
 
