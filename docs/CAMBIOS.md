@@ -764,3 +764,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.78: Manguera cristal 430204 con fondo blanco (antes gris).
 - v3.79: Foto de Primer Premio manteca x200g (428675) reemplazada.
 - v3.80: Agregado Neosol galletitas dulces monoporción x25g (429904) con foto; no estaba en productos.json.
+- v3.81: Agregado Probo morcilla envasada al vacío (418758) con foto; no estaba en productos.json.

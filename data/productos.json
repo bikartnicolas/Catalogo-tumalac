@@ -1001,6 +1001,21 @@
   "desc_excel": "PECHERA 3622 PROBO"
  },
  {
+  "orden": 1022,
+  "pagina_original": 6,
+  "seccion_pagina": "LACTEOS / FIAMBRES Y EMBUTIDOS",
+  "codigo": "418758",
+  "nombre": "MORCILLA ENVASADA AL VACIO PROBO",
+  "imagen": "assets/fotos_nuevas/418758.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/418758.jpg",
+  "img_ancho": 230,
+  "img_alto": 458,
+  "posible_recorte": false,
+  "bordes_cortados": [],
+  "marca": "PROBO",
+  "desc_excel": "MORCILLA E/V PROBO"
+ },
+ {
   "orden": 60,
   "pagina_original": 6,
   "seccion_pagina": "LACTEOS / FIAMBRES Y EMBUTIDOS",
