@@ -7206,6 +7206,21 @@
   "desc_excel": "DULCES (16U X 360GR) NEOSOL"
  },
  {
+  "orden": 1021,
+  "pagina_original": 37,
+  "seccion_pagina": "ALMACEN",
+  "codigo": "429904",
+  "nombre": "GALLETITAS DULCES MONOPORCION X 25GR",
+  "imagen": "assets/fotos_nuevas/429904.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/429904.jpg",
+  "img_ancho": 366,
+  "img_alto": 332,
+  "posible_recorte": false,
+  "bordes_cortados": [],
+  "marca": "NEOSOL",
+  "desc_excel": "DULCES MONOPORCION X 25GR NEOSOL"
+ },
+ {
   "orden": 425,
   "pagina_original": 37,
   "seccion_pagina": "ALMACEN",
