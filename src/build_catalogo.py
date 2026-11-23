@@ -64,6 +64,7 @@ if _mu.exists():
     _map = {k.upper(): v for k, v in json.loads(_mu.read_text(encoding='utf-8')).items()}
     for p in datos:
         m_ = (p.get('marca') or '').strip().upper()
+        p['_marca_orig'] = m_
         if m_ in _map: p['marca'] = _map[m_]
 
 # Fotos cortadas de origen: se reemplazan por un placeholder hasta tener foto completa.
@@ -249,7 +250,11 @@ def _agrupar():
     def clave(p):
         c = p['codigo'].strip()
         return (0, int(c), '') if c.isdigit() else (1, 0, c)   # menor a mayor; 'NUEVO INGRESO' al final
-    for m in grupos: grupos[m].sort(key=clave)
+    _po = ROOT / 'data/hojas_orden_por_marca.json'      # hojas unificadas ordenadas por marca (y luego por código)
+    por_marca = {h.upper() for h in json.loads(_po.read_text(encoding='utf-8'))} if _po.exists() else set()
+    for m in grupos:
+        if m.upper() in por_marca: grupos[m].sort(key=lambda p: (p.get('_marca_orig', ''),) + clave(p))
+        else: grupos[m].sort(key=clave)
     nombres = sorted((m for m in grupos if m != SIN_MARCA), key=lambda m: m.upper())
     if SIN_MARCA in grupos: nombres.append(SIN_MARCA)
     return grupos, nombres
