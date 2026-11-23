@@ -278,6 +278,7 @@ def _agrupar():
     return grupos, nombres
 
 CATEGORIAS = {}
+SEPARADORES = False      # hoja separadora por categoría (quitada a pedido de Nico; el orden por categoría se mantiene)
 
 def armar_paginas():
     """UNA MARCA POR HOJA (para poder quitar una marca borrando sus hojas).
@@ -292,7 +293,7 @@ def armar_paginas():
     cat_de = {h: cat for cat, hojas in CATEGORIAS.items() for h in hojas}
     cat_actual = None
     for m in nombres:
-        if CATEGORIAS and cat_de.get(m) != cat_actual and m in cat_de:
+        if SEPARADORES and CATEGORIAS and cat_de.get(m) != cat_actual and m in cat_de:
             cat_actual = cat_de[m]
             pags.append(('__CAT__', (cat_actual, [h for h in CATEGORIAS[cat_actual] if h in grupos])))
         prods = grupos[m]

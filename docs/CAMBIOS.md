@@ -791,3 +791,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.05: Quitado fécula de maíz Centurión (428155).
 - v4.06: Hoja 4 CONDES ubicada debajo de la hoja Don Alejandro.
 - v4.07: Hojas agrupadas por categoría (data/categorias.json) con hoja separadora por categoría: 14 categorías, 133 páginas.
+- v4.08: Quitadas las hojas separadoras de categoría (el orden por categoría se mantiene). Samantha va con La Porteña en Hogar y bazar. El Pocillo vuelve a hoja propia dentro de Infusiones. Lheritier queda como estaba. 119 páginas.

@@ -26,5 +26,5 @@ El remuestreo a 300 ppp con enfoque suave evita el pixelado pero no recupera det
 - FRIGORIFICO 73: 325 ppi (2 fotos)
 - COLOSAL: 330 ppi (2 fotos)
 - DON MARCOS, MERECIDO, PERSEGUIDO Y DOMINANTE: 332 ppi (15 fotos)
+- LHERITIER: 341 ppi (46 fotos)
 - ILOLAY: 345 ppi (4 fotos)
-- LHERITIER: 351 ppi (51 fotos)
