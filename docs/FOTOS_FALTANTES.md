@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **57**
+Productos sin foto: **56**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -12,6 +12,7 @@ Productos sin foto: **57**
 | DON ALEJANDRO | 4 |
 | ESPECIES CENTURION | 4 |
 | TUTTI | 3 |
+| LA PORTEÑA | 2 |
 | LACTEOS GAUCHITO | 2 |
 | MAFALDA | 2 |
 | NEOSOL | 2 |
@@ -20,10 +21,7 @@ Productos sin foto: **57**
 | SULLEG | 2 |
 | ALCAZAR | 1 |
 | DOÑA ANA | 1 |
-| LA PORTEÑA | 1 |
 | LA TOSCANA | 1 |
-| LA VIRGINIA | 1 |
-| LEKEMEYER | 1 |
 | MERECIDO | 1 |
 | MI CHIFUS | 1 |
 | MIRACOLO | 1 |

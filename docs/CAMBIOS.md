@@ -738,3 +738,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.52: quitada la marca Doña Pacha (hoja completa).
 - v3.53: Entrenuts completa: pasta de maní proteica (428964) y con sal marina (428963) con fotos de Nico; ghee 150 g (428969) usa la foto del ghee 300 g a escala 0.8.
 - v3.54: Genser sal fina dietética 90 g (428997) con foto de Nico.
+- v3.55: quitada la marca Ladysoft (toalla femenina 430079). Cappuccino La Virginia tradicional 10 sobres (757) con foto de Nico (banner naranja de la derecha recortado). Lekemeyer (corta queso cromado 430160) pasa a la hoja de La Porteña.

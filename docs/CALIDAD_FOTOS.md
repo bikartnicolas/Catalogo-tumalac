@@ -14,7 +14,6 @@ El remuestreo a 300 ppp con enfoque suave evita el pixelado pero no recupera det
 ## Marcas con las fotos más blandas (mediana ppi)
 
 - DOÑA ANA: 67 ppi (1 fotos)
-- LEKEMEYER: 69 ppi (1 fotos)
 - LACTEOS GAUCHITO: 71 ppi (2 fotos)
 - SULLEG: 84 ppi (1 fotos)
 - ATB: 121 ppi (6 fotos)
@@ -28,3 +27,4 @@ El remuestreo a 300 ppp con enfoque suave evita el pixelado pero no recupera det
 - SOBRERO Y CAGNOLO: 302 ppi (4 fotos)
 - DOMINANTE: 304 ppi (2 fotos)
 - CANALE: 318 ppi (3 fotos)
+- FRIGORIFICO 73: 325 ppi (2 fotos)
