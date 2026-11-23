@@ -2,12 +2,12 @@
 
 Generado por `src/build_catalogo.py`. ppi = píxeles reales de la foto original por pulgada en el tamaño en que sale impresa (ideal para papel fotográfico: 300).
 
-- Fotos con imagen en el catálogo: 914
+- Fotos con imagen en el catálogo: 916
 - Mediana: 528 ppi
 - Menos de 100 ppi: 6
 - 100–150 ppi: 12
 - 150–200 ppi: 21
-- 200 o más: 875
+- 200 o más: 877
 
 El remuestreo a 300 ppp con enfoque suave evita el pixelado pero no recupera detalle. Para nitidez real hacen falta fotos nuevas.
 
@@ -15,9 +15,9 @@ El remuestreo a 300 ppp con enfoque suave evita el pixelado pero no recupera det
 
 - DOÑA ANA: 67 ppi (1 fotos)
 - LACTEOS GAUCHITO: 71 ppi (2 fotos)
-- SULLEG: 84 ppi (1 fotos)
 - ATB: 121 ppi (6 fotos)
 - PROBO: 218 ppi (1 fotos)
+- SULLEG: 222 ppi (2 fotos)
 - ESPECIES CENTURION: 225 ppi (28 fotos)
 - DON MARCOS: 269 ppi (13 fotos)
 - ORLOC: 273 ppi (11 fotos)
