@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **80**
+Productos sin foto: **79**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -26,7 +26,6 @@ Productos sin foto: **80**
 | SULLEG | 2 |
 | ALCAZAR | 1 |
 | DOÑA ANA | 1 |
-| EXTRALIMP | 1 |
 | FRIGORIFICO 73 | 1 |
 | GENSER | 1 |
 | GENTLEMAN | 1 |
