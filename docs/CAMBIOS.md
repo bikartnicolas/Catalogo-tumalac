@@ -809,3 +809,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.23: Azúcar Doña Ana (428667): foto nueva recortada sobre blanco.
 - v4.24: Lácteos Gauchito: agregado queso sardo sin pintar (167) con foto.
 - v4.25: Manfrey: leche sachet entera (30110) y descremada (429756) x 1 lt con foto.
+- v4.26: Gauchito: fotos de sardo pintado (166) y sbrinz (267) reemplazadas por versiones de mayor resolución; nombre del sbrinz corregido (salía 'QUESO SBRINZ EL').

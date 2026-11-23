@@ -5,15 +5,14 @@ Generado por `src/build_catalogo.py`. ppi = píxeles reales de la foto original 
 - Fotos con imagen en el catálogo: 940
 - Mediana: 532 ppi
 - Menos de 100 ppi: 1
-- 100–150 ppi: 13
+- 100–150 ppi: 11
 - 150–200 ppi: 21
-- 200 o más: 905
+- 200 o más: 907
 
 El remuestreo a 300 ppp con enfoque suave evita el pixelado pero no recupera detalle. Para nitidez real hacen falta fotos nuevas.
 
 ## Marcas con las fotos más blandas (mediana ppi)
 
-- LACTEOS GAUCHITO: 102 ppi (3 fotos)
 - ATB: 121 ppi (6 fotos)
 - ESPECIES CENTURION: 226 ppi (31 fotos)
 - ORLOC: 273 ppi (11 fotos)
@@ -28,3 +27,4 @@ El remuestreo a 300 ppp con enfoque suave evita el pixelado pero no recupera det
 - DON MARCOS, MERECIDO, PERSEGUIDO Y DOMINANTE: 332 ppi (15 fotos)
 - LHERITIER: 341 ppi (46 fotos)
 - ILOLAY: 345 ppi (4 fotos)
+- LA PORTEÑA: 362 ppi (100 fotos)
