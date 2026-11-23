@@ -389,6 +389,7 @@ ESCALA_FOTOS = {k: v for k, v in json.loads(_ef.read_text(encoding='utf-8')).ite
 def foto_nueva(p):
     """Devuelve (ruta, ancho_px, alto_px) de la foto nueva del producto (recortada y lista), o None."""
     cod = p['codigo'].strip()
+    if cod.upper().startswith('NUEVO'): cod = f"NUEVO_{p['orden']}"   # sin código: la foto se llama NUEVO_<orden>.jpg
     if cod in _cache_fotos: return _cache_fotos[cod]
     res = None
     for ext in ('jpg', 'jpeg', 'png', 'JPG', 'JPEG', 'PNG'):
