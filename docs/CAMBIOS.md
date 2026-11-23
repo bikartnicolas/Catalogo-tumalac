@@ -784,3 +784,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.98: Inysa: fondo gris eliminado en las 9 fotos (427512, 427513, 427514, 428892 a 428897).
 - v3.99: La Porteña: fotos nuevas de franela frizada (424598) y rejilla pabilo doble especial (424714).
 - v4.00: Macetas (430236 a 430242): fondo gris eliminado en las fotos. Rejillas americana (424690) y cocina doble pesada (424692): pendiente quitar marcas de terceros de las fotos.
+- v4.01: Rejilla cocina doble pesada (424692): foto nueva de La Porteña con su propia etiqueta (reemplaza la de Home Care). Pendiente: rejilla americana (424690) con etiqueta de Carrefour.
