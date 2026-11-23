@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **42**
+Productos sin foto: **40**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -13,7 +13,6 @@ Productos sin foto: **42**
 | TUTTI | 3 |
 | LA PORTEÑA | 2 |
 | LACTEOS GAUCHITO | 2 |
-| PLAYADITO | 2 |
 | SULLEG | 2 |
 | ALCAZAR | 1 |
 | DOÑA ANA | 1 |
