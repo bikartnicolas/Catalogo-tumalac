@@ -17022,5 +17022,175 @@
   ],
   "marca": "I LOVE BICARBONATO",
   "desc_excel": "PERCARBONATO (30U X 40GR) ILOVE BICARBONATO"
+ },
+ {
+  "orden": 1007,
+  "pagina_original": 14,
+  "seccion_pagina": "DULCE",
+  "codigo": "424822",
+  "nombre": "FLAN VAINILLA X 1KG ORLOC",
+  "imagen": "assets/products/p14_0151.jpg",
+  "imagen_limpia": "assets/products_clean/p14_0151.jpg",
+  "img_ancho": 222,
+  "img_alto": 332,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "ORLOC",
+  "desc_excel": "FLAN VAINILLA X 1KG ORLOC"
+ },
+ {
+  "orden": 1008,
+  "pagina_original": 14,
+  "seccion_pagina": "DULCE",
+  "codigo": "426182",
+  "nombre": "POSTRE VAINILLA X 1 KG ORLOC",
+  "imagen": "assets/products/p14_0151.jpg",
+  "imagen_limpia": "assets/products_clean/p14_0151.jpg",
+  "img_ancho": 222,
+  "img_alto": 332,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "ORLOC",
+  "desc_excel": "POSTRE VAINILLA X 1 KG ORLOC"
+ },
+ {
+  "orden": 1009,
+  "pagina_original": 14,
+  "seccion_pagina": "DULCE",
+  "codigo": "428457",
+  "nombre": "FLAN VAINILLA DIETETICO X 1KG ORLOC",
+  "imagen": "assets/products/p14_0151.jpg",
+  "imagen_limpia": "assets/products_clean/p14_0151.jpg",
+  "img_ancho": 222,
+  "img_alto": 332,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "ORLOC",
+  "desc_excel": "FLAN VAINILLA DIETETICO X 1KG ORLOC"
+ },
+ {
+  "orden": 1010,
+  "pagina_original": 14,
+  "seccion_pagina": "DULCE",
+  "codigo": "428725",
+  "nombre": "POSTRE CHOCOLATE X 1KG ORLOC",
+  "imagen": "assets/products/p14_0151.jpg",
+  "imagen_limpia": "assets/products_clean/p14_0151.jpg",
+  "img_ancho": 222,
+  "img_alto": 332,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "ORLOC",
+  "desc_excel": "POSTRE CHOCOLATE X 1KG ORLOC"
+ },
+ {
+  "orden": 1011,
+  "pagina_original": 14,
+  "seccion_pagina": "DULCE",
+  "codigo": "428726",
+  "nombre": "GELATINA CEREZA X 1KG ORLOC",
+  "imagen": "assets/products/p14_0151.jpg",
+  "imagen_limpia": "assets/products_clean/p14_0151.jpg",
+  "img_ancho": 222,
+  "img_alto": 332,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "ORLOC",
+  "desc_excel": "GELATINA CEREZA X 1KG ORLOC"
+ },
+ {
+  "orden": 1012,
+  "pagina_original": 14,
+  "seccion_pagina": "DULCE",
+  "codigo": "428727",
+  "nombre": "GELATINA DURAZNO X 1KG ORLOC",
+  "imagen": "assets/products/p14_0151.jpg",
+  "imagen_limpia": "assets/products_clean/p14_0151.jpg",
+  "img_ancho": 222,
+  "img_alto": 332,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "ORLOC",
+  "desc_excel": "GELATINA DURAZNO X 1KG ORLOC"
+ },
+ {
+  "orden": 1013,
+  "pagina_original": 14,
+  "seccion_pagina": "DULCE",
+  "codigo": "428728",
+  "nombre": "GELATINA ANANA X 1KG ORLOC",
+  "imagen": "assets/products/p14_0151.jpg",
+  "imagen_limpia": "assets/products_clean/p14_0151.jpg",
+  "img_ancho": 222,
+  "img_alto": 332,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "ORLOC",
+  "desc_excel": "GELATINA ANANA X 1KG ORLOC"
+ },
+ {
+  "orden": 1014,
+  "pagina_original": 14,
+  "seccion_pagina": "DULCE",
+  "codigo": "428729",
+  "nombre": "GELATINA DIET FRUTILLA X 1KG ORLOC",
+  "imagen": "assets/products/p14_0151.jpg",
+  "imagen_limpia": "assets/products_clean/p14_0151.jpg",
+  "img_ancho": 222,
+  "img_alto": 332,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "ORLOC",
+  "desc_excel": "GELATINA DIET FRUTILLA X 1KG ORLOC"
+ },
+ {
+  "orden": 1015,
+  "pagina_original": 14,
+  "seccion_pagina": "DULCE",
+  "codigo": "428730",
+  "nombre": "GELATINA DIET CEREZA X 1KG ORLOC",
+  "imagen": "assets/products/p14_0151.jpg",
+  "imagen_limpia": "assets/products_clean/p14_0151.jpg",
+  "img_ancho": 222,
+  "img_alto": 332,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "ORLOC",
+  "desc_excel": "GELATINA DIET CEREZA X 1KG ORLOC"
+ },
+ {
+  "orden": 1016,
+  "pagina_original": 14,
+  "seccion_pagina": "DULCE",
+  "codigo": "428951",
+  "nombre": "CACAO DULCE X 1KG ORLOC",
+  "imagen": "assets/products/p14_0151.jpg",
+  "imagen_limpia": "assets/products_clean/p14_0151.jpg",
+  "img_ancho": 222,
+  "img_alto": 332,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "ORLOC",
+  "desc_excel": "CACAO DULCE X 1KG ORLOC"
  }
 ]

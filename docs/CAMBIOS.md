@@ -712,3 +712,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.26: Natural Tost (7 productos "NUEVO INGRESO") con fotos de la web de Marinozzi, fondo verde quitado; el armado ahora busca la foto de los productos sin código como `NUEVO_<orden>.jpg`. Quitados los 3 productos ENA (427041, 427042, 427071) y el caldo de verdura Molto (127).
 - v3.27: quitada la marca Taragüí (hoja completa).
 - v3.28: quitada la marca Tambolac (hoja completa).
+- v3.29: Orloc x 1 kg: se agregaron 10 productos de la lista de precios (424822, 426182, 428457, 428725–428730, 428951) y fotos de la tienda El Criollo para todos menos cacao dulce (428951, sin foto). 428724 flan chocolate con foto nueva. Flan vainilla dietético usa la foto del flan vainilla; gelatina de anana usa la foto de la bolsa de 5 kg (no hay de 1 kg).
