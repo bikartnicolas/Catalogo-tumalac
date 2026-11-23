@@ -783,3 +783,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.97: Foto del fiambre cocido de pollo Don Alejandro (427765) cargada (extremo inferior completado). Hoja de Don Marcos ahora se titula 'DON MARCOS, MERECIDO, PERSEGUIDO Y DOMINANTE'. Quitado 427765 de sin_foto.json.
 - v3.98: Inysa: fondo gris eliminado en las 9 fotos (427512, 427513, 427514, 428892 a 428897).
 - v3.99: La Porteña: fotos nuevas de franela frizada (424598) y rejilla pabilo doble especial (424714).
+- v4.00: Macetas (430236 a 430242): fondo gris eliminado en las fotos. Rejillas americana (424690) y cocina doble pesada (424692): pendiente quitar marcas de terceros de las fotos.
