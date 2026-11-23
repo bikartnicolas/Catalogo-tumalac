@@ -805,3 +805,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.19: Hoja Ilolay debajo de Manfrey.
 - v4.20: Hoja Sol Pampeano debajo de Bonavita.
 - v4.21: Hoja Genser debajo de Celusal.
+- v4.22: Rejilla americana (424690): foto nueva sin etiqueta de terceros.
