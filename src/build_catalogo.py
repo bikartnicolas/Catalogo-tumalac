@@ -247,8 +247,11 @@ def _agrupar():
             if k in vistos: continue          # repetido en el catálogo original
             vistos.add(k)
         grupos.setdefault((p.get('marca') or '').strip() or SIN_MARCA, []).append(p)
+    _om = ROOT / 'data/orden_despues_de.json'          # {"código": "código ancla"}: ubica un producto justo después de otro
+    despues = json.loads(_om.read_text(encoding='utf-8')) if _om.exists() else {}
     def clave(p):
         c = p['codigo'].strip()
+        if c in despues and despues[c].isdigit(): return (0, int(despues[c]), '~')
         return (0, int(c), '') if c.isdigit() else (1, 0, c)   # menor a mayor; 'NUEVO INGRESO' al final
     _po = ROOT / 'data/hojas_orden_por_marca.json'      # hojas unificadas ordenadas por marca (y luego por código)
     por_marca = {h.upper() for h in json.loads(_po.read_text(encoding='utf-8'))} if _po.exists() else set()

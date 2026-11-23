@@ -776,3 +776,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.90: Genser y Celusal vuelven a ser hojas separadas (Celusal 9 productos, Genser 6). El 429083 (sal salero sport, Genser) pasa de Celusal a Genser.
 - v3.91: Fotos Don Alejandro: bondiola (428939) y salchicha x190g (430278) recortadas de flyers. Fiambre cocido de pollo (427765) sigue sin foto: la foto enviada está cortada abajo por el guante.
 - v3.92: Quitada la hoja LIMPIALIN (2 lavandinas: 428528, 428529).
+- v3.93: Manfrey: queso untable azul (428731) ubicado junto a los otros untables (data/orden_despues_de.json). Quitado Rocío vegetal clásico Natura (427633). Foto de la salchicha Don Alejandro (430278) rehecha: solo el paquete, enderezado.
