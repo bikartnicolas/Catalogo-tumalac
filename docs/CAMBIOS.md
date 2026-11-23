@@ -737,3 +737,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.51: La Toscana aceituna verde frasco (429008) con foto de Nico.
 - v3.52: quitada la marca Doña Pacha (hoja completa).
 - v3.53: Entrenuts completa: pasta de maní proteica (428964) y con sal marina (428963) con fotos de Nico; ghee 150 g (428969) usa la foto del ghee 300 g a escala 0.8.
+- v3.54: Genser sal fina dietética 90 g (428997) con foto de Nico.
