@@ -731,3 +731,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.45: Guadix (espátula 430153, pinza ensalada 430194, espumadera 430212, pinza para hielo 430193) con fotos de Nico y unida a la hoja de La Porteña. La pinza para hielo usa la foto de una pinza de pasta (similar).
 - v3.46: Has: criadores premium 24% 20 kg (428909, con la foto de Adultos premium 24%, de la misma línea) y criadores 18% 20 kg (428918) con fotos de Nico. Quedan sin foto Has cachorros (428919) y gatos (428920).
 - v3.47: Has: gatos pescado (428920) y cachorros clásico (428919) con fotos de Nico (la bolsa de cachorros se recortó de una placa promocional). Hucal y Has se unen a la hoja de Upper Crock, Biohas y Chasque ("UPPER CROCK, BIOHAS, CHASQUE, HUCAL Y HAS", 14 productos). I Love Bicarbonato se une a Multimax ("MULTIMAX E I LOVE BICARBONATO").
+- v3.48: Ilolay queso untable monoporción x 108 u (541) con foto de Nico.

@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **63**
+Productos sin foto: **62**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -23,7 +23,6 @@ Productos sin foto: **63**
 | ALCAZAR | 1 |
 | DOÑA ANA | 1 |
 | GENSER | 1 |
-| ILOLAY | 1 |
 | LA PORTEÑA | 1 |
 | LA VIRGINIA | 1 |
 | LEKEMEYER | 1 |
