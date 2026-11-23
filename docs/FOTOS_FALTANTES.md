@@ -17,7 +17,7 @@ Productos sin foto: **40**
 | ALCAZAR | 1 |
 | DOÑA ANA | 1 |
 | INYSA | 1 |
-| LA TOSCANA | 1 |
+| LA TOSCANA Y OLIVE OIL | 1 |
 | NEOSOL | 1 |
 | ORLOC | 1 |
 | POOPY PETS | 1 |
