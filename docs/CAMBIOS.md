@@ -774,3 +774,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.88: Herbal: fotos del sardo (424048) y agregado queso tybo Herbal (427599) con foto. Quitados Enaccion colágeno complex limonada (427039) y 230027 (avena instantánea).
 - v3.89: Creada la marca SMUDIS (428377) y unificada con Tutti en la hoja 'TUTTI Y SMUDIS' (10 productos).
 - v3.90: Genser y Celusal vuelven a ser hojas separadas (Celusal 9 productos, Genser 6). El 429083 (sal salero sport, Genser) pasa de Celusal a Genser.
+- v3.91: Fotos Don Alejandro: bondiola (428939) y salchicha x190g (430278) recortadas de flyers. Fiambre cocido de pollo (427765) sigue sin foto: la foto enviada está cortada abajo por el guante.
