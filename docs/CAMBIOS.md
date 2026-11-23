@@ -700,3 +700,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.14: detergente Bora 135 cc (428204) con foto de Nico. Bora completa.
 - v3.15: se quita la marca Desticlor (pedido de Nico).
 - v3.16: arroz Dominante 1 kg y 500 g (fotos de Nico; el de 500 g al 80 % para que se vea más chico). Dominante completa.
+- v3.17: se quita el cóctel 4 frutas Dos Santos Pereira (213), su única hoja (pedido de Nico).
