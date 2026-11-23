@@ -724,3 +724,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.38: Frigorífico 73: panceta salada (429866) con foto del catálogo del proveedor y agregado jamón crudo (428673, de la lista de precios) con su foto.
 - v3.39: Frutafiel completa: gaseosa sabor naranja 3 L (429301) y cola 3 L (429302), fotos de Nico.
 - v3.40: Gentleman peras en mitades (429025) con foto de Nico.
+- v3.41: Gentleman y Acapulco comparten hoja ("GENTLEMAN Y ACAPULCO"); Upper Crock y Biohas comparten hoja ("UPPER CROCK Y BIOHAS"). Cara de Perro (429212): quitado el fondo de la foto. Observación: la botella de la foto dice Cabernet Sauvignon y el producto es Malbec.
