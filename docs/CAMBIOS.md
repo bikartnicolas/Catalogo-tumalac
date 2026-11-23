@@ -745,3 +745,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.59: Merecido (429889) y Perseguido (429883, 429885) pasan a la hoja de Don Marcos (15 productos). Fotos de Nico: Merecido con su foto (con el plato de arroz), Perseguido 1 kg con la bolsa Don Marcos doble Carolina 1 kg y 500 g con la Don Marcos parboil (similares).
 - v3.60: quitada la marca Miracolo (polenta 429569).
 - v3.61: Mi Chifus (428922) con foto de Nico y pasa a la hoja de Upper Crock/Hucal/Has, junto a las piedras sanitarias (18 productos). Neosol galletitas dulces 360 g (429903) con foto de Nico.
+- v3.62: Olive Oil aceite de oliva 500 cc (430201) con foto de Nico, fondo quitado.
