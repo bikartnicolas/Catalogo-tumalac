@@ -746,3 +746,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.60: quitada la marca Miracolo (polenta 429569).
 - v3.61: Mi Chifus (428922) con foto de Nico y pasa a la hoja de Upper Crock/Hucal/Has, junto a las piedras sanitarias (18 productos). Neosol galletitas dulces 360 g (429903) con foto de Nico.
 - v3.62: Olive Oil aceite de oliva 500 cc (430201) con foto de Nico, fondo quitado.
+- v3.63: Aldente y Bonavita pasan a la hoja de Sol Pampeano (16 productos, hoja "Sol Pampeano, Bonavita y Aldente"). 131 páginas.
