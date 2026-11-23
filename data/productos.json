@@ -17413,5 +17413,22 @@
   ],
   "marca": "ALCO",
   "desc_excel": "DURAZNO MITADES (12U X 820GR)"
+ },
+ {
+  "orden": 1032,
+  "pagina_original": 37,
+  "seccion_pagina": "ALMACEN",
+  "codigo": "428973",
+  "nombre": "F. COC PTA CERDO CUERO (BOLON) (101) 4 CONDES",
+  "imagen": "assets/fotos_nuevas/428973.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/428973.jpg",
+  "img_ancho": 294,
+  "img_alto": 334,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "4 CONDES",
+  "desc_excel": "F. COC PTA CERDO CUERO (BOLON) (101) 4 CONDES"
  }
 ]
