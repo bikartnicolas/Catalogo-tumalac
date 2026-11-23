@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **103**
+Productos sin foto: **101**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -12,7 +12,6 @@ Productos sin foto: **103**
 | ATB | 4 |
 | GUADIX | 4 |
 | HAS | 4 |
-| ELEGANTE | 3 |
 | ENTRENUTS | 3 |
 | FELPITA | 3 |
 | TUTTI | 3 |
@@ -30,6 +29,7 @@ Productos sin foto: **103**
 | DOÑA ANA | 1 |
 | DOÑA AURORA | 1 |
 | EL GALLEGO | 1 |
+| ELEGANTE | 1 |
 | EON | 1 |
 | EXTRALIMP | 1 |
 | FRIGORIFICO 73 | 1 |
