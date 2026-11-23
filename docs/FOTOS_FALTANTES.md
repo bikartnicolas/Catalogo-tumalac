@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **40**
+Productos sin foto: **37**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -19,11 +19,8 @@ Productos sin foto: **40**
 | INYSA | 1 |
 | LA TOSCANA Y OLIVE OIL | 1 |
 | NEOSOL | 1 |
-| ORLOC | 1 |
-| POOPY PETS | 1 |
 | PROBO | 1 |
 | SELADA | 1 |
-| SKIP | 1 |
 | SUKA | 1 |
 | TECNOCOM | 1 |
 | VERITAS | 1 |
