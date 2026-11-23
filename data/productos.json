@@ -17210,5 +17210,56 @@
   ],
   "marca": "FRIGORIFICO 73",
   "desc_excel": "JAMON CRUDO FRIGORIFICO 73"
+ },
+ {
+  "orden": 1018,
+  "pagina_original": 2,
+  "seccion_pagina": "LACTEOS",
+  "codigo": "129",
+  "nombre": "LECHE POLVO SOBRE (8U X 30U) ILOLAY",
+  "imagen": "assets/products/p02_0004.jpg",
+  "imagen_limpia": "assets/products_clean/p02_0004.jpg",
+  "img_ancho": 326,
+  "img_alto": 240,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "derecha"
+  ],
+  "marca": "ILOLAY",
+  "desc_excel": "LECHE POLVO SOBRE (8U X 30U) ILOLAY"
+ },
+ {
+  "orden": 1019,
+  "pagina_original": 2,
+  "seccion_pagina": "LACTEOS",
+  "codigo": "186",
+  "nombre": "Q.RALLADO (4U X 100U X 8G) ILOLAY",
+  "imagen": "assets/products/p02_0004.jpg",
+  "imagen_limpia": "assets/products_clean/p02_0004.jpg",
+  "img_ancho": 326,
+  "img_alto": 240,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "derecha"
+  ],
+  "marca": "ILOLAY",
+  "desc_excel": "Q.RALLADO (4U X 100U X 8G) ILOLAY"
+ },
+ {
+  "orden": 1020,
+  "pagina_original": 2,
+  "seccion_pagina": "LACTEOS",
+  "codigo": "380",
+  "nombre": "DULCE LECHE MONOP X 108U ILOLAY",
+  "imagen": "assets/products/p02_0004.jpg",
+  "imagen_limpia": "assets/products_clean/p02_0004.jpg",
+  "img_ancho": 326,
+  "img_alto": 240,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "derecha"
+  ],
+  "marca": "ILOLAY",
+  "desc_excel": "DULCE LECHE MONOP X 108U ILOLAY"
  }
 ]
