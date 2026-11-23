@@ -725,3 +725,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.39: Frutafiel completa: gaseosa sabor naranja 3 L (429301) y cola 3 L (429302), fotos de Nico.
 - v3.40: Gentleman peras en mitades (429025) con foto de Nico.
 - v3.41: Gentleman y Acapulco comparten hoja ("GENTLEMAN Y ACAPULCO"); Upper Crock y Biohas comparten hoja ("UPPER CROCK Y BIOHAS"). Cara de Perro (429212): quitado el fondo de la foto. Observación: la botella de la foto dice Cabernet Sauvignon y el producto es Malbec.
+- v3.42: Chasque se une a la hoja de Upper Crock y Biohas ("UPPER CROCK, BIOHAS Y CHASQUE"); Cóndor (cepillos dentales 430158 y 430159) pasa a la hoja de La Porteña.
