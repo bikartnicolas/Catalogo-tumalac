@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **122**
+Productos sin foto: **121**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -44,7 +44,6 @@ Productos sin foto: **122**
 | GENTLEMAN | 1 |
 | GOLDEN SAFT | 1 |
 | ILOLAY | 1 |
-| INDEPENDENCIA | 1 |
 | LA PORTEÑA | 1 |
 | LA VIRGINIA | 1 |
 | LEKEMEYER | 1 |

@@ -687,3 +687,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - Upper Crock: criadores 21 kg, gatos 10 kg, urinary, adultos (en adulto raza pequeña 15 kg).
 - Master Crock adulto small breed 15 kg: raza pequeña 15 kg y adultos 20 kg.
 - Master Crock urinary (428912) sigue sin foto.
+
+## v3.11 — Azúcar Independencia
+- Foto de Nico (429974); se borraron los carteles de oferta/precio de arriba y se dejó solo la bolsa.
