@@ -747,3 +747,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.61: Mi Chifus (428922) con foto de Nico y pasa a la hoja de Upper Crock/Hucal/Has, junto a las piedras sanitarias (18 productos). Neosol galletitas dulces 360 g (429903) con foto de Nico.
 - v3.62: Olive Oil aceite de oliva 500 cc (430201) con foto de Nico, fondo quitado.
 - v3.63: Aldente y Bonavita pasan a la hoja de Sol Pampeano (16 productos, hoja "Sol Pampeano, Bonavita y Aldente"). 131 páginas.
+- v3.64: Inysa con fotos de Nico (vinagre 427514, aceto 428894, aceite de maíz 427513, queso rallado 428895, sal 427512), fondo gris quitado; azúcar 428897 sigue sin foto. Molto pasa a la hoja de Canale (4 productos). Quedan 42 sin foto.

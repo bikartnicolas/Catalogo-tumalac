@@ -2,11 +2,10 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **47**
+Productos sin foto: **42**
 
 | Marca | Productos sin foto |
 |---|---|
-| INYSA | 6 |
 | OTROS PRODUCTOS | 6 |
 | ATB | 4 |
 | DON ALEJANDRO | 4 |
@@ -18,6 +17,7 @@ Productos sin foto: **47**
 | SULLEG | 2 |
 | ALCAZAR | 1 |
 | DOÑA ANA | 1 |
+| INYSA | 1 |
 | LA TOSCANA | 1 |
 | NEOSOL | 1 |
 | ORLOC | 1 |
