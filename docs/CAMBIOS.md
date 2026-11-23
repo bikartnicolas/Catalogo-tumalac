@@ -754,3 +754,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.68: Suka rallador plano (430215) con foto de Nico; pasa a la hoja de La Porteña.
 - v3.69: Sulleg papel higiénico x 6 (430070) con foto de Nico. Tecnocom manguera 15 m (430202) con foto de Nico; pasa a la hoja de La Porteña.
 - v3.70: Tutti Sports isotónicas (cool blue 428738, frutas tropicales 428737, manzana 428736) con fotos de Nico. Tuy pasa a la hoja de La Virginia. Quedan 31 sin foto.
+- v3.71: Se quitan los productos 424624 (Mr. Trapo piso gris LP), 426298 y 427137 (aceites de oliva Cocinero) y 420015 (durazno en mitades 820 g). Veritas protector labial con manteca de cacao (428773) con foto de Nico. Quedan 27 sin foto.
