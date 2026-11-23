@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **81**
+Productos sin foto: **79**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -19,7 +19,6 @@ Productos sin foto: **81**
 | LA TOSCANA | 2 |
 | LACTEOS GAUCHITO | 2 |
 | MAFALDA | 2 |
-| NATURA | 2 |
 | NEOSOL | 2 |
 | PERSEGUIDO | 2 |
 | PLAYADITO | 2 |
