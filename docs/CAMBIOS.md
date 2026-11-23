@@ -705,3 +705,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.19: quitada marca DSG.
 - v3.20: Dulxelitos completa (web oficial): papas sabor serrano/pizza con foto de las clásicas 1 kg, maíz inflado 80 g y 180 g con la bolsa de 80 g (180 g a escala 1.0, 80 g a 0.8).
 - v3.21: Elegante: papel higiénico 6U simple hoja (430072) y premium 4U doble hoja (430073) con fotos de Nico.
+- v3.22: Elegante rollo de cocina (430071) con foto de Nico. Elegante completa.

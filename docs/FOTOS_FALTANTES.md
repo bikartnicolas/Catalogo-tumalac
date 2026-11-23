@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **101**
+Productos sin foto: **100**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -29,7 +29,6 @@ Productos sin foto: **101**
 | DOÑA ANA | 1 |
 | DOÑA AURORA | 1 |
 | EL GALLEGO | 1 |
-| ELEGANTE | 1 |
 | EON | 1 |
 | EXTRALIMP | 1 |
 | FRIGORIFICO 73 | 1 |
