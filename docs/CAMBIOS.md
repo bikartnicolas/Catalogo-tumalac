@@ -698,3 +698,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - Suavizante bebé 3 L, jabón Ecodaily 3 L, jabón + toque de suavizante 800 cc (sin el cartel lateral) y 3 L, suavizante tradicional (doypack 900 cc, usado en tradicional 3 L).
 - Falta: detergente Bora 135 cc (428204).
 - v3.14: detergente Bora 135 cc (428204) con foto de Nico. Bora completa.
+- v3.15: se quita la marca Desticlor (pedido de Nico).
