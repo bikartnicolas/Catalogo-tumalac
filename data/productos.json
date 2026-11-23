@@ -17396,5 +17396,22 @@
   ],
   "marca": "ILOLAY",
   "desc_excel": "DULCE LECHE MONOP X 108U ILOLAY"
+ },
+ {
+  "orden": 1031,
+  "pagina_original": 37,
+  "seccion_pagina": "ALMACEN",
+  "codigo": "430012",
+  "nombre": "ALCO DURAZNO MITADES X 820GR",
+  "imagen": "assets/fotos_nuevas/430012.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/430012.jpg",
+  "img_ancho": 294,
+  "img_alto": 334,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "ALCO",
+  "desc_excel": "DURAZNO MITADES (12U X 820GR)"
  }
 ]

@@ -786,3 +786,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.00: Macetas (430236 a 430242): fondo gris eliminado en las fotos. Rejillas americana (424690) y cocina doble pesada (424692): pendiente quitar marcas de terceros de las fotos.
 - v4.01: Rejilla cocina doble pesada (424692): foto nueva de La Porteña con su propia etiqueta (reemplaza la de Home Care). Pendiente: rejilla americana (424690) con etiqueta de Carrefour.
 - v4.02: Rejilla pabilo doble especial (424714): foto nueva. Hoja Alcazar ahora titulada 'ALCAZAR Y MENOYO'.
+- v4.03: Alco: foto nueva del cóctel de fruta (430011) y producto nuevo durazno mitades (430012).
