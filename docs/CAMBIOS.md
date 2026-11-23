@@ -793,3 +793,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.07: Hojas agrupadas por categoría (data/categorias.json) con hoja separadora por categoría: 14 categorías, 133 páginas.
 - v4.08: Quitadas las hojas separadoras de categoría (el orden por categoría se mantiene). Samantha va con La Porteña en Hogar y bazar. El Pocillo vuelve a hoja propia dentro de Infusiones. Lheritier queda como estaba. 119 páginas.
 - v4.09: Herbal y Vanguard en hojas separadas (Lácteos y quesos). 120 páginas.
+- v4.10: Probo: salame bastón picado grueso (418754) y picado fino (418755) con foto del salame y etiqueta Probo armada (reemplaza la etiqueta de la marca original). 120 páginas.

@@ -17430,5 +17430,39 @@
   ],
   "marca": "4 CONDES",
   "desc_excel": "F. COC PTA CERDO CUERO (BOLON) (101) 4 CONDES"
+ },
+ {
+  "orden": 1033,
+  "pagina_original": 37,
+  "seccion_pagina": "ALMACEN",
+  "codigo": "418754",
+  "nombre": "SALAME 3622 PROBO",
+  "imagen": "assets/fotos_nuevas/418754.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/418754.jpg",
+  "img_ancho": 294,
+  "img_alto": 334,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "PROBO",
+  "desc_excel": "SALAME 3622 PROBO"
+ },
+ {
+  "orden": 1034,
+  "pagina_original": 37,
+  "seccion_pagina": "ALMACEN",
+  "codigo": "418755",
+  "nombre": "SALAME P/F PROBO",
+  "imagen": "assets/fotos_nuevas/418755.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/418755.jpg",
+  "img_ancho": 294,
+  "img_alto": 334,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "PROBO",
+  "desc_excel": "SALAME P/F PROBO"
  }
 ]
