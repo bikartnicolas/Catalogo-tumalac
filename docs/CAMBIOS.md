@@ -727,3 +727,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.41: Gentleman y Acapulco comparten hoja ("GENTLEMAN Y ACAPULCO"); Upper Crock y Biohas comparten hoja ("UPPER CROCK Y BIOHAS"). Cara de Perro (429212): quitado el fondo de la foto. Observación: la botella de la foto dice Cabernet Sauvignon y el producto es Malbec.
 - v3.42: Chasque se une a la hoja de Upper Crock y Biohas ("UPPER CROCK, BIOHAS Y CHASQUE"); Cóndor (cepillos dentales 430158 y 430159) pasa a la hoja de La Porteña.
 - v3.43: Golden Saft (cerveza lager 1 L, 429836) con foto de Nico y unificada con Frutafiel en la hoja "FRUTAFIEL Y GOLDEN SAFT".
+- v3.44: dulce de leche Granja de Oro (428272) pasa a la hoja de Manfrey.
