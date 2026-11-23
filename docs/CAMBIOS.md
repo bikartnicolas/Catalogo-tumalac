@@ -762,3 +762,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.76: Independencia (azúcar 429974) pasa a la hoja de Doña Ana.
 - v3.77: Foto de Inysa azúcar en sobres 428897 cargada.
 - v3.78: Manguera cristal 430204 con fondo blanco (antes gris).
+- v3.79: Foto de Primer Premio manteca x200g (428675) reemplazada.
