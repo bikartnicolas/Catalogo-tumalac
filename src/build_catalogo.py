@@ -23,7 +23,7 @@ rl_config.useA85 = 0      # imágenes en binario (sin ASCII85): el PDF pesa ~25 
 ROOT = Path(__file__).resolve().parent.parent
 import os
 OUT = ROOT / os.environ.get('CATALOGO_OUT', 'output/Catalogo_TUMALAC_v2.pdf')
-DISENO_V2 = os.environ.get('DISENO_V2', '0') == '1'   # tipografía y líneas afinadas (propuesta a validar con Nico)
+DISENO_V2 = os.environ.get('DISENO_V2', '1') == '1'   # tipografía y líneas afinadas (propuesta a validar con Nico)
 
 # ── Marca ───────────────────────────────────────────────────────────────
 TEAL = HexColor('#52BAAF')
