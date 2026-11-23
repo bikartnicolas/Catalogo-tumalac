@@ -6,8 +6,8 @@ Productos sin foto: **79**
 
 | Marca | Productos sin foto |
 |---|---|
-| OTROS PRODUCTOS | 7 |
 | INYSA | 6 |
+| OTROS PRODUCTOS | 6 |
 | ATB | 4 |
 | DON ALEJANDRO | 4 |
 | GUADIX | 4 |
@@ -15,6 +15,7 @@ Productos sin foto: **79**
 | ENTRENUTS | 3 |
 | FELPITA | 3 |
 | TUTTI | 3 |
+| EL GALLEGO Y GALLARDO | 2 |
 | FRUTAFIEL | 2 |
 | LA TOSCANA | 2 |
 | LACTEOS GAUCHITO | 2 |
@@ -25,7 +26,6 @@ Productos sin foto: **79**
 | SULLEG | 2 |
 | ALCAZAR | 1 |
 | DOÑA ANA | 1 |
-| EL GALLEGO | 1 |
 | EON | 1 |
 | EXTRALIMP | 1 |
 | FRIGORIFICO 73 | 1 |
