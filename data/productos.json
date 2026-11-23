@@ -17515,5 +17515,20 @@
   ],
   "marca": "ENCUENTRO",
   "desc_excel": "MATE COCIDO (10U X 25 SAQ) ENCUENTRO"
+ },
+ {
+  "orden": 1038,
+  "pagina_original": 2,
+  "seccion_pagina": "LACTEOS",
+  "codigo": "167",
+  "nombre": "QUESO SARDO EL GAUCHITO SIN PINTAR",
+  "imagen": "assets/fotos_nuevas/167.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/167.jpg",
+  "img_ancho": 328,
+  "img_alto": 256,
+  "posible_recorte": false,
+  "bordes_cortados": [],
+  "marca": "LACTEOS GAUCHITO",
+  "desc_excel": "QUESO SARDO EL GAUCHITO SIN PINTAR"
  }
 ]
