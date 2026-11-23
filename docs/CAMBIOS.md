@@ -734,3 +734,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.48: Ilolay queso untable monoporción x 108 u (541) con foto de Nico.
 - v3.49: Ilolay: agregados leche en polvo sobres (129), queso rallado 8 g (186) y dulce de leche monoporción (380) de la lista de precios, con fotos de Nico. Falta la manteca monoporción (300). Quitada la marca La Merced (5 yerbas: 427143, 427144, 427148, 427149, 429143).
 - v3.50: quitada la marca La Quesera (428323 queso rallado 40 g).
+- v3.51: La Toscana aceituna verde frasco (429008) con foto de Nico.
