@@ -741,3 +741,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.55: quitada la marca Ladysoft (toalla femenina 430079). Cappuccino La Virginia tradicional 10 sobres (757) con foto de Nico (banner naranja de la derecha recortado). Lekemeyer (corta queso cromado 430160) pasa a la hoja de La Porteña.
 - v3.56: Loekemeyer (corta pizza, saca corcho, pelapapas, abrelatas, afila cuchillos) pasa a la hoja de La Porteña, igual que Lekemeyer. Litoral (mate cocido 710) pasa a la hoja de La Virginia.
 - v3.57: Mafalda completa: mini bizcochos (429828) con la bolsa de 180 g y triángulo 30U x 100 g (429829) con la foto del triángulo 150 g (similar). Quitada la marca Marolio (2 productos).
+- v3.58: Master Crock se une a la hoja de Upper Crock, Biohas, Chasque, Hucal y Has (17 productos). Menoyo (vinagres 428050 y 430083, aceite 430084 y otros) se une a la hoja de Alcázar (5 productos). Quitada la marca Matarazzo.
