@@ -769,3 +769,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.83: Agregados 5 vinos Selada (429213, 429214, 429215, 429216, 429222) y foto de 429223, con fotos de seladawines.com. Hoja nueva 'EON Y SELADA' (Eon y Selada unificadas).
 - v3.84: Cara de Perro (429212) pasa a la hoja de Eon y Selada (ahora 'EON, SELADA Y CARA DE PERRO'). La hoja de Doña Ana pasa a llamarse 'DOÑA ANA E INDEPENDENCIA'.
 - v3.85: Genser y Celusal en una hoja ('CELUSAL Y GENSER', 15 productos). Florida (10 productos) pasa a la hoja de La Porteña.
+- v3.86: Foto del rollo de cocina Sulleg (430069) cargada.

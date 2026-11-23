@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **21**
+Productos sin foto: **20**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -17,4 +17,3 @@ Productos sin foto: **21**
 | LA TOSCANA Y OLIVE OIL | 1 |
 | NEOSOL | 1 |
 | PROBO | 1 |
-| SULLEG | 1 |
