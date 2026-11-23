@@ -13,13 +13,13 @@ El remuestreo a 300 ppp con enfoque suave evita el pixelado pero no recupera det
 
 ## Marcas con las fotos más blandas (mediana ppi)
 
-- DOÑA ANA: 67 ppi (1 fotos)
 - LACTEOS GAUCHITO: 71 ppi (2 fotos)
 - ATB: 121 ppi (6 fotos)
 - PROBO: 218 ppi (1 fotos)
 - SULLEG: 222 ppi (2 fotos)
 - ESPECIES CENTURION: 226 ppi (31 fotos)
 - ORLOC: 273 ppi (11 fotos)
+- DOÑA ANA: 286 ppi (2 fotos)
 - ORIETA: 295 ppi (9 fotos)
 - SOBRERO Y CAGNOLO: 302 ppi (4 fotos)
 - CANALE Y MOLTO: 318 ppi (3 fotos)
