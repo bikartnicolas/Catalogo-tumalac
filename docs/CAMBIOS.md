@@ -742,3 +742,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.56: Loekemeyer (corta pizza, saca corcho, pelapapas, abrelatas, afila cuchillos) pasa a la hoja de La Porteña, igual que Lekemeyer. Litoral (mate cocido 710) pasa a la hoja de La Virginia.
 - v3.57: Mafalda completa: mini bizcochos (429828) con la bolsa de 180 g y triángulo 30U x 100 g (429829) con la foto del triángulo 150 g (similar). Quitada la marca Marolio (2 productos).
 - v3.58: Master Crock se une a la hoja de Upper Crock, Biohas, Chasque, Hucal y Has (17 productos). Menoyo (vinagres 428050 y 430083, aceite 430084 y otros) se une a la hoja de Alcázar (5 productos). Quitada la marca Matarazzo.
+- v3.59: Merecido (429889) y Perseguido (429883, 429885) pasan a la hoja de Don Marcos (15 productos). Fotos de Nico: Merecido con su foto (con el plato de arroz), Perseguido 1 kg con la bolsa Don Marcos doble Carolina 1 kg y 500 g con la Don Marcos parboil (similares).

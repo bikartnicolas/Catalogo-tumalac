@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **54**
+Productos sin foto: **51**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -15,13 +15,11 @@ Productos sin foto: **54**
 | LA PORTEÑA | 2 |
 | LACTEOS GAUCHITO | 2 |
 | NEOSOL | 2 |
-| PERSEGUIDO | 2 |
 | PLAYADITO | 2 |
 | SULLEG | 2 |
 | ALCAZAR | 1 |
 | DOÑA ANA | 1 |
 | LA TOSCANA | 1 |
-| MERECIDO | 1 |
 | MI CHIFUS | 1 |
 | MIRACOLO | 1 |
 | OLIVE OIL | 1 |
