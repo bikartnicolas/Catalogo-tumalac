@@ -708,3 +708,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.22: Elegante rollo de cocina (430071) con foto de Nico. Elegante completa.
 - v3.23: 429444 Chacabuco blend de harinas 400 g con foto de Nico.
 - v3.24: quitada la marca Doña Aurora. Don Alejandro: mortadela (427791), salchichón primavera (427790) y fiambre de cerdo cocido azul (428063) con fotos de Nico, fondos quitados. Pendientes: 427765 (fiambre p/ emparedados, la foto sale cortada) y queso de cerdo (sin código en el catálogo).
+- v3.25: quitados El Prado (429268 queso tybo/danbo, 429445 queso sardo) y rollo de cocina Sussex (427483).
