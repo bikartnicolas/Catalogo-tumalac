@@ -771,3 +771,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.85: Genser y Celusal en una hoja ('CELUSAL Y GENSER', 15 productos). Florida (10 productos) pasa a la hoja de La Porteña.
 - v3.86: Foto del rollo de cocina Sulleg (430069) cargada.
 - v3.87: Agregado Sulleg papel higiénico 4U x 30mt (429660) con foto. Creada la marca HERBAL (queso sardo 424048) y unificada con Vanguard en la hoja 'VANGUARD Y HERBAL'.
+- v3.88: Herbal: fotos del sardo (424048) y agregado queso tybo Herbal (427599) con foto. Quitados Enaccion colágeno complex limonada (427039) y 230027 (avena instantánea).

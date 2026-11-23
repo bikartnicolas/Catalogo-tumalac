@@ -812,6 +812,21 @@
   "desc_excel": ""
  },
  {
+  "orden": 1030,
+  "pagina_original": 5,
+  "seccion_pagina": "LACTEOS",
+  "codigo": "427599",
+  "nombre": "QUESO TYBO HERBAL",
+  "imagen": "assets/fotos_nuevas/427599.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/427599.jpg",
+  "img_ancho": 268,
+  "img_alto": 296,
+  "posible_recorte": false,
+  "bordes_cortados": [],
+  "marca": "HERBAL",
+  "desc_excel": "QUESO TYBO HERBAL"
+ },
+ {
   "orden": 49,
   "pagina_original": 6,
   "seccion_pagina": "LACTEOS / FIAMBRES Y EMBUTIDOS",
