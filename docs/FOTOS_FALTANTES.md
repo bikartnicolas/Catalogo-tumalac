@@ -19,11 +19,11 @@ Productos sin foto: **81**
 | LA TOSCANA | 2 |
 | LACTEOS GAUCHITO | 2 |
 | MAFALDA | 2 |
+| NATURA | 2 |
 | NEOSOL | 2 |
 | PERSEGUIDO | 2 |
 | PLAYADITO | 2 |
 | SULLEG | 2 |
-| VARIOS | 2 |
 | ALCAZAR | 1 |
 | DOÑA ANA | 1 |
 | EL GALLEGO | 1 |

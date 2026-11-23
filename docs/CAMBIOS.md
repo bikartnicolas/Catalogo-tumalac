@@ -713,3 +713,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.27: quitada la marca Taragüí (hoja completa).
 - v3.28: quitada la marca Tambolac (hoja completa).
 - v3.29: Orloc x 1 kg: se agregaron 10 productos de la lista de precios (424822, 426182, 428457, 428725–428730, 428951) y fotos de la tienda El Criollo para todos menos cacao dulce (428951, sin foto). 428724 flan chocolate con foto nueva. Flan vainilla dietético usa la foto del flan vainilla; gelatina de anana usa la foto de la bolsa de 5 kg (no hay de 1 kg).
+- v3.30: 1507 (mayonesa 500 g) y 426193 (mayonesa 3 kg) pasan de VARIOS a la marca NATURA.
