@@ -751,3 +751,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.65: Playadito 500 g (427147) y 1 kg (429142) con fotos de Nico; pasa a la hoja "Mañanita y Playadito" (4 productos). Quedan 40 sin foto.
 - v3.66: Olive Oil pasa a la hoja de La Toscana (hoja "La Toscana y Olive Oil").
 - v3.67: Cacao dulce Orloc 1 kg (428951) con foto de Nico. Poopy Pets (428921, foto de Nico) pasa a la hoja de Upper Crock/Hucal/Has junto a las piedras sanitarias. Puric Air pasa a la hoja de Multimax e I Love Bicarbonato. Se quita Skip (428298).
+- v3.68: Suka rallador plano (430215) con foto de Nico; pasa a la hoja de La Porteña.

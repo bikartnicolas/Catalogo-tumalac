@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **37**
+Productos sin foto: **36**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -21,6 +21,5 @@ Productos sin foto: **37**
 | NEOSOL | 1 |
 | PROBO | 1 |
 | SELADA | 1 |
-| SUKA | 1 |
 | TECNOCOM | 1 |
 | VERITAS | 1 |
