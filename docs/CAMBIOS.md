@@ -796,3 +796,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.10: Probo: salame bastón picado grueso (418754) y picado fino (418755) con foto del salame y etiqueta Probo armada (reemplaza la etiqueta de la marca original). 120 páginas.
 - v4.11: Etiqueta Probo de los salames rehecha con el estilo de la etiqueta real de Probo (tira roja/azul, tipografía con serif).
 - v4.12: Quitados los salames Probo 418754 y 418755 (no gustaron).
+- v4.13: Las Brisas: agregados jugo naranja (430101) y naranja/frutas (430114), sin foto. Pendiente: fotos.

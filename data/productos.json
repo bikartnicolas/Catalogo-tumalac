@@ -17430,5 +17430,39 @@
   ],
   "marca": "4 CONDES",
   "desc_excel": "F. COC PTA CERDO CUERO (BOLON) (101) 4 CONDES"
+ },
+ {
+  "orden": 1033,
+  "pagina_original": 52,
+  "seccion_pagina": "BEBIDAS / CONDIMENTOS Y ESPECIAS",
+  "codigo": "430101",
+  "nombre": "JUGO NARANJA (4U X 500CC)",
+  "imagen": "assets/products/p52_0601.jpg",
+  "imagen_limpia": "assets/products_clean/p52_0601.jpg",
+  "img_ancho": 142,
+  "img_alto": 324,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "LAS BRISAS",
+  "desc_excel": "JUGO NARANJA (4U X 500CC) LAS BRISAS"
+ },
+ {
+  "orden": 1034,
+  "pagina_original": 52,
+  "seccion_pagina": "BEBIDAS / CONDIMENTOS Y ESPECIAS",
+  "codigo": "430114",
+  "nombre": "JUGO NARANJA/FRUT (4U X 500CC)",
+  "imagen": "assets/products/p52_0601.jpg",
+  "imagen_limpia": "assets/products_clean/p52_0601.jpg",
+  "img_ancho": 142,
+  "img_alto": 324,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "LAS BRISAS",
+  "desc_excel": "JUGO NARANJA/FRUT (4U X 500CC) LAS BRISAS"
  }
 ]
