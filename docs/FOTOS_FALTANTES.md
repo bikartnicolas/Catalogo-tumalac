@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **14**
+Productos sin foto: **13**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -11,7 +11,6 @@ Productos sin foto: **14**
 | ALCAZAR Y MENOYO | 1 |
 | DON ALEJANDRO | 1 |
 | DOÑA ANA E INDEPENDENCIA | 1 |
-| ESPECIES CENTURION | 1 |
 | LA PORTEÑA | 1 |
 | LA TOSCANA Y OLIVE OIL | 1 |
 | NEOSOL | 1 |

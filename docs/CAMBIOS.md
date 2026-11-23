@@ -788,3 +788,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.02: Rejilla pabilo doble especial (424714): foto nueva. Hoja Alcazar ahora titulada 'ALCAZAR Y MENOYO'.
 - v4.03: Alco: foto nueva del cóctel de fruta (430011) y producto nuevo durazno mitades (430012).
 - v4.04: Nueva marca 4 CONDES: jamón cocido con cuero (428973) con foto. Rejilla americana (424690) sigue pendiente.
+- v4.05: Quitado fécula de maíz Centurión (428155).
