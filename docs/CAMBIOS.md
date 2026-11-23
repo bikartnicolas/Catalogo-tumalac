@@ -721,3 +721,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.35: quitadas las fotos de 428155, 429253, 429254 y 429255 (Centurión: fécula y caldos); quedan con el logo de marca hasta tener fotos reales. Nuevo `data/sin_foto.json` fuerza 'sin foto'.
 - v3.36: esponja exfoliante Extralimp (430232) pasa a la hoja LA PORTEÑA, con foto de Nico.
 - v3.37: Felpita completa: papel higiénico 4 rollos (428263), rollo de cocina Cartabella Daily (428264) y bobina de limpieza 360 m (430026), con fotos de Nico.
+- v3.38: Frigorífico 73: panceta salada (429866) con foto del catálogo del proveedor y agregado jamón crudo (428673, de la lista de precios) con su foto.

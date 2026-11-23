@@ -17192,5 +17192,23 @@
   ],
   "marca": "ORLOC",
   "desc_excel": "CACAO DULCE X 1KG ORLOC"
+ },
+ {
+  "orden": 1017,
+  "pagina_original": 8,
+  "seccion_pagina": "FIAMBRES Y EMBUTIDOS / PASTAS/PANIFICADOS",
+  "codigo": "428673",
+  "nombre": "JAMON CRUDO FRIGORIFICO 73",
+  "imagen": "assets/products/p08_0074.jpg",
+  "imagen_limpia": "assets/products_clean/p08_0074.jpg",
+  "img_ancho": 266,
+  "img_alto": 334,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "derecha",
+   "abajo"
+  ],
+  "marca": "FRIGORIFICO 73",
+  "desc_excel": "JAMON CRUDO FRIGORIFICO 73"
  }
 ]
