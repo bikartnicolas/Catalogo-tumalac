@@ -4,10 +4,10 @@ Generado por `src/build_catalogo.py`. ppi = píxeles reales de la foto original 
 
 - Fotos con imagen en el catálogo: 937
 - Mediana: 529 ppi
-- Menos de 100 ppi: 4
+- Menos de 100 ppi: 3
 - 100–150 ppi: 11
 - 150–200 ppi: 21
-- 200 o más: 901
+- 200 o más: 902
 
 El remuestreo a 300 ppp con enfoque suave evita el pixelado pero no recupera detalle. Para nitidez real hacen falta fotos nuevas.
 
@@ -17,7 +17,6 @@ El remuestreo a 300 ppp con enfoque suave evita el pixelado pero no recupera det
 - ATB: 121 ppi (6 fotos)
 - ESPECIES CENTURION: 226 ppi (31 fotos)
 - ORLOC: 273 ppi (11 fotos)
-- DOÑA ANA E INDEPENDENCIA: 286 ppi (2 fotos)
 - PROBO: 289 ppi (2 fotos)
 - ORIETA: 295 ppi (9 fotos)
 - SOBRERO Y CAGNOLO: 302 ppi (4 fotos)
@@ -28,3 +27,4 @@ El remuestreo a 300 ppp con enfoque suave evita el pixelado pero no recupera det
 - ABEDUL: 331 ppi (1 fotos)
 - DON MARCOS, MERECIDO, PERSEGUIDO Y DOMINANTE: 332 ppi (15 fotos)
 - LHERITIER: 341 ppi (46 fotos)
+- ILOLAY: 345 ppi (4 fotos)
