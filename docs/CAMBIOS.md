@@ -798,3 +798,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.12: Quitados los salames Probo 418754 y 418755 (no gustaron).
 - v4.13: Las Brisas: agregados jugo naranja (430101) y naranja/frutas (430114), sin foto. Pendiente: fotos.
 - v4.14: Las Brisas: fotos de jugo naranja (430101) y naranja/frutilla (430114).
+- v4.15: VO5 unificada con Hadibell ('HADIBELL Y VO5', 21 productos) para que el código 429032 no ocupe una hoja solo. 119 páginas.
