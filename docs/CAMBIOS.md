@@ -690,3 +690,6 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 
 ## v3.11 — Azúcar Independencia
 - Foto de Nico (429974); se borraron los carteles de oferta/precio de arriba y se dejó solo la bolsa.
+
+## v3.12 — Master Crock gatos
+- Foto de Nico (Master Crock Sterilized gato 7 kg) en Gatos Urinary Master Crock 7 kg (428912). Master Crock completa.
