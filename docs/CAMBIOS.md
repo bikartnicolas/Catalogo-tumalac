@@ -682,3 +682,8 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 ## v3.09 — Piedras sanitarias y gatos Crock
 - Piedras sanitarias 10/20 kg: foto de Nico (piedras blancas).
 - Se quitan las fotos de Simpli Crock gatos en Upper Crock gatos, Upper Urinary y Master Crock Urinary (no correspondían); quedan sin foto.
+
+## v3.10 — Upper Crock y Master Crock (fotos de Nico)
+- Upper Crock: criadores 21 kg, gatos 10 kg, urinary, adultos (en adulto raza pequeña 15 kg).
+- Master Crock adulto small breed 15 kg: raza pequeña 15 kg y adultos 20 kg.
+- Master Crock urinary (428912) sigue sin foto.

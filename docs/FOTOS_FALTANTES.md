@@ -2,7 +2,7 @@
 
 Generado por `src/build_catalogo.py`. Guardar cada foto completa como `assets/fotos_nuevas/CÓDIGO.jpg` (ej. `10711.jpg`) y regenerar.
 
-Productos sin foto: **124**
+Productos sin foto: **122**
 
 | Marca | Productos sin foto |
 |---|---|
@@ -28,7 +28,6 @@ Productos sin foto: **124**
 | PERSEGUIDO | 2 |
 | PLAYADITO | 2 |
 | SULLEG | 2 |
-| UPPER CROCK | 2 |
 | VARIOS | 2 |
 | ALCAZAR | 1 |
 | CHACABUCO | 1 |
