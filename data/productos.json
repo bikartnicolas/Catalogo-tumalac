@@ -808,7 +808,7 @@
    "derecha",
    "abajo"
   ],
-  "marca": "",
+  "marca": "HERBAL",
   "desc_excel": ""
  },
  {
@@ -13330,6 +13330,21 @@
   "bordes_cortados": [],
   "marca": "SULLEG",
   "desc_excel": "ROLLO DE COCINA SULLEG"
+ },
+ {
+  "orden": 1029,
+  "pagina_original": 66,
+  "seccion_pagina": "ALIMENTO P/MASCOTAS / PAPEL",
+  "codigo": "429660",
+  "nombre": "PAPEL HIGIENICO 4U X 30MT (12U X B) SULLEG",
+  "imagen": "assets/fotos_nuevas/429660.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/429660.jpg",
+  "img_ancho": 208,
+  "img_alto": 360,
+  "posible_recorte": false,
+  "bordes_cortados": [],
+  "marca": "SULLEG",
+  "desc_excel": "PAPEL HIGIENICO 4U X 30MT (12U X B) SULLEG"
  },
  {
   "orden": 780,
