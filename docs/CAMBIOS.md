@@ -780,3 +780,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.94: Foto del queso tybo Herbal (427599) reemplazada por la de frente, enderezada.
 - v3.95: 430081 (jugo de naranja) junto a Smudis en la hoja Tutti y Smudis. Creadas las marcas NATURAL TOST (7 tostadas) y LAS BRISAS (430080, 430082). Quitado Puré de tomate Santa Isabel (424583).
 - v3.96: Foto del salame milán Don Alejandro (428609) cargada.
+- v3.97: Foto del fiambre cocido de pollo Don Alejandro (427765) cargada (extremo inferior completado). Hoja de Don Marcos ahora se titula 'DON MARCOS, MERECIDO, PERSEGUIDO Y DOMINANTE'. Quitado 427765 de sin_foto.json.
