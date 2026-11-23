@@ -21,7 +21,9 @@ from reportlab import rl_config
 rl_config.useA85 = 0      # imágenes en binario (sin ASCII85): el PDF pesa ~25 % menos
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / 'output/Catalogo_TUMALAC_v2.pdf'
+import os
+OUT = ROOT / os.environ.get('CATALOGO_OUT', 'output/Catalogo_TUMALAC_v2.pdf')
+DISENO_V2 = os.environ.get('DISENO_V2', '0') == '1'   # tipografía y líneas afinadas (propuesta a validar con Nico)
 
 # ── Marca ───────────────────────────────────────────────────────────────
 TEAL = HexColor('#52BAAF')
@@ -111,7 +113,7 @@ def marco(c):
     ins, k, d = 22, 20, 7.5      # 22 pt = 7,8 mm de margen de seguridad (impresión)
     c.setFillColor(white); c.rect(0, 0, W, H, stroke=0, fill=1)
     _marco_bicolor(c, ins, ins, W - ins, H - ins, k, TEAL, CARBON, 4)
-    _marco_bicolor(c, ins + d, ins + d, W - ins - d, H - ins - d, k - d * (2 - 2 ** 0.5), CARBON, TEAL, 1)
+    if not DISENO_V2: _marco_bicolor(c, ins + d, ins + d, W - ins - d, H - ins - d, k - d * (2 - 2 ** 0.5), CARBON, TEAL, 1)
 
 def texto_envuelto(c, txt, font, size, ancho, max_lineas):
     palabras, lineas, cur = txt.split(), [], ''
@@ -334,9 +336,9 @@ def banda(c, y_top, marca, cont=False):
         c.drawString(xw + 8, by + 7.5, 'CONTINUACIÓN')
     n = CUENTA.get(marca, 0)
     if n and marca != SIN_MARCA:
-        c.setFillColor(GREY); c.setFont('Inter-Medium', 8)
+        c.setFillColor(HexColor('#4A4E51') if DISENO_V2 else GREY); c.setFont('Inter-Medium', 9 if DISENO_V2 else 8)
         c.drawRightString(x1, by + 7.5, f'{n} producto' + ('' if n == 1 else 's'))
-    c.setStrokeColor(CARBON); c.setLineWidth(1.1); c.line(x0, by, x1, by)
+    c.setStrokeColor(HexColor('#8A8F92') if DISENO_V2 else CARBON); c.setLineWidth(0.8 if DISENO_V2 else 1.1); c.line(x0, by, x1, by)
 
 PESTANIAS = False       # pestaña con la letra en el borde (quitada a pedido de Nico)
 
@@ -356,7 +358,7 @@ def pestania(c, marca):
 
 def pie(c, n):
     """Pie con contacto: WhatsApp de administración, mail e Instagram a la izquierda; dirección a la derecha."""
-    c.setStrokeColor(TEAL); c.setLineWidth(0.8)
+    c.setStrokeColor(HexColor('#8A8F92') if DISENO_V2 else TEAL); c.setLineWidth(0.8)
     c.line(M, 64, W - M, 64)
     base, r = 45.5, 5.6
     x = M
@@ -480,17 +482,17 @@ def tarjeta(c, x, y, p, CARD_W=CARD_W, CARD_H=CARD_H):
         c.drawImage(nf[0], bx + (bw - dw) / 2, by + oy, dw, dh)
     c.setStrokeColor(LINEA); c.setLineWidth(0.5); c.line(x if RECUADRO else x + pad, py_, x + CARD_W - (0 if RECUADRO else pad), py_)
     # acento verde azulado sobre el panel
-    c.setFillColor(TEAL); c.rect(x + pad, py_ - 0.2, 16, 1.6, stroke=0, fill=1)
+    if not DISENO_V2: c.setFillColor(TEAL); c.rect(x + pad, py_ - 0.2, 16, 1.6, stroke=0, fill=1)
     # descripción: la que trae el sistema (Excel de Chess), sin la marca (src/descripcion.py)
     princ, pres = descripcion.partes(p)
     # nombre: una línea si entra (8,2 → 7,2 pt); si no, dos líneas de 7,4 pt (texto lo más bajo posible)
     anchoN = CARD_W - 2 * pad
-    size = 8.2 * k
-    while pdfmetrics.stringWidth(princ, 'Inter-Bold', size) > anchoN and size > 7.2 * k: size -= 0.2 * k
+    size = (8.8 if DISENO_V2 else 8.2) * k
+    while pdfmetrics.stringWidth(princ, 'Inter-Bold', size) > anchoN and size > (7.6 if DISENO_V2 else 7.2) * k: size -= 0.2 * k
     if pdfmetrics.stringWidth(princ, 'Inter-Bold', size) <= anchoN:
         lineas, lead = [princ], 8 * k
     else:
-        size, lead = 7.2 * k, 8 * k
+        size, lead = (7.6 if DISENO_V2 else 7.2) * k, (8.4 if DISENO_V2 else 8) * k
         lineas = texto_envuelto(c, princ, 'Inter-Bold', size, anchoN, 2)
     ty = py_ - 8.6 * k
     c.setFillColor(CARBON); c.setFont('Inter-Bold', size)
@@ -505,19 +507,19 @@ def tarjeta(c, x, y, p, CARD_W=CARD_W, CARD_H=CARD_H):
         ancho_cod = wnum + wlab
         xr = x + CARD_W - pad
         c.setFillColor(CARBON); c.setFont('Inter-Bold', 7.8 * k); c.drawRightString(xr, base, cod)
-        c.setFillColor(GREY); c.setFont('Inter-Medium', 7 * k); c.drawRightString(xr - wnum, base, 'CÓD. ')
+        c.setFillColor(HexColor('#4A4E51') if DISENO_V2 else GREY); c.setFont('Inter-Medium', 7 * k); c.drawRightString(xr - wnum, base, 'CÓD. ')
     if pres:
         tam = 7.4 * k
         disp = CARD_W - 2 * pad - ancho_cod - 6 * k
         if pdfmetrics.stringWidth(pres, 'Inter', 7 * k) <= disp:
             while pdfmetrics.stringWidth(pres, 'Inter', tam) > disp and tam > 7 * k: tam -= 0.2
-            c.setFillColor(GREY); c.setFont('Inter', tam); c.drawString(x + pad, base, pres)
+            c.setFillColor(HexColor('#55595C') if DISENO_V2 else GREY); c.setFont('Inter', tam); c.drawString(x + pad, base, pres)
         elif len(lineas) == 1:        # presentación larga: línea propia entre el nombre y el código
             pl = texto_envuelto(c, pres, 'Inter', 7 * k, CARD_W - 2 * pad, 1)[0]
-            c.setFillColor(GREY); c.setFont('Inter', 7 * k); c.drawString(x + pad, ty - lead + 0.4, pl)
+            c.setFillColor(HexColor('#55595C') if DISENO_V2 else GREY); c.setFont('Inter', 7 * k); c.drawString(x + pad, ty - lead + 0.4, pl)
         else:
             pl = texto_envuelto(c, pres, 'Inter', 7 * k, disp, 1)[0]
-            c.setFillColor(GREY); c.setFont('Inter', 7 * k); c.drawString(x + pad, base, pl)
+            c.setFillColor(HexColor('#55595C') if DISENO_V2 else GREY); c.setFont('Inter', 7 * k); c.drawString(x + pad, base, pl)
     if cod.upper().startswith('NUEVO'):
         # cinta "NUEVO" (producto nuevo ingreso, sin código aún)
         tw = pdfmetrics.stringWidth('NUEVO', 'Inter-Bold', 7 * k) + 12 * k
