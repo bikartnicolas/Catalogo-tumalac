@@ -718,3 +718,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v3.32: Cayfar: quitado el fondo gris de 1111, 1112, 1115 y 1116. El Gallego (429550) y Gallardo (428002, marca asignada) quedan unificados en una sola hoja "EL GALLEGO Y GALLARDO"; ambas sin foto (Instagram bloquea el acceso y la búsqueda web no las encontró).
 - v3.33: tomate triturado Gallardo (428002) y El Gallego (429550) con fotos de Nico (marca de agua de PhotoRoom recortada; El Gallego recortado de la escena).
 - v3.34: quitado el vino Eon Chardonnay (429219).
+- v3.35: quitadas las fotos de 428155, 429253, 429254 y 429255 (Centurión: fécula y caldos); quedan con el logo de marca hasta tener fotos reales. Nuevo `data/sin_foto.json` fuerza 'sin foto'.

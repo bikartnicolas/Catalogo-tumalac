@@ -363,6 +363,8 @@ PRINT_DIR = ROOT / 'assets/products_print'
 PPI_META = {}          # código -> (ppi nativo en la hoja, marca) para el informe de calidad
 
 FOTOS_DIR = ROOT / 'assets/fotos_nuevas'      # fotos completas: CODIGO.jpg / .jpeg / .png
+_sf = ROOT / 'data/sin_foto.json'
+SIN_FOTO = set(json.loads(_sf.read_text(encoding='utf-8'))) if _sf.exists() else set()   # códigos que deben mostrarse sin foto (aunque exista la del catálogo original)
 FOTOS_ORIGINALES = True                       # True: se usan las fotos del catálogo original que no estén cortadas, mientras no haya foto nueva
 _cache_fotos = {}
 
@@ -426,7 +428,7 @@ def tarjeta(c, x, y, p, CARD_W=CARD_W, CARD_H=CARD_H):
     ip = 7
     bx, bw, by, bh = x + ip, CARD_W - 2 * ip, py_ + ip, ph - 2 * ip
     nf = foto_nueva(p)
-    if nf is None and (not FOTOS_ORIGINALES or es_cortada(p)):
+    if nf is None and (not FOTOS_ORIGINALES or es_cortada(p) or p['codigo'].strip() in SIN_FOTO):
         placeholder(c, x, py_, CARD_W, ph, (p.get('marca') or '').strip(), k)
     elif nf is None:
         iw, ih = p['img_ancho'], p['img_alto']
