@@ -17817,10 +17817,10 @@
   "seccion_pagina": "ALMACEN / ACEITUNAS",
   "codigo": "1043",
   "nombre": "PROVENZAL X 1KG OLIVARES",
-  "imagen": "assets/products/p38_0443.jpg",
-  "imagen_limpia": "assets/products_clean/p38_0443.jpg",
-  "img_ancho": 244,
-  "img_alto": 336,
+  "imagen": "assets/fotos_nuevas/1043.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/1043.jpg",
+  "img_ancho": 990,
+  "img_alto": 547,
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
@@ -17851,10 +17851,10 @@
   "seccion_pagina": "ALMACEN / ACEITUNAS",
   "codigo": "1045",
   "nombre": "OREGANO X 1KG OLIVARES",
-  "imagen": "assets/products/p38_0443.jpg",
-  "imagen_limpia": "assets/products_clean/p38_0443.jpg",
-  "img_ancho": 244,
-  "img_alto": 336,
+  "imagen": "assets/fotos_nuevas/1045.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/1045.jpg",
+  "img_ancho": 990,
+  "img_alto": 590,
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
@@ -17885,10 +17885,10 @@
   "seccion_pagina": "ALMACEN / ACEITUNAS",
   "codigo": "424906",
   "nombre": "COMINO MOLIDO X 1KG OLIVARES",
-  "imagen": "assets/products/p38_0443.jpg",
-  "imagen_limpia": "assets/products_clean/p38_0443.jpg",
-  "img_ancho": 244,
-  "img_alto": 336,
+  "imagen": "assets/fotos_nuevas/424906.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/424906.jpg",
+  "img_ancho": 990,
+  "img_alto": 495,
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
@@ -17902,10 +17902,10 @@
   "seccion_pagina": "ALMACEN / ACEITUNAS",
   "codigo": "426124",
   "nombre": "CHIMICHURRI X 1KG OLIVARES",
-  "imagen": "assets/products/p38_0443.jpg",
-  "imagen_limpia": "assets/products_clean/p38_0443.jpg",
-  "img_ancho": 244,
-  "img_alto": 336,
+  "imagen": "assets/fotos_nuevas/426124.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/426124.jpg",
+  "img_ancho": 990,
+  "img_alto": 785,
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
