@@ -257,8 +257,14 @@ def _agrupar():
         return (0, int(c), '') if c.isdigit() else (1, 0, c)   # menor a mayor; 'NUEVO INGRESO' al final
     _po = ROOT / 'data/hojas_orden_por_marca.json'      # hojas unificadas ordenadas por marca (y luego por código)
     por_marca = {h.upper() for h in json.loads(_po.read_text(encoding='utf-8'))} if _po.exists() else set()
+    _dv = ROOT / 'data/hojas_con_divisoria.json'      # {"hoja": [marcas en orden]}: la hoja lleva una divisoria entre marcas
+    global DIVISORIA
+    DIVISORIA = {h.upper(): [x.upper() for x in v] for h, v in json.loads(_dv.read_text(encoding='utf-8')).items()} if _dv.exists() else {}
     for m in grupos:
-        if m.upper() in por_marca: grupos[m].sort(key=lambda p: (p.get('_marca_orig', ''),) + clave(p))
+        if m.upper() in DIVISORIA:
+            orden_m = DIVISORIA[m.upper()]
+            grupos[m].sort(key=lambda p: (orden_m.index(p.get('_marca_orig', '').upper()) if p.get('_marca_orig', '').upper() in orden_m else 99,) + clave(p))
+        elif m.upper() in por_marca: grupos[m].sort(key=lambda p: (p.get('_marca_orig', ''),) + clave(p))
         else: grupos[m].sort(key=clave)
     nombres = sorted((m for m in grupos if m != SIN_MARCA), key=lambda m: m.upper())
     _hd = ROOT / 'data/hojas_despues_de.json'          # {"hoja": "hoja ancla"}: ubica una hoja justo después de otra
@@ -279,6 +285,7 @@ def _agrupar():
     if SIN_MARCA in grupos: nombres.append(SIN_MARCA)
     return grupos, nombres
 
+DIVISORIA = {}
 CATEGORIAS = {}
 SEPARADORES = False      # hoja separadora por categoría (quitada a pedido de Nico; el orden por categoría se mantiene)
 
@@ -305,10 +312,19 @@ def armar_paginas():
         prods = grupos[m]
         cols_m, por_hoja_m = (2, max(1, int((BOT_ALTO - BAND_H + GAP) / (CARD_H * K2 + GAP)))) if m in HOJAS_2COL else (COLS, por_hoja)
         filas = [prods[i:i + cols_m] for i in range(0, len(prods), cols_m)]
+        sub_de_fila = {}
+        if m.upper() in DIVISORIA:      # filas por marca original; la primera fila de cada marca (salvo la primera) lleva divisoria
+            filas, sub_de_fila, prev = [], {}, None
+            for mo, grp in groupby(prods, key=lambda p: p.get('_marca_orig', '')):
+                grp = list(grp)
+                for i in range(0, len(grp), cols_m):
+                    if i == 0 and prev is not None: sub_de_fila[len(filas)] = mo
+                    filas.append(grp[i:i + cols_m])
+                prev = mo
         for k in range(0, len(filas), por_hoja_m):
             bloque = filas[k:k + por_hoja_m]
             etiqueta = m if k == 0 else m + '  ·  continuación'
-            pags.append((m, [[(m, etiqueta if i == 0 else None, ch)] for i, ch in enumerate(bloque)]))
+            pags.append((m, [[(m, etiqueta if i == 0 else ('\x00SUB:' + sub_de_fila[k + i] if (k + i) in sub_de_fila else None), ch)] for i, ch in enumerate(bloque)]))
     return pags
 
 CUENTA = {}
@@ -321,6 +337,15 @@ def cabecera(c, seccion):
     dibujar_logo(c, M - 4, H - 44 - lh, lw, lh)
     c.setFillColor(CARBON); c.setFont('Inter-Bold', 13)
     c.drawRightString(W - M, H - 58, 'CATÁLOGO COMERCIAL')
+
+def banda_sub(c, y_top, nombre):
+    """Divisoria de marca dentro de una hoja compartida: nombre de la marca con acento y línea fina."""
+    x0, x1 = M, W - M
+    by = y_top - BAND_H
+    c.setFillColor(TEAL); c.roundRect(x0, by + 5, 3.5, BAND_H - 10, 1.5, stroke=0, fill=1)
+    c.setFillColor(CARBON); c.setFont('Inter-Bold', 12)
+    c.drawString(x0 + 10, by + 7, nombre.upper())
+    c.setStrokeColor(HexColor('#B9BEC1')); c.setLineWidth(0.6); c.line(x0, by, x1, by)
 
 MOSTRAR_CONTINUACION = False   # rótulo 'CONTINUACIÓN' en hojas siguientes (quitado a pedido de Nico)
 
@@ -617,7 +642,8 @@ def main():
         for fila in filas:
             if any(e for _, e, _ in fila):
                 for m_, e, ch in fila:
-                    if e: banda(c, y, m_, 'continuación' in e)
+                    if e and e.startswith('\x00SUB:'): banda_sub(c, y, e[5:])
+                    elif e: banda(c, y, m_, 'continuación' in e)
                 y -= BAND_H + GAP
             m_ = fila[0][0]
             esc = K2 if m_ in HOJAS_2COL else (1.4 if CUENTA.get(m_, 99) <= 2 else 1.0)           # marcas con 1–2 productos: tarjetas grandes

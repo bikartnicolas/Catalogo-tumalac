@@ -824,3 +824,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.38: Hoja Abedul debajo de Ilolay.
 - v4.39: Nueva marca PUELO (mermeladas monoporción durazno 427441, ciruela 427442 sin foto, damasco 427443, frutilla 427444) debajo de Ilolay. 122 páginas.
 - v4.40: Puelo: foto de mermelada de ciruela (427442).
+- v4.41: Abedul dentro de la hoja de Puelo ('PUELO Y ABEDUL') con una divisoria de marca (data/hojas_con_divisoria.json). 121 páginas.
