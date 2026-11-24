@@ -342,7 +342,7 @@ def armar_paginas():
             for n, idxs in enumerate(bloques):
                 fs = []
                 for j, i in enumerate(idxs):
-                    if j == 0: lab = m if n == 0 else m + '  ·  continuación'; lab = lab + ('\x00SUB:' + sub_de_fila[i] if (i in sub_de_fila and n > 0) else '')
+                    if j == 0: lab = m if n == 0 else m + '  ·  continuación'; lab = lab + ('\x00SUB:' + filas[i][0].get('_marca_orig', '') if (n > 0 and filas[i][0].get('_marca_orig', '') != filas[0][0].get('_marca_orig', '')) else '')
                     else: lab = ('\x00SUB:' + sub_de_fila[i]) if i in sub_de_fila else None
                     ESC_FILA[id(filas[i])] = _ajuste(idxs); fs.append([(m, lab, filas[i])])
                 pags.append((m, fs))

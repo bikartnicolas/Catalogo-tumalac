@@ -844,3 +844,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.58: Inalpa: agregados 429765, 429766, 427711; quitados Chacabuco 426910, 429437, 429438.
 - v4.59: Olivares: agregados 12 condimentos x 1 kg (147, 888, 1043, 1044, 1045, 424577, 424906, 426124, 429089, 429090, 429764, 430049), por ahora sin foto; al final de la hoja.
 - v4.60: Menoyo: agregados 428048, 428049, 428816, 428818, 428945.
+- v4.61: Menoyo: agregados 428817, 428819, 428820, 428822; las hojas de continuación repiten la divisoria de la marca.
