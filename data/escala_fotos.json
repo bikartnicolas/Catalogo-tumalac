@@ -1,5 +1,5 @@
 {
- "_nota": "codigo: factor (0-1) para achicar la foto en su tarjeta. Se apoya sobre la misma base que la foto a tamaño completo.",
+ "_nota": "codigo: factor (0-1) para achicar la foto en su tarjeta. Se apoya sobre la misma base que la foto a tama\u00f1o completo.",
  "426151": 0.75,
  "428317": 0.8,
  "428318": 0.8,
@@ -10,5 +10,6 @@
  "429038": 0.8,
  "429888": 0.8,
  "429238": 0.8,
- "428969": 0.8
+ "428969": 0.8,
+ "50101": 0.78
 }
