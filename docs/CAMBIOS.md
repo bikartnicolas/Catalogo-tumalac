@@ -846,3 +846,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.60: Menoyo: agregados 428048, 428049, 428816, 428818, 428945.
 - v4.61: Menoyo: agregados 428817, 428819, 428820, 428822; las hojas de continuación repiten la divisoria de la marca.
 - v4.62: foto de vinagre de manzana Menoyo 250 ml (428822) reemplazada.
+- v4.63: marca TEREPIN agregada (11 productos, sin foto por ahora) en Galletitas, snacks y golosinas.
