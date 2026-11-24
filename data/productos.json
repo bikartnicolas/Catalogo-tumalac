@@ -18275,10 +18275,10 @@
   "seccion_pagina": "ALMACEN / ACEITUNAS",
   "codigo": "430110",
   "nombre": "PEPAS BATATA (18U X 260GR) TEREPIN",
-  "imagen": "assets/products/p38_0443.jpg",
-  "imagen_limpia": "assets/products_clean/p38_0443.jpg",
-  "img_ancho": 244,
-  "img_alto": 336,
+  "imagen": "assets/fotos_nuevas/430110.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/430110.jpg",
+  "img_ancho": 737,
+  "img_alto": 990,
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
