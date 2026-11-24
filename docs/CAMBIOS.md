@@ -816,3 +816,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.30: Hoja Sobrero y Cagnolo titulada 'SOBRERO Y CAGNOLO / CREMAC'.
 - v4.31: Dulce de leche Granja de Oro (428272) como último producto de la hoja Manfrey.
 - v4.32: Hoja Mediterránea debajo de Sobrero y Cagnolo / Cremac.
+- v4.33: Hoja Especies Centurión debajo de Alicante.
