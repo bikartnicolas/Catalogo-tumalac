@@ -814,3 +814,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.28: Manfrey pasa a ser la primera marca del catálogo, seguida de Ilolay.
 - v4.29: Hoja Primer Premio debajo de Sobrero y Cagnolo.
 - v4.30: Hoja Sobrero y Cagnolo titulada 'SOBRERO Y CAGNOLO / CREMAC'.
+- v4.31: Dulce de leche Granja de Oro (428272) como último producto de la hoja Manfrey.
