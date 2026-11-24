@@ -259,7 +259,9 @@ def _agrupar():
     por_marca = {h.upper() for h in json.loads(_po.read_text(encoding='utf-8'))} if _po.exists() else set()
     _dv = ROOT / 'data/hojas_con_divisoria.json'      # {"hoja": [marcas en orden]}: la hoja lleva una divisoria entre marcas
     global DIVISORIA
-    DIVISORIA = {h.upper(): [x.upper() for x in v] for h, v in json.loads(_dv.read_text(encoding='utf-8')).items()} if _dv.exists() else {}
+    _dj = json.loads(_dv.read_text(encoding='utf-8')) if _dv.exists() else {}
+    DIVISORIA = {h.upper(): [x.upper() for x in v['orden']] for h, v in _dj.items()}
+    ESC_MARCA.update({h.upper(): {k.upper(): e for k, e in v.get('escala', {}).items()} for h, v in _dj.items()})
     for m in grupos:
         if m.upper() in DIVISORIA:
             orden_m = DIVISORIA[m.upper()]
@@ -285,6 +287,7 @@ def _agrupar():
     if SIN_MARCA in grupos: nombres.append(SIN_MARCA)
     return grupos, nombres
 
+ESC_MARCA = {}      # {hoja: {marca original: factor}} para destacar una marca dentro de una hoja compartida
 DIVISORIA = {}
 CATEGORIAS = {}
 SEPARADORES = False      # hoja separadora por categoría (quitada a pedido de Nico; el orden por categoría se mantiene)
@@ -646,10 +649,11 @@ def main():
                     elif e: banda(c, y, m_, 'continuación' in e)
                 y -= BAND_H + GAP
             m_ = fila[0][0]
-            esc = K2 if m_ in HOJAS_2COL else (1.4 if CUENTA.get(m_, 99) <= 2 else 1.0)           # marcas con 1–2 productos: tarjetas grandes
+            esc_m = ESC_MARCA.get(m_.upper(), {}).get(fila[0][2][0].get('_marca_orig', '').upper()) if fila[0][2] else None
+            esc = esc_m or (K2 if m_ in HOJAS_2COL else (1.4 if CUENTA.get(m_, 99) <= 2 else 1.0))           # marcas con 1–2 productos: tarjetas grandes
             cw, chh = CARD_W * esc, CARD_H * esc
             for _, _, ch in fila:
-                x0 = (W - (len(ch) * cw + (len(ch) - 1) * GAP)) / 2 if m_ in HOJAS_2COL else ((W - (len(ch) * cw + (len(ch) - 1) * GAP)) / 2 if esc > 1 and CUENTA.get(m_, 99) > 1 else M)   # 1 producto: a la izquierda, deja lugar para sumar
+                x0 = (W - (len(ch) * cw + (len(ch) - 1) * GAP)) / 2 if (m_ in HOJAS_2COL or esc_m) else ((W - (len(ch) * cw + (len(ch) - 1) * GAP)) / 2 if esc > 1 and CUENTA.get(m_, 99) > 1 else M)   # 1 producto: a la izquierda, deja lugar para sumar
                 for col, p in enumerate(ch):
                     tarjeta(c, x0 + col * (cw + GAP), y - chh, p, cw, chh)
             y -= chh - CARD_H
