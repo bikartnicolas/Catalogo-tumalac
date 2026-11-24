@@ -19,7 +19,15 @@ def _quitar_marca(txt, marca):
                 return txt[:len(txt) - len(suf)].rstrip()
     return txt
 
+import json as _json
+from pathlib import Path as _Path
+_NC = _Path(__file__).resolve().parent.parent / 'data/nombres_comerciales.json'
+NOMBRES_COMERCIALES = _json.loads(_NC.read_text(encoding='utf-8')) if _NC.exists() else {}   # {código: [nombre, presentación]}
+
 def partes(p):
+    if p['codigo'].strip() in NOMBRES_COMERCIALES:
+        nm, pr = NOMBRES_COMERCIALES[p['codigo'].strip()]
+        return nm, pr
     txt = ' '.join(((p.get('desc_excel') or '').strip() or p['nombre']).split())
     txt = re.sub(r'\)(?=[A-Za-zÁÉÍÓÚÑ])', ') ', txt)           # "(12U X 370GR)ENTRENUTS" -> "... ENTRENUTS"
     txt = _quitar_marca(txt, (p.get('marca') or '').strip())

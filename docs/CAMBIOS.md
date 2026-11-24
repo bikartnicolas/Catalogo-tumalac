@@ -826,3 +826,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.40: Puelo: foto de mermelada de ciruela (427442).
 - v4.41: Abedul dentro de la hoja de Puelo ('PUELO Y ABEDUL') con una divisoria de marca (data/hojas_con_divisoria.json). 121 páginas.
 - v4.42: Hoja titulada 'PUELO' (Abedul queda marcado con su divisoria); fotos de Abedul más grandes; agregada leche descremada Abedul (430144). 121 páginas.
+- v4.43: Hoja Puelo/Abedul: nombres 'monoporción' con presentación (Caja x N u · gramaje) en data/nombres_comerciales.json y rótulo 'LÍNEA MONOPORCIÓN' junto al título y a la divisoria.

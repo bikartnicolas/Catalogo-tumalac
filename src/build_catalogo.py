@@ -341,14 +341,20 @@ def cabecera(c, seccion):
     c.setFillColor(CARBON); c.setFont('Inter-Bold', 13)
     c.drawRightString(W - M, H - 58, 'CATÁLOGO COMERCIAL')
 
-def banda_sub(c, y_top, nombre):
+def banda_sub(c, y_top, nombre, hoja=''):
     """Divisoria de marca dentro de una hoja compartida: nombre de la marca con acento y línea fina."""
     x0, x1 = M, W - M
     by = y_top - BAND_H
     c.setFillColor(TEAL); c.roundRect(x0, by + 5, 3.5, BAND_H - 10, 1.5, stroke=0, fill=1)
     c.setFillColor(CARBON); c.setFont('Inter-Bold', 12)
     c.drawString(x0 + 10, by + 7, nombre.upper())
+    if hoja.upper() in SUBTITULO:
+        c.setFillColor(TEAL_DARK); c.setFont('Inter-SemiBold', 8)
+        c.drawString(x0 + 10 + pdfmetrics.stringWidth(nombre.upper(), 'Inter-Bold', 12) + 8, by + 7.5, SUBTITULO[hoja.upper()])
     c.setStrokeColor(HexColor('#B9BEC1')); c.setLineWidth(0.6); c.line(x0, by, x1, by)
+
+_hs = ROOT / 'data/hojas_subtitulo.json'          # {"hoja": "texto"}: rótulo chico junto al título de la hoja (y de sus divisorias)
+SUBTITULO = {h.upper(): t for h, t in json.loads(_hs.read_text(encoding='utf-8')).items()} if _hs.exists() else {}
 
 MOSTRAR_CONTINUACION = False   # rótulo 'CONTINUACIÓN' en hojas siguientes (quitado a pedido de Nico)
 
@@ -364,6 +370,9 @@ def banda(c, y_top, marca, cont=False):
     c.setFillColor(CARBON); c.setFont('Inter-Bold', tam)
     c.drawString(x0 + 12, by + 7, nombre)
     xw = x0 + 12 + pdfmetrics.stringWidth(nombre, 'Inter-Bold', tam)
+    if marca.upper() in SUBTITULO:
+        c.setFillColor(TEAL_DARK); c.setFont('Inter-SemiBold', 8)
+        c.drawString(xw + 8, by + 7.5, SUBTITULO[marca.upper()])
     if cont and MOSTRAR_CONTINUACION:
         c.setFillColor(TEAL_DARK); c.setFont('Inter-SemiBold', 8)
         c.drawString(xw + 8, by + 7.5, 'CONTINUACIÓN')
@@ -645,7 +654,7 @@ def main():
         for fila in filas:
             if any(e for _, e, _ in fila):
                 for m_, e, ch in fila:
-                    if e and e.startswith('\x00SUB:'): banda_sub(c, y, e[5:])
+                    if e and e.startswith('\x00SUB:'): banda_sub(c, y, e[5:], m_)
                     elif e: banda(c, y, m_, 'continuación' in e)
                 y -= BAND_H + GAP
             m_ = fila[0][0]
