@@ -861,3 +861,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.75: Probo: salames bastón picado fino (418755) y grueso (418754).
 - v4.76: Probo: foto nueva del chorizo colorado (427602), completa y sobre fondo blanco.
 - v4.77: Probo: chorizo colorado girado en vertical, como la pechera.
+- v4.78: Probo: chorizo colorado con la orientación de la pechera (arco abajo, puntas arriba).
