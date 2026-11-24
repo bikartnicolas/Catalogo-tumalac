@@ -823,3 +823,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.37: Crema Manfrey 200 ml (50101): foto achicada al 78 % para que quede proporcionada con la de 350 ml.
 - v4.38: Hoja Abedul debajo de Ilolay.
 - v4.39: Nueva marca PUELO (mermeladas monoporción durazno 427441, ciruela 427442 sin foto, damasco 427443, frutilla 427444) debajo de Ilolay. 122 páginas.
+- v4.40: Puelo: foto de mermelada de ciruela (427442).
