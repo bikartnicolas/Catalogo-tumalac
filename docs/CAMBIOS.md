@@ -853,3 +853,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.67: Terepin: foto de pepas de batata (430110).
 - v4.68: Terepin: foto de pepas membrillo 500 g (430091); hoja completa.
 - v4.69: Olivares: fotos de orégano, provenzal, chimichurri y comino molido (1045, 1043, 426124, 424906).
+- v4.70: Olivares: fotos de cúrcuma, albahaca y curry (429090, 430049, 429764).
