@@ -284,7 +284,7 @@ SEPARADORES = False      # hoja separadora por categoría (quitada a pedido de N
 
 _h2 = ROOT / 'data/hojas_2_columnas.json'            # hojas con productos más grandes, 2 por fila (marcas principales)
 HOJAS_2COL = set(json.loads(_h2.read_text(encoding='utf-8'))) if _h2.exists() else set()
-K2 = ((W - 2 * M - GAP) / 2) / CARD_W                  # factor de agrandado de las tarjetas de 2 columnas
+K2 = min(((W - 2 * M - GAP) / 2) / CARD_W, (BOT_ALTO - BAND_H - 2 * GAP) / 3 / CARD_H)   # agrandado de las tarjetas de 2 columnas: entran 3 filas (6 productos) por hoja
 
 def armar_paginas():
     """UNA MARCA POR HOJA (para poder quitar una marca borrando sus hojas).
@@ -623,7 +623,7 @@ def main():
             esc = K2 if m_ in HOJAS_2COL else (1.4 if CUENTA.get(m_, 99) <= 2 else 1.0)           # marcas con 1–2 productos: tarjetas grandes
             cw, chh = CARD_W * esc, CARD_H * esc
             for _, _, ch in fila:
-                x0 = M if m_ in HOJAS_2COL else ((W - (len(ch) * cw + (len(ch) - 1) * GAP)) / 2 if esc > 1 and CUENTA.get(m_, 99) > 1 else M)   # 1 producto: a la izquierda, deja lugar para sumar
+                x0 = (W - (len(ch) * cw + (len(ch) - 1) * GAP)) / 2 if m_ in HOJAS_2COL else ((W - (len(ch) * cw + (len(ch) - 1) * GAP)) / 2 if esc > 1 and CUENTA.get(m_, 99) > 1 else M)   # 1 producto: a la izquierda, deja lugar para sumar
                 for col, p in enumerate(ch):
                     tarjeta(c, x0 + col * (cw + GAP), y - chh, p, cw, chh)
             y -= chh - CARD_H

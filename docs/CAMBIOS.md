@@ -819,3 +819,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.33: Hoja Especies Centurión debajo de Alicante.
 - v4.34: Queso sardo Herbal (424048): fondo gris eliminado.
 - v4.35: Hoja Sobrero y Cagnolo / Cremac con 2 productos por fila y fotos más grandes (data/hojas_2_columnas.json). Observación: foto de mozzarella cilindro (428203) con los extremos cortados.
+- v4.36: Manfrey: crema x 3 lt (50103) y x 5 lt (50104). Cremac: crema de leche x 5 lt (430103). Hoja Sobrero y Cagnolo / Cremac pasa a 3 filas de 2 (hasta 6 productos por hoja). 121 páginas.
