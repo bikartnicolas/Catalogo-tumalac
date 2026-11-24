@@ -18377,5 +18377,35 @@
   "bordes_cortados": [],
   "marca": "PROBO",
   "desc_excel": "CHORIZO COLORADO PROBO"
+ },
+ {
+  "orden": 1180,
+  "pagina_original": 6,
+  "seccion_pagina": "LACTEOS / FIAMBRES Y EMBUTIDOS",
+  "codigo": "418755",
+  "nombre": "SALAME BASTON PICADO FINO PROBO",
+  "imagen": "assets/fotos_nuevas/418755.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/418755.jpg",
+  "img_ancho": 990,
+  "img_alto": 721,
+  "posible_recorte": false,
+  "bordes_cortados": [],
+  "marca": "PROBO",
+  "desc_excel": "SALAME BASTON PICADO FINO PROBO"
+ },
+ {
+  "orden": 1181,
+  "pagina_original": 6,
+  "seccion_pagina": "LACTEOS / FIAMBRES Y EMBUTIDOS",
+  "codigo": "418754",
+  "nombre": "SALAME BASTON PICADO GRUESO PROBO",
+  "imagen": "assets/fotos_nuevas/418754.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/418754.jpg",
+  "img_ancho": 745,
+  "img_alto": 990,
+  "posible_recorte": false,
+  "bordes_cortados": [],
+  "marca": "PROBO",
+  "desc_excel": "SALAME BASTON PICADO GRUESO PROBO"
  }
 ]
