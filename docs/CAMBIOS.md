@@ -859,3 +859,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.73: Inalpa: agregados 426249 (jardinera) y 429767 (mix choclo/zanahoria); hoja completa (9 productos).
 - v4.74: Probo: agregados salamín 3622 (418750) y chorizo colorado (427602) con fotos tomadas en depósito (recorte manual, calidad menor).
 - v4.75: Probo: salames bastón picado fino (418755) y grueso (418754).
+- v4.76: Probo: foto nueva del chorizo colorado (427602), completa y sobre fondo blanco.
