@@ -14,12 +14,6 @@
    "VANGUARD"
   ]
  },
- "SOBRERO Y CAGNOLO / CREMAC": {
-  "orden": [
-   "SOBRERO",
-   "CREMAC"
-  ]
- },
  "ALCAZAR Y MENOYO": {
   "orden": [
    "ALCAZAR",
@@ -94,6 +88,12 @@
    "MULTIMAX",
    "I LOVE BICARBONATO",
    "PURIC AIR"
+  ]
+ },
+ "SOBRERO Y CAGNOLO / CREMAC": {
+  "orden": [
+   "SOBRERO",
+   "CREMAC"
   ]
  }
 }

@@ -379,6 +379,9 @@ def banda_sub(c, y_top, nombre, hoja=''):
 _hs = ROOT / 'data/hojas_subtitulo.json'          # {"hoja": "texto"}: rótulo chico junto al título de la hoja (y de sus divisorias)
 SUBTITULO = {h.upper(): t for h, t in json.loads(_hs.read_text(encoding='utf-8')).items()} if _hs.exists() else {}
 
+_ht = ROOT / 'data/hojas_titulo.json'          # {"hoja": "título"}: título mostrado (las demás marcas van en las divisorias)
+TITULO = {h.upper(): t for h, t in json.loads(_ht.read_text(encoding='utf-8')).items()} if _ht.exists() else {}
+
 MOSTRAR_CONTINUACION = False   # rótulo 'CONTINUACIÓN' en hojas siguientes (quitado a pedido de Nico)
 
 def banda(c, y_top, marca, cont=False):
@@ -388,7 +391,7 @@ def banda(c, y_top, marca, cont=False):
     by = y_top - BAND_H
     c.setFillColor(TEAL); c.roundRect(x0, by + 5, 4.5, BAND_H - 8, 2, stroke=0, fill=1)
     tam = 16
-    nombre = marca.upper()
+    nombre = TITULO.get(marca.upper(), marca).upper()
     while pdfmetrics.stringWidth(nombre, 'Inter-Bold', tam) > (x1 - x0) * 0.62 and tam > 9: tam -= 0.5
     c.setFillColor(CARBON); c.setFont('Inter-Bold', tam)
     c.drawString(x0 + 12, by + 7, nombre)

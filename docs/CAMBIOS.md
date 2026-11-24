@@ -835,3 +835,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.49: Vanguard dentro de la hoja Herbal con divisoria.
 - v4.50: todas las hojas con 2+ marcas (salvo Manfrey, La Porteña y Upper Crock) agrupan por marca con línea divisoria; paginado por altura con ajuste de tamaño.
 - v4.51: Don Alejandro: fotos reales de fiambre cocido de pollo (427765) y de cerdo (428063); nombres completos.
+- v4.52: títulos de hojas con divisorias muestran solo la primera marca (data/hojas_titulo.json); las demás marcas figuran en su divisoria, sin repetir.
