@@ -17616,5 +17616,73 @@
   ],
   "marca": "SOBRERO",
   "desc_excel": "CREMA DE LECHE X 5LT CREMAC"
+ },
+ {
+  "orden": 1044,
+  "pagina_original": 52,
+  "seccion_pagina": "BEBIDAS / CONDIMENTOS Y ESPECIAS",
+  "codigo": "427441",
+  "nombre": "MERMELADAS MONOP DURAZNO X 120U PUELO",
+  "imagen": "assets/fotos_nuevas/427441.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/427441.jpg",
+  "img_ancho": 142,
+  "img_alto": 324,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "PUELO",
+  "desc_excel": "MERMELADAS MONOP DURAZNO X 120U PUELO"
+ },
+ {
+  "orden": 1045,
+  "pagina_original": 52,
+  "seccion_pagina": "BEBIDAS / CONDIMENTOS Y ESPECIAS",
+  "codigo": "427442",
+  "nombre": "MERMELADAS MONOP CIRUELA X 120U PUELO",
+  "imagen": "assets/fotos_nuevas/430143.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/430143.jpg",
+  "img_ancho": 142,
+  "img_alto": 324,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "PUELO",
+  "desc_excel": "MERMELADAS MONOP CIRUELA X 120U PUELO"
+ },
+ {
+  "orden": 1046,
+  "pagina_original": 52,
+  "seccion_pagina": "BEBIDAS / CONDIMENTOS Y ESPECIAS",
+  "codigo": "427443",
+  "nombre": "MERMELADAS MONOP DAMASCO X 120U PUELO",
+  "imagen": "assets/fotos_nuevas/427443.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/427443.jpg",
+  "img_ancho": 142,
+  "img_alto": 324,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "PUELO",
+  "desc_excel": "MERMELADAS MONOP DAMASCO X 120U PUELO"
+ },
+ {
+  "orden": 1047,
+  "pagina_original": 52,
+  "seccion_pagina": "BEBIDAS / CONDIMENTOS Y ESPECIAS",
+  "codigo": "427444",
+  "nombre": "MERMELADAS MONOP FRUTILLA X 120U PUELO",
+  "imagen": "assets/fotos_nuevas/427444.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/427444.jpg",
+  "img_ancho": 142,
+  "img_alto": 324,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "PUELO",
+  "desc_excel": "MERMELADAS MONOP FRUTILLA X 120U PUELO"
  }
 ]

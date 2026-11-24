@@ -822,3 +822,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.36: Manfrey: crema x 3 lt (50103) y x 5 lt (50104). Cremac: crema de leche x 5 lt (430103). Hoja Sobrero y Cagnolo / Cremac pasa a 3 filas de 2 (hasta 6 productos por hoja). 121 páginas.
 - v4.37: Crema Manfrey 200 ml (50101): foto achicada al 78 % para que quede proporcionada con la de 350 ml.
 - v4.38: Hoja Abedul debajo de Ilolay.
+- v4.39: Nueva marca PUELO (mermeladas monoporción durazno 427441, ciruela 427442 sin foto, damasco 427443, frutilla 427444) debajo de Ilolay. 122 páginas.
