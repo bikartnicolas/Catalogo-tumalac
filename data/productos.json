@@ -17716,5 +17716,20 @@
   "bordes_cortados": [],
   "marca": "MANFREY",
   "desc_excel": "YOGUR YOFREY NATURAL (20U X 140GR) MANFREY"
+ },
+ {
+  "orden": 1061,
+  "pagina_original": 6,
+  "seccion_pagina": "FIAMBRES",
+  "codigo": "429154",
+  "nombre": "SALAME MILAN S/TACC IMPERIALE CAMPO AUSTRAL",
+  "imagen": "assets/fotos_nuevas/429154.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/429154.jpg",
+  "img_ancho": 350,
+  "img_alto": 990,
+  "posible_recorte": false,
+  "bordes_cortados": [],
+  "marca": "CAMPO AUSTRAL",
+  "desc_excel": "SALAME MILAN S/TACC IMPERIALE CAMPO AUSTRAL"
  }
 ]
