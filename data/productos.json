@@ -17701,5 +17701,20 @@
   ],
   "marca": "ABEDUL",
   "desc_excel": "LECHE DESCREMADA X 100U ABEDUL"
+ },
+ {
+  "orden": 1060,
+  "pagina_original": 3,
+  "seccion_pagina": "LACTEOS",
+  "codigo": "428591",
+  "nombre": "YOGUR YOFREY NATURAL (20U X 140GR) MANFREY",
+  "imagen": "assets/fotos_nuevas/428591.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/428591.jpg",
+  "img_ancho": 774,
+  "img_alto": 990,
+  "posible_recorte": false,
+  "bordes_cortados": [],
+  "marca": "MANFREY",
+  "desc_excel": "YOGUR YOFREY NATURAL (20U X 140GR) MANFREY"
  }
 ]
