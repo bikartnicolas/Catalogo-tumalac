@@ -830,3 +830,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.44: Hoja Ilolay: nombres 'monoporción', presentaciones y rótulo 'LÍNEA MONOPORCIÓN'.
 - v4.45: Manfrey: agregado Yogur Yofrey Natural 140 g (428591).
 - v4.46: INYSA movida debajo de Puelo/Abedul (Lácteos).
+- v4.47: Quitada la hoja MAPSA.
