@@ -863,3 +863,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.77: Probo: chorizo colorado girado en vertical, como la pechera.
 - v4.78: Probo: chorizo colorado con la orientación de la pechera (arco abajo, puntas arriba).
 - v4.79: marca LOPARDO agregada (jamón cocido natural 424856 con foto; pechera 59 sin foto) en Fiambres y embutidos.
+- v4.80: Don Alejandro: agregado Jamón crudo (430277) con foto del pernil de cerdo.

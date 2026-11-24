@@ -18437,5 +18437,20 @@
   "bordes_cortados": [],
   "marca": "LOPARDO",
   "desc_excel": "PECHERA LOPARDO"
+ },
+ {
+  "orden": 1200,
+  "pagina_original": 7,
+  "seccion_pagina": "FIAMBRES Y EMBUTIDOS",
+  "codigo": "430277",
+  "nombre": "JAMON CRUDO DON ALEJANDRO",
+  "imagen": "assets/fotos_nuevas/430277.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/430277.jpg",
+  "img_ancho": 990,
+  "img_alto": 795,
+  "posible_recorte": false,
+  "bordes_cortados": [],
+  "marca": "DON ALEJANDRO",
+  "desc_excel": "JAMON CRUDO DON ALEJANDRO"
  }
 ]
