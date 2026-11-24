@@ -17783,10 +17783,10 @@
   "seccion_pagina": "ALMACEN / ACEITUNAS",
   "codigo": "147",
   "nombre": "PIMIENTA BLANCA X 1KG OLIVARES",
-  "imagen": "assets/products/p38_0443.jpg",
-  "imagen_limpia": "assets/products_clean/p38_0443.jpg",
-  "img_ancho": 244,
-  "img_alto": 336,
+  "imagen": "assets/fotos_nuevas/147.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/147.jpg",
+  "img_ancho": 990,
+  "img_alto": 764,
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
@@ -17800,10 +17800,10 @@
   "seccion_pagina": "ALMACEN / ACEITUNAS",
   "codigo": "888",
   "nombre": "PIMENTON DULCE X 1KG OLIVARES",
-  "imagen": "assets/products/p38_0443.jpg",
-  "imagen_limpia": "assets/products_clean/p38_0443.jpg",
-  "img_ancho": 244,
-  "img_alto": 336,
+  "imagen": "assets/fotos_nuevas/888.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/888.jpg",
+  "img_ancho": 990,
+  "img_alto": 534,
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
@@ -17834,10 +17834,10 @@
   "seccion_pagina": "ALMACEN / ACEITUNAS",
   "codigo": "1044",
   "nombre": "ADOBO PIZZA X 1KG OLIVARES",
-  "imagen": "assets/products/p38_0443.jpg",
-  "imagen_limpia": "assets/products_clean/p38_0443.jpg",
-  "img_ancho": 244,
-  "img_alto": 336,
+  "imagen": "assets/fotos_nuevas/1044.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/1044.jpg",
+  "img_ancho": 990,
+  "img_alto": 610,
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
