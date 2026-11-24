@@ -841,3 +841,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.55: foto nueva Triángulo de hojaldre Macarena (429829).
 - v4.56: foto nueva Polvorones Tostex (429042).
 - v4.57: foto nueva Merenguitos Tostex (429047); quitados 428728 (gelatina ananá Orloc) y 428204.
+- v4.58: Inalpa: agregados 429765, 429766, 427711; quitados Chacabuco 426910, 429437, 429438.

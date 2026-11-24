@@ -17731,5 +17731,50 @@
   "bordes_cortados": [],
   "marca": "CAMPO AUSTRAL",
   "desc_excel": "SALAME MILAN S/TACC IMPERIALE CAMPO AUSTRAL"
+ },
+ {
+  "orden": 1070,
+  "pagina_original": 34,
+  "seccion_pagina": "CONSERVAS",
+  "codigo": "429765",
+  "nombre": "DUETO ARVEJAS/CHOCLO (24U X 300GR) INALPA",
+  "imagen": "assets/fotos_nuevas/429765.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/429765.jpg",
+  "img_ancho": 925,
+  "img_alto": 990,
+  "posible_recorte": false,
+  "bordes_cortados": [],
+  "marca": "INALPA",
+  "desc_excel": "DUETO ARVEJAS/CHOCLO (24U X 300GR) INALPA"
+ },
+ {
+  "orden": 1071,
+  "pagina_original": 34,
+  "seccion_pagina": "CONSERVAS",
+  "codigo": "429766",
+  "nombre": "ZANAH/ARVEJA (24U X 300GR) INALPA",
+  "imagen": "assets/fotos_nuevas/429766.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/429766.jpg",
+  "img_ancho": 925,
+  "img_alto": 990,
+  "posible_recorte": false,
+  "bordes_cortados": [],
+  "marca": "INALPA",
+  "desc_excel": "ZANAH/ARVEJA (24U X 300GR) INALPA"
+ },
+ {
+  "orden": 1072,
+  "pagina_original": 34,
+  "seccion_pagina": "CONSERVAS",
+  "codigo": "427711",
+  "nombre": "CHOCLO CREM BCO (24U X 300GR) INALPA",
+  "imagen": "assets/fotos_nuevas/427711.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/427711.jpg",
+  "img_ancho": 928,
+  "img_alto": 990,
+  "posible_recorte": false,
+  "bordes_cortados": [],
+  "marca": "INALPA",
+  "desc_excel": "CHOCLO CREM BCO (24U X 300GR) INALPA"
  }
 ]
