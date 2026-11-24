@@ -856,3 +856,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.70: Olivares: fotos de cúrcuma, albahaca y curry (429090, 430049, 429764).
 - v4.71: Olivares: fotos de adobo pizza, pimentón dulce y pimienta blanca (1044, 888, 147).
 - v4.72: Olivares: fotos de ají molido y ajo en polvo (424577, 429089); condimentos x 1 kg completos.
+- v4.73: Inalpa: agregados 426249 (jardinera) y 429767 (mix choclo/zanahoria); hoja completa (9 productos).

@@ -18317,5 +18317,35 @@
   "bordes_cortados": [],
   "marca": "MENOYO",
   "desc_excel": "OLIVA EXTRA VIRGEN (6U X 500ML) MENOYO"
+ },
+ {
+  "orden": 1160,
+  "pagina_original": 34,
+  "seccion_pagina": "CONSERVAS",
+  "codigo": "426249",
+  "nombre": "JARDINERA LEG/HORT (24U X 300GRS) INALPA",
+  "imagen": "assets/fotos_nuevas/426249.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/426249.jpg",
+  "img_ancho": 924,
+  "img_alto": 990,
+  "posible_recorte": false,
+  "bordes_cortados": [],
+  "marca": "INALPA",
+  "desc_excel": "JARDINERA LEG/HORT (24U X 300GRS) INALPA"
+ },
+ {
+  "orden": 1161,
+  "pagina_original": 34,
+  "seccion_pagina": "CONSERVAS",
+  "codigo": "429767",
+  "nombre": "MIX CHOCLO/ZANAHORIA (24U X 300GR) INALPA",
+  "imagen": "assets/fotos_nuevas/429767.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/429767.jpg",
+  "img_ancho": 801,
+  "img_alto": 990,
+  "posible_recorte": false,
+  "bordes_cortados": [],
+  "marca": "INALPA",
+  "desc_excel": "MIX CHOCLO/ZANAHORIA (24U X 300GR) INALPA"
  }
 ]
