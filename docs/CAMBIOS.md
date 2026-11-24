@@ -831,3 +831,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.45: Manfrey: agregado Yogur Yofrey Natural 140 g (428591).
 - v4.46: INYSA movida debajo de Puelo/Abedul (Lácteos).
 - v4.47: Quitada la hoja MAPSA.
+- v4.48: Manfrey: los 4 dulces de leche juntos (40104, 40210, 427246, 428272).
