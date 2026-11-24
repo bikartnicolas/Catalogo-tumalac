@@ -194,6 +194,11 @@ def portada(c):
     c.setFillColor(CARBON); c.setFont('Inter-Medium', 10.5)
     c.drawCentredString(W / 2, y - 63, 'Venta mayorista y minorista')
     franja_contacto(c)
+    c.setStrokeColor(HexColor('#D9DCDD')); c.setLineWidth(0.5); c.line(48, 70, W - 48, 70)
+    c.setFillColor(TEAL_DARK); c.setFont('Inter-Bold', 8.5)
+    c.drawCentredString(W / 2, 54, 'HORARIO DE ATENCIÓN')
+    c.setFillColor(CARBON); c.setFont('Inter-SemiBold', 10.5)
+    c.drawCentredString(W / 2, 39, 'Lunes a viernes de 7 a 19 hs  ·  Sábados de 7 a 12.30 hs')
     c.showPage()
 
 def franja_contacto(c):
