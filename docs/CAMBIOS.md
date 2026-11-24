@@ -829,3 +829,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.43: Hoja Puelo/Abedul: nombres 'monoporción' con presentación (Caja x N u · gramaje) en data/nombres_comerciales.json y rótulo 'LÍNEA MONOPORCIÓN' junto al título y a la divisoria.
 - v4.44: Hoja Ilolay: nombres 'monoporción', presentaciones y rótulo 'LÍNEA MONOPORCIÓN'.
 - v4.45: Manfrey: agregado Yogur Yofrey Natural 140 g (428591).
+- v4.46: INYSA movida debajo de Puelo/Abedul (Lácteos).
