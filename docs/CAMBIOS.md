@@ -849,3 +849,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.63: marca TEREPIN agregada (11 productos, sin foto por ahora) en Galletitas, snacks y golosinas.
 - v4.64: Menoyo: agregado Oliva extra virgen 500 ml (428821).
 - v4.65: Terepin: fotos de 427626, 430090, 430092, 430111.
+- v4.66: Terepin: fotos de 430093, 430094, 430095, 430096, 430097 (marca de agua OKS quitada).
