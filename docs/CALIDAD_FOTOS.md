@@ -18,7 +18,7 @@ El remuestreo a 300 ppp con enfoque suave evita el pixelado pero no recupera det
 - ORLOC: 273 ppi (11 fotos)
 - PROBO: 289 ppi (2 fotos)
 - ORIETA: 295 ppi (9 fotos)
-- SOBRERO Y CAGNOLO: 302 ppi (4 fotos)
+- SOBRERO Y CAGNOLO / CREMAC: 302 ppi (4 fotos)
 - PRIMER PREMIO: 307 ppi (2 fotos)
 - CANALE Y MOLTO: 318 ppi (3 fotos)
 - FRIGORIFICO 73: 325 ppi (2 fotos)
