@@ -17776,5 +17776,209 @@
   "bordes_cortados": [],
   "marca": "INALPA",
   "desc_excel": "CHOCLO CREM BCO (24U X 300GR) INALPA"
+ },
+ {
+  "orden": 1080,
+  "pagina_original": 38,
+  "seccion_pagina": "ALMACEN / ACEITUNAS",
+  "codigo": "147",
+  "nombre": "PIMIENTA BLANCA X 1KG OLIVARES",
+  "imagen": "assets/products/p38_0443.jpg",
+  "imagen_limpia": "assets/products_clean/p38_0443.jpg",
+  "img_ancho": 244,
+  "img_alto": 336,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "OLIVARES DEL CESAR",
+  "desc_excel": "PIMIENTA BLANCA X 1KG OLIVARES"
+ },
+ {
+  "orden": 1081,
+  "pagina_original": 38,
+  "seccion_pagina": "ALMACEN / ACEITUNAS",
+  "codigo": "888",
+  "nombre": "PIMENTON DULCE X 1KG OLIVARES",
+  "imagen": "assets/products/p38_0443.jpg",
+  "imagen_limpia": "assets/products_clean/p38_0443.jpg",
+  "img_ancho": 244,
+  "img_alto": 336,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "OLIVARES DEL CESAR",
+  "desc_excel": "PIMENTON DULCE X 1KG OLIVARES"
+ },
+ {
+  "orden": 1082,
+  "pagina_original": 38,
+  "seccion_pagina": "ALMACEN / ACEITUNAS",
+  "codigo": "1043",
+  "nombre": "PROVENZAL X 1KG OLIVARES",
+  "imagen": "assets/products/p38_0443.jpg",
+  "imagen_limpia": "assets/products_clean/p38_0443.jpg",
+  "img_ancho": 244,
+  "img_alto": 336,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "OLIVARES DEL CESAR",
+  "desc_excel": "PROVENZAL X 1KG OLIVARES"
+ },
+ {
+  "orden": 1083,
+  "pagina_original": 38,
+  "seccion_pagina": "ALMACEN / ACEITUNAS",
+  "codigo": "1044",
+  "nombre": "ADOBO PIZZA X 1KG OLIVARES",
+  "imagen": "assets/products/p38_0443.jpg",
+  "imagen_limpia": "assets/products_clean/p38_0443.jpg",
+  "img_ancho": 244,
+  "img_alto": 336,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "OLIVARES DEL CESAR",
+  "desc_excel": "ADOBO PIZZA X 1KG OLIVARES"
+ },
+ {
+  "orden": 1084,
+  "pagina_original": 38,
+  "seccion_pagina": "ALMACEN / ACEITUNAS",
+  "codigo": "1045",
+  "nombre": "OREGANO X 1KG OLIVARES",
+  "imagen": "assets/products/p38_0443.jpg",
+  "imagen_limpia": "assets/products_clean/p38_0443.jpg",
+  "img_ancho": 244,
+  "img_alto": 336,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "OLIVARES DEL CESAR",
+  "desc_excel": "OREGANO X 1KG OLIVARES"
+ },
+ {
+  "orden": 1085,
+  "pagina_original": 38,
+  "seccion_pagina": "ALMACEN / ACEITUNAS",
+  "codigo": "424577",
+  "nombre": "AJI MOLIDO X 1KG OLIVARES",
+  "imagen": "assets/products/p38_0443.jpg",
+  "imagen_limpia": "assets/products_clean/p38_0443.jpg",
+  "img_ancho": 244,
+  "img_alto": 336,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "OLIVARES DEL CESAR",
+  "desc_excel": "AJI MOLIDO X 1KG OLIVARES"
+ },
+ {
+  "orden": 1086,
+  "pagina_original": 38,
+  "seccion_pagina": "ALMACEN / ACEITUNAS",
+  "codigo": "424906",
+  "nombre": "COMINO MOLIDO X 1KG OLIVARES",
+  "imagen": "assets/products/p38_0443.jpg",
+  "imagen_limpia": "assets/products_clean/p38_0443.jpg",
+  "img_ancho": 244,
+  "img_alto": 336,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "OLIVARES DEL CESAR",
+  "desc_excel": "COMINO MOLIDO X 1KG OLIVARES"
+ },
+ {
+  "orden": 1087,
+  "pagina_original": 38,
+  "seccion_pagina": "ALMACEN / ACEITUNAS",
+  "codigo": "426124",
+  "nombre": "CHIMICHURRI X 1KG OLIVARES",
+  "imagen": "assets/products/p38_0443.jpg",
+  "imagen_limpia": "assets/products_clean/p38_0443.jpg",
+  "img_ancho": 244,
+  "img_alto": 336,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "OLIVARES DEL CESAR",
+  "desc_excel": "CHIMICHURRI X 1KG OLIVARES"
+ },
+ {
+  "orden": 1088,
+  "pagina_original": 38,
+  "seccion_pagina": "ALMACEN / ACEITUNAS",
+  "codigo": "429089",
+  "nombre": "AJO EN POLVO X 1KG OLIVARES",
+  "imagen": "assets/products/p38_0443.jpg",
+  "imagen_limpia": "assets/products_clean/p38_0443.jpg",
+  "img_ancho": 244,
+  "img_alto": 336,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "OLIVARES DEL CESAR",
+  "desc_excel": "AJO EN POLVO X 1KG OLIVARES"
+ },
+ {
+  "orden": 1089,
+  "pagina_original": 38,
+  "seccion_pagina": "ALMACEN / ACEITUNAS",
+  "codigo": "429090",
+  "nombre": "CURCUMA X 1KG OLIVARES",
+  "imagen": "assets/products/p38_0443.jpg",
+  "imagen_limpia": "assets/products_clean/p38_0443.jpg",
+  "img_ancho": 244,
+  "img_alto": 336,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "OLIVARES DEL CESAR",
+  "desc_excel": "CURCUMA X 1KG OLIVARES"
+ },
+ {
+  "orden": 1090,
+  "pagina_original": 38,
+  "seccion_pagina": "ALMACEN / ACEITUNAS",
+  "codigo": "429764",
+  "nombre": "CURRY X 1KG OLIVARES",
+  "imagen": "assets/products/p38_0443.jpg",
+  "imagen_limpia": "assets/products_clean/p38_0443.jpg",
+  "img_ancho": 244,
+  "img_alto": 336,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "OLIVARES DEL CESAR",
+  "desc_excel": "CURRY X 1KG OLIVARES"
+ },
+ {
+  "orden": 1091,
+  "pagina_original": 38,
+  "seccion_pagina": "ALMACEN / ACEITUNAS",
+  "codigo": "430049",
+  "nombre": "ALBAHACA X 1KG OLIVARES",
+  "imagen": "assets/products/p38_0443.jpg",
+  "imagen_limpia": "assets/products_clean/p38_0443.jpg",
+  "img_ancho": 244,
+  "img_alto": 336,
+  "posible_recorte": true,
+  "bordes_cortados": [
+   "abajo"
+  ],
+  "marca": "OLIVARES DEL CESAR",
+  "desc_excel": "ALBAHACA X 1KG OLIVARES"
  }
 ]
