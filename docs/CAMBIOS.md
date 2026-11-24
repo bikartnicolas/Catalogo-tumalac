@@ -837,3 +837,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.51: Don Alejandro: fotos reales de fiambre cocido de pollo (427765) y de cerdo (428063); nombres completos.
 - v4.52: títulos de hojas con divisorias muestran solo la primera marca (data/hojas_titulo.json); las demás marcas figuran en su divisoria, sin repetir.
 - v4.53: Campo Austral: agregado Salame Milán Imperiale s/TACC (429154).
+- v4.54: hoja Canale: título sin Molto (no tiene productos Molto).
