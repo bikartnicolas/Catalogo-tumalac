@@ -848,3 +848,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.62: foto de vinagre de manzana Menoyo 250 ml (428822) reemplazada.
 - v4.63: marca TEREPIN agregada (11 productos, sin foto por ahora) en Galletitas, snacks y golosinas.
 - v4.64: Menoyo: agregado Oliva extra virgen 500 ml (428821).
+- v4.65: Terepin: fotos de 427626, 430090, 430092, 430111.
