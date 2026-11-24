@@ -18302,5 +18302,20 @@
   ],
   "marca": "TEREPIN",
   "desc_excel": "PEPAS C/DURAZNO (18U X 260GR) TEREPIN"
+ },
+ {
+  "orden": 1150,
+  "pagina_original": 25,
+  "seccion_pagina": "ADEREZOS Y ACEITES",
+  "codigo": "428821",
+  "nombre": "OLIVA EXTRA VIRGEN (6U X 500ML) MENOYO",
+  "imagen": "assets/fotos_nuevas/428821.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/428821.jpg",
+  "img_ancho": 288,
+  "img_alto": 990,
+  "posible_recorte": false,
+  "bordes_cortados": [],
+  "marca": "MENOYO",
+  "desc_excel": "OLIVA EXTRA VIRGEN (6U X 500ML) MENOYO"
  }
 ]
