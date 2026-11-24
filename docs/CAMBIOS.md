@@ -851,3 +851,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.65: Terepin: fotos de 427626, 430090, 430092, 430111.
 - v4.66: Terepin: fotos de 430093, 430094, 430095, 430096, 430097 (marca de agua OKS quitada).
 - v4.67: Terepin: foto de pepas de batata (430110).
+- v4.68: Terepin: foto de pepas membrillo 500 g (430091); hoja completa.

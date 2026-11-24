@@ -18156,10 +18156,10 @@
   "seccion_pagina": "ALMACEN / ACEITUNAS",
   "codigo": "430091",
   "nombre": "PEPAS MEMBRILLO (12U X 500GR) TEREPIN",
-  "imagen": "assets/products/p38_0443.jpg",
-  "imagen_limpia": "assets/products_clean/p38_0443.jpg",
-  "img_ancho": 244,
-  "img_alto": 336,
+  "imagen": "assets/fotos_nuevas/430091.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/430091.jpg",
+  "img_ancho": 695,
+  "img_alto": 990,
   "posible_recorte": true,
   "bordes_cortados": [
    "abajo"
