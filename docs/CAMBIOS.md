@@ -818,3 +818,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.32: Hoja Mediterránea debajo de Sobrero y Cagnolo / Cremac.
 - v4.33: Hoja Especies Centurión debajo de Alicante.
 - v4.34: Queso sardo Herbal (424048): fondo gris eliminado.
+- v4.35: Hoja Sobrero y Cagnolo / Cremac con 2 productos por fila y fotos más grandes (data/hojas_2_columnas.json). Observación: foto de mozzarella cilindro (428203) con los extremos cortados.

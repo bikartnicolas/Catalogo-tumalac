@@ -282,6 +282,10 @@ def _agrupar():
 CATEGORIAS = {}
 SEPARADORES = False      # hoja separadora por categoría (quitada a pedido de Nico; el orden por categoría se mantiene)
 
+_h2 = ROOT / 'data/hojas_2_columnas.json'            # hojas con productos más grandes, 2 por fila (marcas principales)
+HOJAS_2COL = set(json.loads(_h2.read_text(encoding='utf-8'))) if _h2.exists() else set()
+K2 = ((W - 2 * M - GAP) / 2) / CARD_W                  # factor de agrandado de las tarjetas de 2 columnas
+
 def armar_paginas():
     """UNA MARCA POR HOJA (para poder quitar una marca borrando sus hojas).
     Marcas alfabéticas ('Otros productos' al final). Cada hoja: banda + hasta 4 filas de 3.
@@ -299,9 +303,10 @@ def armar_paginas():
             cat_actual = cat_de[m]
             pags.append(('__CAT__', (cat_actual, [h for h in CATEGORIAS[cat_actual] if h in grupos])))
         prods = grupos[m]
-        filas = [prods[i:i + COLS] for i in range(0, len(prods), COLS)]
-        for k in range(0, len(filas), por_hoja):
-            bloque = filas[k:k + por_hoja]
+        cols_m, por_hoja_m = (2, max(1, int((BOT_ALTO - BAND_H + GAP) / (CARD_H * K2 + GAP)))) if m in HOJAS_2COL else (COLS, por_hoja)
+        filas = [prods[i:i + cols_m] for i in range(0, len(prods), cols_m)]
+        for k in range(0, len(filas), por_hoja_m):
+            bloque = filas[k:k + por_hoja_m]
             etiqueta = m if k == 0 else m + '  ·  continuación'
             pags.append((m, [[(m, etiqueta if i == 0 else None, ch)] for i, ch in enumerate(bloque)]))
     return pags
@@ -615,10 +620,10 @@ def main():
                     if e: banda(c, y, m_, 'continuación' in e)
                 y -= BAND_H + GAP
             m_ = fila[0][0]
-            esc = 1.4 if CUENTA.get(m_, 99) <= 2 else 1.0           # marcas con 1–2 productos: tarjetas grandes
+            esc = K2 if m_ in HOJAS_2COL else (1.4 if CUENTA.get(m_, 99) <= 2 else 1.0)           # marcas con 1–2 productos: tarjetas grandes
             cw, chh = CARD_W * esc, CARD_H * esc
             for _, _, ch in fila:
-                x0 = (W - (len(ch) * cw + (len(ch) - 1) * GAP)) / 2 if esc > 1 and CUENTA.get(m_, 99) > 1 else M   # 1 producto: a la izquierda, deja lugar para sumar
+                x0 = M if m_ in HOJAS_2COL else ((W - (len(ch) * cw + (len(ch) - 1) * GAP)) / 2 if esc > 1 and CUENTA.get(m_, 99) > 1 else M)   # 1 producto: a la izquierda, deja lugar para sumar
                 for col, p in enumerate(ch):
                     tarjeta(c, x0 + col * (cw + GAP), y - chh, p, cw, chh)
             y -= chh - CARD_H
