@@ -839,3 +839,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.53: Campo Austral: agregado Salame Milán Imperiale s/TACC (429154).
 - v4.54: hoja Canale: título sin Molto (no tiene productos Molto).
 - v4.55: foto nueva Triángulo de hojaldre Macarena (429829).
+- v4.56: foto nueva Polvorones Tostex (429042).
