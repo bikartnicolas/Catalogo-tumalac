@@ -3,7 +3,7 @@
 Generado por `src/build_catalogo.py`. ppi = píxeles reales de la foto original por pulgada en el tamaño en que sale impresa (ideal para papel fotográfico: 300).
 
 - Fotos con imagen en el catálogo: 943
-- Mediana: 528 ppi
+- Mediana: 531 ppi
 - Menos de 100 ppi: 1
 - 100–150 ppi: 11
 - 150–200 ppi: 22
@@ -27,4 +27,4 @@ El remuestreo a 300 ppp con enfoque suave evita el pixelado pero no recupera det
 - LHERITIER: 341 ppi (46 fotos)
 - ILOLAY: 345 ppi (4 fotos)
 - LA PORTEÑA: 362 ppi (100 fotos)
-- HERBAL: 396 ppi (2 fotos)
+- MEDITERRANEA: 397 ppi (2 fotos)

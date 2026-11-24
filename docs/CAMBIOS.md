@@ -832,3 +832,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.46: INYSA movida debajo de Puelo/Abedul (Lácteos).
 - v4.47: Quitada la hoja MAPSA.
 - v4.48: Manfrey: los 4 dulces de leche juntos (40104, 40210, 427246, 428272).
+- v4.49: Vanguard dentro de la hoja Herbal con divisoria.
