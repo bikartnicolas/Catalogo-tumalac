@@ -865,3 +865,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.79: marca LOPARDO agregada (jamón cocido natural 424856 con foto; pechera 59 sin foto) en Fiambres y embutidos.
 - v4.80: Don Alejandro: agregado Jamón crudo (430277) con foto del pernil de cerdo.
 - v4.81: marca BUENAS SIERRAS (B.S) agregada en Fiambres y embutidos: panceta ahumada con cuero (430115) y panceta salada (430116), con foto.
+- v4.82: Lopardo: pechera (59) con foto; ya no usa placeholder.
