@@ -18347,5 +18347,35 @@
   "bordes_cortados": [],
   "marca": "INALPA",
   "desc_excel": "MIX CHOCLO/ZANAHORIA (24U X 300GR) INALPA"
+ },
+ {
+  "orden": 1170,
+  "pagina_original": 6,
+  "seccion_pagina": "LACTEOS / FIAMBRES Y EMBUTIDOS",
+  "codigo": "418750",
+  "nombre": "SALAMIN 3622 PROBO",
+  "imagen": "assets/fotos_nuevas/418750.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/418750.jpg",
+  "img_ancho": 374,
+  "img_alto": 990,
+  "posible_recorte": false,
+  "bordes_cortados": [],
+  "marca": "PROBO",
+  "desc_excel": "SALAMIN 3622 PROBO"
+ },
+ {
+  "orden": 1171,
+  "pagina_original": 6,
+  "seccion_pagina": "LACTEOS / FIAMBRES Y EMBUTIDOS",
+  "codigo": "427602",
+  "nombre": "CHORIZO COLORADO PROBO",
+  "imagen": "assets/fotos_nuevas/427602.jpg",
+  "imagen_limpia": "assets/fotos_nuevas/427602.jpg",
+  "img_ancho": 351,
+  "img_alto": 990,
+  "posible_recorte": false,
+  "bordes_cortados": [],
+  "marca": "PROBO",
+  "desc_excel": "CHORIZO COLORADO PROBO"
  }
 ]
