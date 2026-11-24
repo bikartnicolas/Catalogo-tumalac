@@ -833,3 +833,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.47: Quitada la hoja MAPSA.
 - v4.48: Manfrey: los 4 dulces de leche juntos (40104, 40210, 427246, 428272).
 - v4.49: Vanguard dentro de la hoja Herbal con divisoria.
+- v4.50: todas las hojas con 2+ marcas (salvo Manfrey, La Porteña y Upper Crock) agrupan por marca con línea divisoria; paginado por altura con ajuste de tamaño.

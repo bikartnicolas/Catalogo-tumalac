@@ -1,1 +1,99 @@
-{"PUELO": {"orden": ["PUELO", "ABEDUL"], "escala": {"ABEDUL": 1.4}}, "HERBAL": {"orden": ["HERBAL", "VANGUARD"]}}
+{
+ "PUELO": {
+  "orden": [
+   "PUELO",
+   "ABEDUL"
+  ],
+  "escala": {
+   "ABEDUL": 1.4
+  }
+ },
+ "HERBAL": {
+  "orden": [
+   "HERBAL",
+   "VANGUARD"
+  ]
+ },
+ "SOBRERO Y CAGNOLO / CREMAC": {
+  "orden": [
+   "SOBRERO",
+   "CREMAC"
+  ]
+ },
+ "ALCAZAR Y MENOYO": {
+  "orden": [
+   "ALCAZAR",
+   "MENOYO"
+  ]
+ },
+ "LA TOSCANA Y OLIVE OIL": {
+  "orden": [
+   "LA TOSCANA",
+   "OLIVE OIL"
+  ]
+ },
+ "EL GALLEGO Y GALLARDO": {
+  "orden": [
+   "EL GALLEGO",
+   "GALLARDO"
+  ]
+ },
+ "DOÑA ANA E INDEPENDENCIA": {
+  "orden": [
+   "DOÑA ANA",
+   "INDEPENDENCIA"
+  ]
+ },
+ "DON MARCOS, MERECIDO, PERSEGUIDO Y DOMINANTE": {
+  "orden": [
+   "DON MARCOS",
+   "MERECIDO",
+   "PERSEGUIDO",
+   "DOMINANTE"
+  ]
+ },
+ "GENTLEMAN Y ACAPULCO": {
+  "orden": [
+   "GENTLEMAN",
+   "ACAPULCO"
+  ]
+ },
+ "LA VIRGINIA": {
+  "orden": [
+   "LA VIRGINIA",
+   "TUY",
+   "LITORAL"
+  ]
+ },
+ "MAÑANITA Y PLAYADITO": {
+  "orden": [
+   "MAÑANITA",
+   "PLAYADITO"
+  ]
+ },
+ "TUTTI Y SMUDIS": {
+  "orden": [
+   "TUTTI",
+   "SMUDIS"
+  ]
+ },
+ "FRUTAFIEL Y GOLDEN SAFT": {
+  "orden": [
+   "FRUTAFIEL",
+   "GOLDEN SAFT"
+  ]
+ },
+ "EON, SELADA Y CARA DE PERRO": {
+  "orden": [
+   "SELADA",
+   "CARA DE PERRO"
+  ]
+ },
+ "MULTIMAX E I LOVE BICARBONATO": {
+  "orden": [
+   "MULTIMAX",
+   "I LOVE BICARBONATO",
+   "PURIC AIR"
+  ]
+ }
+}

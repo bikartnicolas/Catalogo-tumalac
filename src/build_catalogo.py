@@ -287,6 +287,7 @@ def _agrupar():
     if SIN_MARCA in grupos: nombres.append(SIN_MARCA)
     return grupos, nombres
 
+ESC_FILA = {}       # {id(fila): factor de reducción} en hojas con divisorias que no entran a tamaño completo
 ESC_MARCA = {}      # {hoja: {marca original: factor}} para destacar una marca dentro de una hoja compartida
 DIVISORIA = {}
 CATEGORIAS = {}
@@ -324,6 +325,28 @@ def armar_paginas():
                     if i == 0 and prev is not None: sub_de_fila[len(filas)] = mo
                     filas.append(grp[i:i + cols_m])
                 prev = mo
+        if m.upper() in DIVISORIA:      # paginado por altura: las divisorias ocupan lugar
+            def _esc(fila):
+                em = ESC_MARCA.get(m.upper(), {}).get(fila[0].get('_marca_orig', '').upper())
+                return em or (K2 if m in HOJAS_2COL else (1.4 if CUENTA.get(m, 99) <= 2 else 1.0))
+            lim = BOT_ALTO - BAND_H + GAP
+            def _ajuste(idxs):      # factor de reducción (<=1) para que las filas + divisorias entren en la hoja
+                hs = sum(CARD_H * _esc(filas[i]) for i in idxs)
+                fijo = len(idxs) * GAP + sum(BAND_H + GAP for i in idxs if i in sub_de_fila)
+                return min(1.0, (lim - fijo) / hs)
+            bloques, act = [], []
+            for i in range(len(filas)):
+                if act and _ajuste(act + [i]) < 0.88: bloques.append(act); act = []
+                act.append(i)
+            if act: bloques.append(act)
+            for n, idxs in enumerate(bloques):
+                fs = []
+                for j, i in enumerate(idxs):
+                    if j == 0: lab = m if n == 0 else m + '  ·  continuación'; lab = lab + ('\x00SUB:' + sub_de_fila[i] if (i in sub_de_fila and n > 0) else '')
+                    else: lab = ('\x00SUB:' + sub_de_fila[i]) if i in sub_de_fila else None
+                    ESC_FILA[id(filas[i])] = _ajuste(idxs); fs.append([(m, lab, filas[i])])
+                pags.append((m, fs))
+            continue
         for k in range(0, len(filas), por_hoja_m):
             bloque = filas[k:k + por_hoja_m]
             etiqueta = m if k == 0 else m + '  ·  continuación'
@@ -654,15 +677,19 @@ def main():
         for fila in filas:
             if any(e for _, e, _ in fila):
                 for m_, e, ch in fila:
-                    if e and e.startswith('\x00SUB:'): banda_sub(c, y, e[5:], m_)
+                    if e and '\x00SUB:' in e and not e.startswith('\x00SUB:'):
+                        banda(c, y, m_, True); y -= BAND_H + GAP; banda_sub(c, y, e.split('\x00SUB:')[1], m_)
+                    elif e and e.startswith('\x00SUB:'): banda_sub(c, y, e[5:], m_)
                     elif e: banda(c, y, m_, 'continuación' in e)
                 y -= BAND_H + GAP
             m_ = fila[0][0]
             esc_m = ESC_MARCA.get(m_.upper(), {}).get(fila[0][2][0].get('_marca_orig', '').upper()) if fila[0][2] else None
             esc = esc_m or (K2 if m_ in HOJAS_2COL else (1.4 if CUENTA.get(m_, 99) <= 2 else 1.0))           # marcas con 1–2 productos: tarjetas grandes
+            fm = ESC_FILA.get(id(fila[0][2]), 1.0)
+            if fm < 1: esc *= fm
             cw, chh = CARD_W * esc, CARD_H * esc
             for _, _, ch in fila:
-                x0 = (W - (len(ch) * cw + (len(ch) - 1) * GAP)) / 2 if (m_ in HOJAS_2COL or esc_m) else ((W - (len(ch) * cw + (len(ch) - 1) * GAP)) / 2 if esc > 1 and CUENTA.get(m_, 99) > 1 else M)   # 1 producto: a la izquierda, deja lugar para sumar
+                x0 = (W - (len(ch) * cw + (len(ch) - 1) * GAP)) / 2 if (m_ in HOJAS_2COL or esc_m or fm < 1) else ((W - (len(ch) * cw + (len(ch) - 1) * GAP)) / 2 if esc > 1 and CUENTA.get(m_, 99) > 1 else M)   # 1 producto: a la izquierda, deja lugar para sumar
                 for col, p in enumerate(ch):
                     tarjeta(c, x0 + col * (cw + GAP), y - chh, p, cw, chh)
             y -= chh - CARD_H
