@@ -3,7 +3,7 @@
 
 Diseño: fondo blanco · tarjetas con borde negro · marco de página con los
 colores del logo (verde azulado #52BAAF + carbón #313133) · tipografía Inter.
-Uso: python3 src/build_catalogo.py  ->  output/Catalogo_TUMALAC_v2.pdf
+Uso: python3 src/build_catalogo.py  ->  output/Catalogo_TUMALAC_DD-MM-AA.pdf  (fecha de generación)
 """
 import json, sys
 from itertools import groupby
@@ -22,7 +22,13 @@ rl_config.useA85 = 0      # imágenes en binario (sin ASCII85): el PDF pesa ~25 
 
 ROOT = Path(__file__).resolve().parent.parent
 import os
-OUT = ROOT / os.environ.get('CATALOGO_OUT', 'output/Catalogo_TUMALAC_v2.pdf')
+from datetime import datetime
+from zoneinfo import ZoneInfo
+FECHA = datetime.now(ZoneInfo('America/Argentina/Buenos_Aires')).strftime('%d-%m-%y')
+OUT = ROOT / os.environ.get('CATALOGO_OUT', f'output/Catalogo_TUMALAC_{FECHA}.pdf')
+# se borran versiones anteriores para que quede un solo PDF en output/
+for _v in OUT.parent.glob('Catalogo_TUMALAC_*.pdf'):
+    if _v != OUT: _v.unlink()
 DISENO_V2 = os.environ.get('DISENO_V2', '1') == '1'   # tipografía y líneas afinadas (propuesta a validar con Nico)
 
 # ── Marca ───────────────────────────────────────────────────────────────

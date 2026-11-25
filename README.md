@@ -2,7 +2,7 @@
 
 Rediseño del catálogo comercial (85 páginas, 1.006 productos, sin precios).
 
-**Resultado:** [`output/Catalogo_TUMALAC_v2.pdf`](output/Catalogo_TUMALAC_v2.pdf)
+**Resultado:** `output/Catalogo_TUMALAC_DD-MM-AA.pdf` (lleva la fecha en que se generó)
 **Original (referencia):** [`original/Catalogo_TUMALAC_original.pdf`](original/Catalogo_TUMALAC_original.pdf)
 
 ## Estructura
