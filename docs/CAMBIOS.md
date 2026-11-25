@@ -867,3 +867,4 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.81: marca BUENAS SIERRAS (B.S) agregada en Fiambres y embutidos: panceta ahumada con cuero (430115) y panceta salada (430116), con foto.
 - v4.82: Lopardo: pechera (59) con foto; ya no usa placeholder.
 - v4.83: portada: agregado horario de atención (lunes a viernes 7 a 19 hs, sábados 7 a 12.30 hs).
+- v4.84: Don Marcos: agregado Arroz parboil x 5 kg (430282) con foto, a continuación de los arroces largo fino.

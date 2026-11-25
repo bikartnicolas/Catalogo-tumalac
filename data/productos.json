@@ -18482,5 +18482,20 @@
     "bordes_cortados": [],
     "marca": "BUENAS SIERRAS",
     "desc_excel": "PANCETA SALADA BUENAS SIERRAS"
+  },
+  {
+    "orden": 1203,
+    "pagina_original": 35,
+    "seccion_pagina": "ALMACEN",
+    "codigo": "430282",
+    "nombre": "ARROZ PARBOIL X 5KG DON MARCOS",
+    "imagen": "assets/fotos_nuevas/430282.jpg",
+    "imagen_limpia": "assets/fotos_nuevas/430282.jpg",
+    "img_ancho": 806,
+    "img_alto": 990,
+    "posible_recorte": false,
+    "bordes_cortados": [],
+    "marca": "DON MARCOS",
+    "desc_excel": "ARROZ PARBOIL X 5KG DON MARCOS"
   }
 ]
