@@ -553,7 +553,7 @@ def tarjeta(c, x, y, p, CARD_W=CARD_W, CARD_H=CARD_H):
     R, pad = 5, 9 * k
     c.setFillColor(white); c.setStrokeColor(black); c.setLineWidth(0.8)
     c.roundRect(x, y, CARD_W, CARD_H, R, stroke=0, fill=1)
-    ph = CARD_H * ((0.81 if k == 1 else 0.80) - (0.09 if CON_PRECIOS else 0))                                  # alto del panel de imagen
+    ph = CARD_H * ((0.81 if k == 1 else 0.80) - (0.12 if CON_PRECIOS else 0))                                  # alto del panel de imagen
     py_ = y + CARD_H - ph
     c.saveState()
     pth = c.beginPath(); pth.roundRect(x, y, CARD_W, CARD_H, R); c.clipPath(pth, stroke=0, fill=0)
@@ -620,11 +620,17 @@ def tarjeta(c, x, y, p, CARD_W=CARD_W, CARD_H=CARD_H):
             pl = texto_envuelto(c, pres, 'Inter', 7 * k, disp, 1)[0]
             c.setFillColor(HexColor('#55595C') if DISENO_V2 else GREY); c.setFont('Inter', 7 * k); c.drawString(x + pad, base, pl)
     if CON_PRECIOS and p['codigo'].strip() in PRECIOS:
-        c.setFillColor(TEAL_DARK); c.setFont('Inter-Bold', 10.5 * k)
-        _t = _fmt_precio(PRECIOS[p['codigo'].strip()])
-        c.drawString(x + pad, base + 9.2 * k, _t)
-        c.setFillColor(HexColor('#55595C')); c.setFont('Inter-Medium', 7 * k)       # el precio es siempre por unidad
-        c.drawString(x + pad + pdfmetrics.stringWidth(_t, 'Inter-Bold', 10.5 * k) + 4 * k, base + 9.2 * k, 'x unidad')
+        # etiqueta de precio: pastilla carbón (contraste ~13:1), "$" en verde azulado, importe en blanco, "x unidad" al costado
+        num = _fmt_precio(PRECIOS[p['codigo'].strip()])[2:]
+        fs, fd = 10.2 * k, 7.6 * k
+        wd, wn = pdfmetrics.stringWidth('$', 'Inter-Bold', fd), pdfmetrics.stringWidth(num, 'Inter-Bold', fs)
+        pz, hz = 6 * k, 14 * k
+        yb = base + 7.7 * k
+        c.setFillColor(CARBON); c.roundRect(x + pad, yb, wd + wn + 2 * pz + 2 * k, hz, hz / 2, stroke=0, fill=1)
+        c.setFillColor(TEAL); c.setFont('Inter-Bold', fd); c.drawString(x + pad + pz, yb + hz / 2 - 2.6 * k, '$')
+        c.setFillColor(white); c.setFont('Inter-Bold', fs); c.drawString(x + pad + pz + wd + 2 * k, yb + hz / 2 - 3.5 * k, num)
+        c.setFillColor(HexColor('#4A4E51')); c.setFont('Inter-Medium', 7.2 * k)      # el precio es siempre por unidad
+        c.drawString(x + pad + wd + wn + 2 * pz + 2 * k + 5 * k, yb + hz / 2 - 2.5 * k, 'x unidad')
     if cod.upper().startswith('NUEVO'):
         # cinta "NUEVO" (producto nuevo ingreso, sin código aún)
         tw = pdfmetrics.stringWidth('NUEVO', 'Inter-Bold', 7 * k) + 12 * k
