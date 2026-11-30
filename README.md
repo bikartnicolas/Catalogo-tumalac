@@ -21,6 +21,8 @@ Rediseño del catálogo comercial (85 páginas, 1.006 productos, sin precios).
 
 ## Documentación
 
+- [`docs/CATALOGO_CON_PRECIOS.md`](docs/CATALOGO_CON_PRECIOS.md) — versión con precios: datos, diseño de la etiqueta, pendientes
+- [`docs/HOJAS_CON_ESPACIO.md`](docs/HOJAS_CON_ESPACIO.md) — hojas con espacio libre y qué agregar
 - [`docs/CAMBIOS.md`](docs/CAMBIOS.md) — qué se cambió y por qué (versión por versión)
 - [`docs/DISENO.md`](docs/DISENO.md) — especificación visual (grilla, medidas, tipografía)
 - [`docs/MARCA_Y_LOGO.md`](docs/MARCA_Y_LOGO.md) — logo, colores y reglas de uso

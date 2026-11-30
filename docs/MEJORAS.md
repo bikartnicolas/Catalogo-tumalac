@@ -18,5 +18,9 @@
 
 ## Baja
 - [ ] Versión liviana (≈5 MB) para WhatsApp y versión alta calidad para imprimir.
-- [ ] Versión con precios (columna opcional) tomando datos de Chess ERP.
+- [x] (HECHO v4.87–v4.89, falta cargar precios) Versión con precios. Ver [`CATALOGO_CON_PRECIOS.md`](CATALOGO_CON_PRECIOS.md).
+- [ ] Cargar precios reales en `data/precios.csv` (idealmente desde un export de Chess ERP).
+- [ ] Bloque de condiciones comerciales en las hojas con espacio libre (solo con precios). Ver [`HOJAS_CON_ESPACIO.md`](HOJAS_CON_ESPACIO.md).
+- [ ] Línea "x bulto" en la tarjeta (precio unitario × unidades del nombre).
+- [ ] Fecha de vigencia de precios en la portada de la versión con precios.
 - [ ] Generar el catálogo directamente desde Chess ERP / Google Sheets.

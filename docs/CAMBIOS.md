@@ -870,3 +870,7 @@ El cliente aprobó la portada y el marco de página. Versión vigente: **v2.16**
 - v4.84: Don Marcos: agregado Arroz parboil x 5 kg (430282) con foto, a continuación de los arroces largo fino.
 - v4.85: el PDF se genera con la fecha en el nombre (Catalogo_TUMALAC_DD-MM-AA.pdf); al regenerar se reemplaza el anterior.
 - v4.86: Cumaná: agregada Cereza marasch (428904) con foto, a continuación de los espárragos.
+- v4.87: versión con precios: `python3 src/build_catalogo.py --con-precios` genera `Catalogo_TUMALAC_CON_PRECIOS_DD-MM-AA.pdf`; los precios salen de `data/precios.csv` (plantilla con los 1.050 códigos, `src/plantilla_precios.py`). El catálogo sin precios no cambió. Ver `CATALOGO_CON_PRECIOS.md`.
+- v4.88: el precio es siempre unitario: la etiqueta lleva la leyenda "x unidad" y la columna del CSV se llama `precio_unitario`.
+- v4.89: etiqueta de precio rediseñada: pastilla carbón con importe blanco (contraste ≈ 13:1), `$` verde azulado, "x unidad" gris al costado; el panel de la foto se achica 12 % en la versión con precios.
+- v4.90: documentación de la versión con precios (`CATALOGO_CON_PRECIOS.md`) y análisis de hojas con espacio libre (`HOJAS_CON_ESPACIO.md`).

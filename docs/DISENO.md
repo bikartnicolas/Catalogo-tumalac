@@ -34,3 +34,7 @@
 - El catálogo se imprime en físico, en papel fotográfico (dato de Nico). Aplica a todas las mejoras futuras.
 - Consecuencias: (1) navegación impresa (índice, pestañas de letra), no marcadores digitales; (2) calidad de foto en impresión (las fotos de origen miden ~225 px: revisar nitidez a 300 ppp); (3) márgenes de seguridad y sangrado, y margen extra del lado del encuadernado; (4) texto mínimo legible (≥ 7 pt); (5) costo por hoja: una marca por hoja deja hojas casi vacías en papel caro; (6) un solo lado impreso, así que quitar una marca = sacar su hoja sin afectar otras.
 - Datos a confirmar: tamaño de papel, encuadernado (carpeta, anillado, espiral) y quién imprime.
+
+## Etiqueta de precio (solo versión con precios)
+
+Pastilla carbón `#313133`, 14 pt de alto, bordes redondeados completos; importe en Inter Bold 10,2 pt blanco; `$` en Inter Bold 7,6 pt verde azulado `#52BAAF`; leyenda "x unidad" en Inter Medium 7,2 pt `#4A4E51` a la derecha. Va entre el nombre y la fila presentación/código. El panel de la foto pasa de 81 % a 69 % del alto de la tarjeta. Detalle y motivos en [`CATALOGO_CON_PRECIOS.md`](CATALOGO_CON_PRECIOS.md).
