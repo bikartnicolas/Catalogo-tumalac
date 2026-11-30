@@ -18497,5 +18497,20 @@
     "bordes_cortados": [],
     "marca": "DON MARCOS",
     "desc_excel": "ARROZ PARBOIL X 5KG DON MARCOS"
+  },
+  {
+    "orden": 1204,
+    "pagina_original": 24,
+    "seccion_pagina": "FRUTOS SECOS / ADEREZOS Y ACEITES",
+    "codigo": "428904",
+    "nombre": "CEREZA MARASCH (12U X 200GR) CUMANA",
+    "imagen": "assets/fotos_nuevas/428904.jpg",
+    "imagen_limpia": "assets/fotos_nuevas/428904.jpg",
+    "img_ancho": 724,
+    "img_alto": 990,
+    "posible_recorte": false,
+    "bordes_cortados": [],
+    "marca": "CUMANA",
+    "desc_excel": "CEREZA MARASCH (12U X 200GR) CUMANA"
   }
 ]
