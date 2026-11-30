@@ -40,7 +40,7 @@ python3 src/build_catalogo.py
 
 ```bash
 python3 src/plantilla_precios.py            # crea/actualiza data/precios.csv (código;precio) con todos los códigos
-# completar la columna precio (coma o punto decimal) y después:
+# completar la columna precio_unitario (precio por UNIDAD, no por bulto; coma o punto decimal) y después:
 python3 src/build_catalogo.py --con-precios   # -> output/Catalogo_TUMALAC_CON_PRECIOS_DD-MM-AA.pdf
 ```
 

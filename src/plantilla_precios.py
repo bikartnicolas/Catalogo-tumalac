@@ -17,6 +17,6 @@ for p in prods:
     vistos.add(cod)
     filas.append((cod, previos.get(cod, ''), p['nombre']))
 with open(f, 'w', encoding='utf-8-sig', newline='') as fh:
-    w = csv.writer(fh, delimiter=';'); w.writerow(['codigo', 'precio', 'descripcion'])
+    w = csv.writer(fh, delimiter=';'); w.writerow(['codigo', 'precio_unitario', 'descripcion'])
     w.writerows(filas)
 print(len(filas), 'códigos en', f)

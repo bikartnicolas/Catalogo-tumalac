@@ -621,7 +621,10 @@ def tarjeta(c, x, y, p, CARD_W=CARD_W, CARD_H=CARD_H):
             c.setFillColor(HexColor('#55595C') if DISENO_V2 else GREY); c.setFont('Inter', 7 * k); c.drawString(x + pad, base, pl)
     if CON_PRECIOS and p['codigo'].strip() in PRECIOS:
         c.setFillColor(TEAL_DARK); c.setFont('Inter-Bold', 10.5 * k)
-        c.drawString(x + pad, base + 9.2 * k, _fmt_precio(PRECIOS[p['codigo'].strip()]))
+        _t = _fmt_precio(PRECIOS[p['codigo'].strip()])
+        c.drawString(x + pad, base + 9.2 * k, _t)
+        c.setFillColor(HexColor('#55595C')); c.setFont('Inter-Medium', 7 * k)       # el precio es siempre por unidad
+        c.drawString(x + pad + pdfmetrics.stringWidth(_t, 'Inter-Bold', 10.5 * k) + 4 * k, base + 9.2 * k, 'x unidad')
     if cod.upper().startswith('NUEVO'):
         # cinta "NUEVO" (producto nuevo ingreso, sin código aún)
         tw = pdfmetrics.stringWidth('NUEVO', 'Inter-Bold', 7 * k) + 12 * k
