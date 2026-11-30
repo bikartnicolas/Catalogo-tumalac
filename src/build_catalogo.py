@@ -25,9 +25,11 @@ import os
 from datetime import datetime
 from zoneinfo import ZoneInfo
 FECHA = datetime.now(ZoneInfo('America/Argentina/Buenos_Aires')).strftime('%d-%m-%y')
-OUT = ROOT / os.environ.get('CATALOGO_OUT', f'output/Catalogo_TUMALAC_{FECHA}.pdf')
-# se borran versiones anteriores para que quede un solo PDF en output/
-for _v in OUT.parent.glob('Catalogo_TUMALAC_*.pdf'):
+CON_PRECIOS = '--con-precios' in sys.argv     # versión con precios (data/precios.csv); sin el flag sale el catálogo sin precios
+_pref = 'Catalogo_TUMALAC_CON_PRECIOS' if CON_PRECIOS else 'Catalogo_TUMALAC'
+OUT = ROOT / os.environ.get('CATALOGO_OUT', f'output/{_pref}_{FECHA}.pdf')
+# se borran versiones anteriores del mismo tipo para que quede un solo PDF de cada uno en output/
+for _v in OUT.parent.glob(f'{_pref}_[0-9]*.pdf'):
     if _v != OUT: _v.unlink()
 DISENO_V2 = os.environ.get('DISENO_V2', '1') == '1'   # tipografía y líneas afinadas (propuesta a validar con Nico)
 
@@ -526,6 +528,24 @@ def foto_nueva(p):
     _cache_fotos[cod] = res
     return res
 
+def _cargar_precios():
+    """data/precios.csv (código;precio, con coma o punto decimal) -> {código: float}"""
+    f = ROOT / 'data/precios.csv'
+    out = {}
+    if not f.exists(): return out
+    for ln in f.read_text(encoding='utf-8-sig').splitlines()[1:]:
+        cod, _, pr = ln.partition(';')
+        pr = pr.split(';')[0].strip().replace('$', '').replace(' ', '')
+        if not pr: continue
+        if ',' in pr: pr = pr.replace('.', '').replace(',', '.')
+        try: out[cod.strip()] = float(pr)
+        except ValueError: print('Precio inválido, se ignora:', ln)
+    return out
+PRECIOS = _cargar_precios() if CON_PRECIOS else {}
+
+def _fmt_precio(v):
+    return '$ ' + f'{v:,.2f}'.replace(',', 'X').replace('.', ',').replace('X', '.')
+
 def tarjeta(c, x, y, p, CARD_W=CARD_W, CARD_H=CARD_H):
     k = CARD_W / globals()['CARD_W']   # 1 = tarjeta estándar; >1 = tarjeta grande (marcas con 1–2 productos)
     # y = base de la tarjeta. Diseño: panel de imagen gris muy claro arriba, texto alineado a la izquierda,
@@ -533,7 +553,7 @@ def tarjeta(c, x, y, p, CARD_W=CARD_W, CARD_H=CARD_H):
     R, pad = 5, 9 * k
     c.setFillColor(white); c.setStrokeColor(black); c.setLineWidth(0.8)
     c.roundRect(x, y, CARD_W, CARD_H, R, stroke=0, fill=1)
-    ph = CARD_H * (0.81 if k == 1 else 0.80)                                  # alto del panel de imagen
+    ph = CARD_H * ((0.81 if k == 1 else 0.80) - (0.09 if CON_PRECIOS else 0))                                  # alto del panel de imagen
     py_ = y + CARD_H - ph
     c.saveState()
     pth = c.beginPath(); pth.roundRect(x, y, CARD_W, CARD_H, R); c.clipPath(pth, stroke=0, fill=0)
@@ -599,6 +619,9 @@ def tarjeta(c, x, y, p, CARD_W=CARD_W, CARD_H=CARD_H):
         else:
             pl = texto_envuelto(c, pres, 'Inter', 7 * k, disp, 1)[0]
             c.setFillColor(HexColor('#55595C') if DISENO_V2 else GREY); c.setFont('Inter', 7 * k); c.drawString(x + pad, base, pl)
+    if CON_PRECIOS and p['codigo'].strip() in PRECIOS:
+        c.setFillColor(TEAL_DARK); c.setFont('Inter-Bold', 10.5 * k)
+        c.drawString(x + pad, base + 9.2 * k, _fmt_precio(PRECIOS[p['codigo'].strip()]))
     if cod.upper().startswith('NUEVO'):
         # cinta "NUEVO" (producto nuevo ingreso, sin código aún)
         tw = pdfmetrics.stringWidth('NUEVO', 'Inter-Bold', 7 * k) + 12 * k
@@ -680,7 +703,7 @@ def main():
     OUT.parent.mkdir(exist_ok=True)
     c = canvas.Canvas(str(OUT), pagesize=A4)
     c.setTitle('Catálogo comercial TUMALAC'); c.setAuthor('TUMALAC Distribuidora')
-    c.setSubject('Catálogo de productos sin precios · Noviembre 2026')
+    c.setSubject('Catálogo de productos con precios · Noviembre 2026' if CON_PRECIOS else 'Catálogo de productos sin precios · Noviembre 2026')
     portada(c)
     for marca_pag, filas in PAGINAS:
         marco(c)
@@ -714,6 +737,9 @@ def main():
     if CONTRAPORTADA: contraportada(c)
     c.save()
     informe_calidad()
+    if CON_PRECIOS:
+        sp = [p['codigo'] for _, fs in PAGINAS if _ != '__CAT__' for f in fs for _, _, ch in f for p in ch if p['codigo'].strip() not in PRECIOS]
+        print(f'Precios: {len(PRECIOS)} cargados, {len(sp)} productos sin precio')
     print('OK', OUT, TOTAL, 'páginas')
 
 if __name__ == '__main__':

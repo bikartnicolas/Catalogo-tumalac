@@ -36,4 +36,14 @@ python3 src/limpiar_imagenes.py
 python3 src/build_catalogo.py
 ```
 
+## Versión con precios
+
+```bash
+python3 src/plantilla_precios.py            # crea/actualiza data/precios.csv (código;precio) con todos los códigos
+# completar la columna precio (coma o punto decimal) y después:
+python3 src/build_catalogo.py --con-precios   # -> output/Catalogo_TUMALAC_CON_PRECIOS_DD-MM-AA.pdf
+```
+
+Sin el flag `--con-precios` sale el catálogo sin precios. Los productos sin precio cargado quedan sin la línea de precio (el script avisa cuántos son).
+
 Para corregir un nombre/código: editar `data/productos.json` y volver a correr `build_catalogo.py`.
