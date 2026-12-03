@@ -30,7 +30,7 @@ _pref = 'Catalogo_TUMALAC_CON_PRECIOS' if CON_PRECIOS else 'Catalogo_TUMALAC'
 OUT = ROOT / os.environ.get('CATALOGO_OUT', f'output/{_pref}_{FECHA}.pdf')
 # se borran versiones anteriores del mismo tipo para que quede un solo PDF de cada uno en output/
 for _v in OUT.parent.glob(f'{_pref}_[0-9]*.pdf'):
-    if _v != OUT: _v.unlink()
+    if 'CATALOGO_OUT' not in os.environ and _v != OUT: _v.unlink()
 DISENO_V2 = os.environ.get('DISENO_V2', '1') == '1'   # tipografía y líneas afinadas (propuesta a validar con Nico)
 
 # ── Marca ───────────────────────────────────────────────────────────────
@@ -67,6 +67,19 @@ _px = ROOT / 'data/productos_excluidos.json'
 if _px.exists():
     _exc = {str(c).strip() for c in json.loads(_px.read_text(encoding='utf-8'))}
     datos = [p for p in datos if p['codigo'].strip() not in _exc]
+# El catálogo automático recibe sus precios y ajustes como una sola instantánea.
+_sync = os.environ.get('CATALOGO_CHESS_JSON') if CON_PRECIOS else None
+CHESS = json.loads(Path(_sync).read_text(encoding='utf-8')) if _sync else None
+if CHESS:
+    actualizados = []
+    for p in datos:
+        cambio = CHESS['ajustes'].get(str(p['orden']))
+        if cambio is None:
+            actualizados.append(p)
+            continue
+        for variante in cambio:
+            actualizados.append({**p, **variante, '_producto_original': p})
+    datos = actualizados
 descripcion.MARCAS = {(p.get('marca') or '').strip().upper() for p in datos if p.get('marca')}
 # Marcas unificadas en una misma hoja (data/marcas_unificadas.json: marca -> nombre de la hoja)
 _mu = ROOT / 'data/marcas_unificadas.json'
@@ -541,7 +554,8 @@ def _cargar_precios():
         try: out[cod.strip()] = float(pr)
         except ValueError: print('Precio inválido, se ignora:', ln)
     return out
-PRECIOS = _cargar_precios() if CON_PRECIOS else {}
+PRECIOS = ({c: float(v['importe']) for c, v in CHESS['precios'].items()}
+           if CHESS else _cargar_precios() if CON_PRECIOS else {})
 
 def _fmt_precio(v):
     return '$ ' + f'{v:,.2f}'.replace(',', 'X').replace('.', ',').replace('X', '.')
@@ -561,8 +575,8 @@ def tarjeta(c, x, y, p, CARD_W=CARD_W, CARD_H=CARD_H):
     c.restoreState()
     ip = 7
     bx, bw, by, bh = x + ip, CARD_W - 2 * ip, py_ + ip, ph - 2 * ip
-    nf = foto_nueva(p)
-    if nf is None and (not FOTOS_ORIGINALES or es_cortada(p) or p['codigo'].strip() in SIN_FOTO):
+    nf = None if p.get("_sin_foto_chess") else foto_nueva(p.get("_producto_original", p))
+    if nf is None and (p.get("_sin_foto_chess") or not FOTOS_ORIGINALES or es_cortada(p) or p['codigo'].strip() in SIN_FOTO):
         placeholder(c, x, py_, CARD_W, ph, (p.get('marca') or '').strip(), k)
     elif nf is None:
         iw, ih = p['img_ancho'], p['img_alto']
@@ -584,6 +598,11 @@ def tarjeta(c, x, y, p, CARD_W=CARD_W, CARD_H=CARD_H):
     if not DISENO_V2: c.setFillColor(TEAL); c.rect(x + pad, py_ - 0.2, 16, 1.6, stroke=0, fill=1)
     # descripción: la que trae el sistema (Excel de Chess), sin la marca (src/descripcion.py)
     princ, pres = descripcion.partes(p)
+    if p.get('_titulo_chess'):
+        princ = p['_titulo_chess']
+    detalle = CHESS['precios'].get(p['codigo'].strip(), {}) if CHESS else {}
+    if detalle.get('bulto'):
+        pres = f"Bulto {detalle['cantidad']} u · {_fmt_precio(float(detalle['bulto']))}"
     # nombre: una línea si entra (8,2 → 7,2 pt); si no, dos líneas de 7,4 pt (texto lo más bajo posible)
     anchoN = CARD_W - 2 * pad
     size = (8.8 if DISENO_V2 else 8.2) * k
@@ -630,7 +649,7 @@ def tarjeta(c, x, y, p, CARD_W=CARD_W, CARD_H=CARD_H):
         c.setFillColor(TEAL); c.setFont('Inter-Bold', fd); c.drawString(x + pad + pz, yb + hz / 2 - 2.6 * k, '$')
         c.setFillColor(white); c.setFont('Inter-Bold', fs); c.drawString(x + pad + pz + wd + 2 * k, yb + hz / 2 - 3.5 * k, num)
         c.setFillColor(HexColor('#4A4E51')); c.setFont('Inter-Medium', 7.2 * k)      # el precio es siempre por unidad
-        c.drawString(x + pad + wd + wn + 2 * pz + 2 * k + 5 * k, yb + hz / 2 - 2.5 * k, 'x unidad')
+        c.drawString(x + pad + wd + wn + 2 * pz + 2 * k + 5 * k, yb + hz / 2 - 2.5 * k, detalle.get('etiqueta', 'x unidad'))
     if cod.upper().startswith('NUEVO'):
         # cinta "NUEVO" (producto nuevo ingreso, sin código aún)
         tw = pdfmetrics.stringWidth('NUEVO', 'Inter-Bold', 7 * k) + 12 * k
@@ -709,10 +728,17 @@ def portada_categoria(c, titulo, hojas):
     pie(c, '')
 
 def main():
+    if CHESS:
+        faltantes = sorted({p['codigo'].strip() for grupo, filas in PAGINAS if grupo != '__CAT__'
+                            for fila in filas for _, _, productos in fila for p in productos
+                            if p['codigo'].strip() not in PRECIOS})
+        if faltantes:
+            raise ValueError('Artículos sin precio vigente: ' + ', '.join(faltantes))
     OUT.parent.mkdir(exist_ok=True)
     c = canvas.Canvas(str(OUT), pagesize=A4)
     c.setTitle('Catálogo comercial TUMALAC'); c.setAuthor('TUMALAC Distribuidora')
-    c.setSubject('Catálogo de productos con precios · Noviembre 2026' if CON_PRECIOS else 'Catálogo de productos sin precios · Noviembre 2026')
+    if CHESS: c.setSubject('Catálogo de productos con precios de Chess ERP')
+    else: c.setSubject('Catálogo de productos con precios · Noviembre 2026' if CON_PRECIOS else 'Catálogo de productos sin precios · Noviembre 2026')
     portada(c)
     for marca_pag, filas in PAGINAS:
         marco(c)
