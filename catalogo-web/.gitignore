@@ -1,0 +1,5 @@
+!/dist/
+/dist/server/
+/dist/photos/
+/dist/logo.png
+/dist/fonts/*.woff2
