@@ -23,10 +23,17 @@ $Script = Join-Path $PSScriptRoot 'src\sincronizar_chess.py'
 & $Python -m pip install reportlab pypdf pillow fonttools python-dotenv tzdata
 if ($LASTEXITCODE -ne 0) { throw 'No se pudieron instalar las dependencias.' }
 
+$Nombre = 'TumalacCatalogoChess'
+# Si ya estaba instalada, se frena para que no compita con la primera sincronización
+# (Chess corta con error 429 si recibe más de ~1 consulta por minuto y medio).
+if (Get-ScheduledTask -TaskName $Nombre -ErrorAction SilentlyContinue) {
+    Stop-ScheduledTask -TaskName $Nombre
+}
+
+Write-Host 'Primera sincronización con Chess. Puede tardar unos minutos.'
 & $Python $Script --env $EnvChess --cache $Cache --destino $Destino --una-vez
 if ($LASTEXITCODE -ne 0) { throw 'La primera sincronización falló. Revisá el error anterior.' }
 
-$Nombre = 'TumalacCatalogoChess'
 $Identidad = [Security.Principal.WindowsIdentity]::GetCurrent().Name
 $PythonW = Join-Path (Split-Path $Python) 'pythonw.exe'
 $Argumentos = '"{0}" --env "{1}" --cache "{2}" --destino "{3}"' -f $Script, $EnvChess, $Cache, $Destino

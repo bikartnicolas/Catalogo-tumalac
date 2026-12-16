@@ -12,11 +12,17 @@ import time
 from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 from urllib.parse import urlencode
+from urllib.error import HTTPError, URLError
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 ROOT = Path(__file__).resolve().parent.parent
 API = 'https://magio.chesserp.com/AR526/web/api/chess/v1'
 PDF = 'Catalogo_TUMALAC_CON_PRECIOS.pdf'
+RETRY_WAITS = (30, 60, 120)   # espera (s) ante 429/5xx/corte de red si Chess no indica Retry-After
+CALL_GAP = 100                # Chess admite ~1 consulta cada 90 s: se hace una cada 100 s
+PAGE_GAP = CALL_GAP
+ARTICLES_MAX_AGE = 24 * 3600  # los datos de artículo (pesable/anulado) se refrescan una vez por día
+ARTICLES_SEED = ROOT / 'data/chess/articulos.json'  # copia inicial versionada, por si la caché está vacía
 REPLACEMENTS = {
     48: (424840,), 391: (), 582: (428401, 428755), 601: (430100,),
     602: (430102,), 603: (), 106: (430266,), 107: (430264,),
@@ -40,7 +46,7 @@ class Chess:
         self.opener = build_opener(SinRedirecciones())
         self.cookie = None
 
-    def request(self, endpoint, parameters=None, login=False):
+    def _open(self, endpoint, parameters=None, login=False):
         url = f'{API}/{endpoint}'
         if parameters:
             url += '?' + urlencode(parameters)
@@ -48,50 +54,94 @@ class Chess:
             req = Request(url, json.dumps(self.credentials).encode(), {'Content-Type': 'application/json'})
         else:
             req = Request(url, headers={'Cookie': self.cookie})
-        with self.opener.open(req, timeout=30) as response:
+        with self.opener.open(req, timeout=60) as response:
             result = json.load(response, parse_float=Decimal)
         if result.get('error'):
             raise ValueError(f'Chess devolvió un error en {endpoint}')
         return result
 
+    def request(self, endpoint, parameters=None, login=False, retry=True):
+        """Consulta Chess reintentando ante límite de consultas (429), errores 5xx y cortes de red."""
+        relogged = False
+        for attempt in range(len(RETRY_WAITS) + 1):
+            try:
+                if not login and not self.cookie:
+                    self.login()
+                return self._open(endpoint, parameters, login)
+            except HTTPError as error:
+                if error.code == 401 and not login and not relogged:
+                    relogged = True
+                    self.cookie = None
+                    continue
+                if error.code != 429 and error.code < 500:
+                    raise
+                wait = retry_after(error.headers.get('Retry-After'))
+                reason = f'HTTP {error.code}'
+            except (URLError, TimeoutError, ConnectionError) as error:
+                wait, reason = None, type(error).__name__
+            if attempt == len(RETRY_WAITS) or not retry:
+                raise ChessNoDisponible(f'{endpoint}: {reason} tras {attempt + 1} intentos')
+            wait = wait if wait is not None else RETRY_WAITS[attempt]
+            logging.warning('Chess respondió %s en %s. Reintento en %s s.', reason, endpoint, wait)
+            time.sleep(wait)
+
     def login(self):
         self.cookie = self.request('auth/login', login=True)['sessionId']
 
-    def prices(self):
-        from urllib.error import HTTPError
-        if not self.cookie:
-            self.login()
-        try:
-            result = self.request('listaPrecios/', {'Lista': 1})
-        except HTTPError as error:
-            if error.code != 401:
-                raise
-            self.login()
-            result = self.request('listaPrecios/', {'Lista': 1})
-        return result['dsListaPreciosApi']['eListaPrecios']
+    def prices(self, retry=True):
+        return self.request('listaPrecios/', {'Lista': 1}, retry=retry)['dsListaPreciosApi']['eListaPrecios']
 
-    def articles(self):
-        articles = {}
-        for page in range(1, 101):
-            result = self.request('articulos/', {'nroLote': page, 'anulado': 'false'})
-            rows = (result.get('Articulos') or {}).get('eArticulos') or []
-            if any(str(row['idArticulo']) in articles for row in rows):
-                raise ValueError('Chess devolvió un lote de artículos repetido')
-            articles.update({str(row['idArticulo']): row for row in rows})
-            if len(rows) < 100:
-                return articles
-        raise ValueError('La paginación de artículos no terminó')
+    def article(self, code):
+        """Ficha de un solo artículo (para códigos nuevos que todavía no están en la caché)."""
+        result = self.request('articulos/', {'artículo': code}, retry=False)
+        rows = (result.get('Articulos') or {}).get('eArticulos') or []
+        return {
+            str(row['idArticulo']): {'anulado': flag(row['anulado']), 'pesable': flag(row['pesable'])}
+            for row in rows if str(row['idArticulo']) == str(code)
+        }
+
+    def article_page(self, page, retry=True):
+        """Un lote de 100 artículos, solo con los campos que usa el catálogo."""
+        result = self.request('articulos/', {'nroLote': page, 'anulado': 'false'}, retry=retry)
+        rows = (result.get('Articulos') or {}).get('eArticulos') or []
+        return {
+            str(row['idArticulo']): {'anulado': flag(row['anulado']), 'pesable': flag(row['pesable'])}
+            for row in rows
+        }, len(rows)
+
+
+class ChessNoDisponible(ValueError):
+    pass
+
+
+def flag(value):
+    """Chess documenta estos campos como SI/NO; según la versión llegan como booleano o como texto."""
+    if isinstance(value, str):
+        return value.strip().upper() in ('SI', 'SÍ', 'S', 'TRUE', '1')
+    return bool(value)
+
+
+def retry_after(value):
+    try:
+        return min(max(int(value), 1), 600)
+    except (TypeError, ValueError):
+        return None
 
 
 def cents(value):
     return str(value.quantize(Decimal('.01'), rounding=ROUND_HALF_UP))
 
 
-def snapshot(rows, articles):
-    source = {}
+def catalog_codes():
     products = json.loads((ROOT / 'data/productos.json').read_text(encoding='utf-8'))
     codes = {p['codigo'].strip() for p in products}
     codes.update(str(c) for values in REPLACEMENTS.values() for c in values)
+    return products, codes
+
+
+def snapshot(rows, articles):
+    source = {}
+    products, codes = catalog_codes()
     for row in rows:
         code = str(row['id_articulo'])
         if code not in codes or row['id_lista_precios'] != 1 or row['Anulado']:
@@ -173,21 +223,151 @@ def render(data, destination):
         copy_atomic(pdf, destination)
 
 
+def describe(error):
+    if isinstance(error, HTTPError):
+        return f'HTTP {error.code}'
+    return str(error) if isinstance(error, ValueError) else type(error).__name__
+
+
+def read_json(path):
+    try:
+        return json.loads(path.read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        return None
+
+
+def write_json(path, value):
+    staging = path.with_suffix('.tmp')
+    staging.write_text(json.dumps(value, sort_keys=True), encoding='utf-8')
+    os.replace(staging, path)
+
+
+class Articulos:
+    """Mantiene pesable/anulado de los artículos sin frenar la actualización de precios.
+
+    Chess limita /articulos/ a ~1 consulta cada 90 s, y la lista completa son decenas de lotes.
+    Se baja de a un lote por vuelta, guardando el avance en disco: si el proceso se corta o
+    Chess responde 429, se retoma desde el último lote guardado. Mientras tanto se usa la última
+    lista completa (o la copia inicial del repositorio).
+    """
+
+    def __init__(self, cache):
+        self.file = cache / 'articulos.json'
+        self.partial_file = cache / 'articulos_parcial.json'
+        saved = read_json(self.file) or read_json(ARTICLES_SEED) or {}
+        self.data = saved.get('articulos')
+        self.fetched_at = float(saved.get('fecha', 0))
+        self.partial = read_json(self.partial_file) or None
+        self.last_call = 0
+        self.unknown = set()  # códigos que Chess no devolvió al consultarlos de a uno
+
+    def missing(self, rows):
+        """Códigos del catálogo con precio en Chess pero sin ficha en la caché (artículos nuevos)."""
+        _, codes = catalog_codes()
+        priced = {str(r['id_articulo']) for r in rows if not r['Anulado']}
+        return sorted((codes & priced) - set(self.data or {}) - self.unknown)
+
+    def work(self, chess, rows):
+        """Una sola consulta a Chess: primero fichas de artículos nuevos, si no, un lote de la descarga diaria."""
+        pending = self.missing(rows) if self.data is not None else []
+        if not pending:
+            return self.step(chess)
+        code = pending[0]
+        self.last_call = time.monotonic()
+        try:
+            found = chess.article(code)
+        except ChessNoDisponible as error:
+            logging.info('Ficha del artículo %s pendiente (%s).', code, error)
+            return False
+        if not found:
+            self.unknown.add(code)
+            logging.warning('Chess no devolvió la ficha del artículo %s.', code)
+            return False
+        self.data.update(found)
+        write_json(self.file, {'fecha': self.fetched_at, 'articulos': self.data})
+        logging.info('Ficha del artículo nuevo %s agregada.', code)
+        return True
+
+    def pending_work(self, rows):
+        return self.due() or bool(self.data is not None and self.missing(rows))
+
+    def due(self):
+        return self.partial is not None or time.time() - self.fetched_at >= ARTICLES_MAX_AGE
+
+    def step(self, chess):
+        """Pide como mucho un lote. Devuelve True cuando completó una lista nueva."""
+        if not self.due() or time.monotonic() - self.last_call < PAGE_GAP and self.last_call:
+            return False
+        if self.partial is None:
+            self.partial = {'siguiente': 1, 'articulos': {}}
+        page = self.partial['siguiente']
+        self.last_call = time.monotonic()
+        try:
+            rows, count = chess.article_page(page, retry=False)
+        except ChessNoDisponible as error:
+            logging.info('Lote %s de artículos pendiente (%s). Se reintenta en %s s.', page, error, PAGE_GAP)
+            return False
+        if rows and set(rows) <= set(self.partial['articulos']):
+            logging.warning('Chess repitió el lote %s de artículos. Se reinicia la descarga.', page)
+            self.partial = None
+            self.partial_file.unlink(missing_ok=True)
+            return False
+        self.partial['articulos'].update(rows)
+        logging.info('Lote %s de artículos: %s', page, count)
+        if count < 100 or page >= 500:
+            # Los lotes traen solo artículos vigentes. Los anulados que se consultaron de a uno se
+            # conservan para no volver a pedirlos cada día; el resto se reemplaza por la lista nueva.
+            fresh = self.partial['articulos']
+            kept = {c: v for c, v in (self.data or {}).items() if v['anulado'] and c not in fresh}
+            self.data = {**kept, **fresh}
+            self.fetched_at = time.time()
+            write_json(self.file, {'fecha': self.fetched_at, 'articulos': self.data})
+            self.partial = None
+            self.partial_file.unlink(missing_ok=True)
+            logging.info('Artículos actualizados desde Chess (%s)', len(self.data))
+            return True
+        self.partial['siguiente'] = page + 1
+        write_json(self.partial_file, self.partial)
+        return False
+
+    def complete(self, chess):
+        """Para --una-vez sin ninguna copia: baja la lista entera respetando el límite."""
+        self.last_call = self.last_call or time.monotonic()  # recién se consultaron los precios
+        while self.data is None:
+            self.step(chess)
+            if self.data is None:
+                time.sleep(5)
+
+
 def run(chess, cache, download, once=False):
     cache.mkdir(parents=True, exist_ok=True)
     last_pdf = cache / PDF
     fingerprint = cache / 'precios.sha256'
     prev = fingerprint.read_text().strip() if fingerprint.exists() and last_pdf.exists() else None
     last_copy = 0
-    articles = None
-    checked_articles = 0
+    articles = Articulos(cache)
+    rows = None
+    articles_turn = False
+    waiting_articles = False
     while True:
         try:
-            rows = chess.prices()
-            if articles is None or time.monotonic() - checked_articles >= 3600:
-                articles = chess.articles()
-                checked_articles = time.monotonic()
-            data = json.dumps(snapshot(rows, articles), sort_keys=True, ensure_ascii=False).encode()
+            # Una sola consulta por vuelta: Chess corta con 429 si se le pide más de ~1 por minuto y medio.
+            # Se alterna precios y artículos solo mientras haya artículos por bajar; si no, siempre precios.
+            if not once and rows is not None and articles_turn and articles.pending_work(rows):
+                articles.work(chess, rows)
+            else:
+                rows = chess.prices(retry=once)
+            articles_turn = not articles_turn
+            if once:
+                articles.complete(chess)
+            if articles.data is None:
+                if not waiting_articles:
+                    logging.info('Todavía no hay datos de artículos: se descargan de a un lote. '
+                                 'El primer PDF sale cuando termine.')
+                    waiting_articles = True
+                time.sleep(CALL_GAP)
+                continue
+            data = json.dumps(snapshot(rows, articles.data), sort_keys=True, ensure_ascii=False).encode()
             digest = hashlib.sha256(data)
             for path in sorted((ROOT / 'data').glob('*.json')):
                 digest.update(path.read_bytes())
@@ -202,7 +382,7 @@ def run(chess, cache, download, once=False):
         except Exception as error:
             if once:
                 raise
-            detalle = str(error) if isinstance(error, ValueError) else type(error).__name__
+            detalle = describe(error)
             logging.error('Sincronización pendiente (%s). Se conserva el último PDF.', detalle)
         if last_pdf.exists() and (once or last_copy == 0 or time.monotonic() - last_copy >= 3600):
             try:
@@ -215,7 +395,7 @@ def run(chess, cache, download, once=False):
                 logging.warning('No se pudo reemplazar el PDF de Descargas. Se reintentará.')
         if once:
             return
-        time.sleep(60)
+        time.sleep(CALL_GAP)
 
 
 def main():

@@ -1,1 +1,5 @@
 assets/products_print/
+__pycache__/
+*.pyc
+.env
+*.env
