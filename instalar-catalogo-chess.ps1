@@ -25,7 +25,7 @@ if ($LASTEXITCODE -ne 0) { throw 'No se pudieron instalar las dependencias.' }
 
 $Nombre = 'TumalacCatalogoChess'
 # Si ya estaba instalada, se frena para que no compita con la primera sincronización
-# (Chess corta con error 429 si recibe más de ~1 consulta por minuto y medio).
+# (Chess corta con error 429 si recibe más de ~1 consulta cada 2 minutos).
 if (Get-ScheduledTask -TaskName $Nombre -ErrorAction SilentlyContinue) {
     Stop-ScheduledTask -TaskName $Nombre
 }

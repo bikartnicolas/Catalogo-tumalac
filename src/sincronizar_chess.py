@@ -18,8 +18,8 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener
 ROOT = Path(__file__).resolve().parent.parent
 API = 'https://magio.chesserp.com/AR526/web/api/chess/v1'
 PDF = 'Catalogo_TUMALAC_CON_PRECIOS.pdf'
-RETRY_WAITS = (30, 60, 120)   # espera (s) ante 429/5xx/corte de red si Chess no indica Retry-After
-CALL_GAP = 100                # Chess admite ~1 consulta cada 90 s: se hace una cada 100 s
+RETRY_WAITS = (130, 200, 300)  # espera (s) ante 429/5xx/corte de red si Chess no indica Retry-After
+CALL_GAP = 130                # a 100 s Chess rechazaba ~1 de cada 3 consultas: se hace una cada 130 s
 PAGE_GAP = CALL_GAP
 ARTICLES_MAX_AGE = 24 * 3600  # los datos de artículo (pesable/anulado) se refrescan una vez por día
 ARTICLES_SEED = ROOT / 'data/chess/articulos.json'  # copia inicial versionada, por si la caché está vacía
@@ -245,7 +245,7 @@ def write_json(path, value):
 class Articulos:
     """Mantiene pesable/anulado de los artículos sin frenar la actualización de precios.
 
-    Chess limita /articulos/ a ~1 consulta cada 90 s, y la lista completa son decenas de lotes.
+    Chess admite ~1 consulta cada 2 minutos, y la lista completa son decenas de lotes.
     Se baja de a un lote por vuelta, guardando el avance en disco: si el proceso se corta o
     Chess responde 429, se retoma desde el último lote guardado. Mientras tanto se usa la última
     lista completa (o la copia inicial del repositorio).
@@ -351,7 +351,7 @@ def run(chess, cache, download, once=False):
     waiting_articles = False
     while True:
         try:
-            # Una sola consulta por vuelta: Chess corta con 429 si se le pide más de ~1 por minuto y medio.
+            # Una sola consulta por vuelta: Chess corta con 429 si se le pide más de ~1 cada 2 minutos.
             # Se alterna precios y artículos solo mientras haya artículos por bajar; si no, siempre precios.
             if not once and rows is not None and articles_turn and articles.pending_work(rows):
                 articles.work(chess, rows)

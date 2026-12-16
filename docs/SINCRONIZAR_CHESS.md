@@ -27,15 +27,15 @@ se reintenta en la próxima consulta.
 
 ## Límite de consultas de Chess (error 429)
 
-Chess acepta alrededor de **una consulta cada minuto y medio** con este usuario;
+Chess acepta alrededor de **una consulta cada 2 minutos** con este usuario;
 si se le pide más, responde `HTTP 429` y la consulta se pierde. El sincronizador
 está armado alrededor de ese límite:
 
-- **Una consulta cada 100 segundos.** Normalmente es la lista de precios, así
-  que el catálogo refleja un cambio de precio en menos de 2 minutos.
+- **Una consulta cada 130 segundos.** Normalmente es la lista de precios, así
+  que el catálogo refleja un cambio de precio en unos 2 minutos.
 - **Artículos de a un lote.** Los datos de artículo (pesable / anulado) se
   refrescan una vez por día, de a un lote de 100 por vuelta, alternando con los
-  precios (mientras dura la descarga, los precios se consultan cada ~3 minutos).
+  precios (mientras dura la descarga, los precios se consultan cada ~4 minutos).
   El avance se guarda en `articulos_parcial.json`: si la PC se apaga o Chess
   corta, se retoma desde el último lote. Mientras tanto se usa la última lista
   completa (`articulos.json`), o la copia inicial del repositorio
@@ -44,8 +44,8 @@ está armado alrededor de ese límite:
   Chess pero no está en la lista guardada, se pide su ficha sola en la vuelta
   siguiente, sin esperar a la descarga diaria.
 - **Reintentos.** En la primera sincronización (`--una-vez`, la que corre el
-  instalador) se reintenta ante 429, errores 5xx o cortes de red esperando 30,
-  60 y 120 s (o lo que indique Chess en `Retry-After`). Si la sesión vence
+  instalador) se reintenta ante 429, errores 5xx o cortes de red esperando 130,
+  200 y 300 s (o lo que indique Chess en `Retry-After`). Si la sesión vence
   (401), vuelve a loguearse solo.
 - El log registra cada lote descargado y el código HTTP de cada falla.
 
