@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ingresá al catálogo | TUMALAC Distribuidora</title>
+<link rel="stylesheet" href="/style.css?v=15">
+</head>
+<body class="account-page">
+<main class="account-card">
+  <img class="account-logo" src="/logo.png" width="900" height="208" alt="TUMALAC Distribuidora">
+  <h1>Ingresá al catálogo</h1>
+  <p>Entrá con tu cuenta para ver los productos y preparar tu pedido.</p>
+  <nav class="account-tabs" aria-label="Acceso al catálogo">
+    <a href="/" data-mode="login">Iniciar sesión</a>
+    <a href="/?modo=registro" data-mode="register">Crear cuenta</a>
+  </nav>
+  <p id="account-error" role="alert" hidden></p>
+  <form id="login-form" action="/auth/sign-in" method="post">
+    <label>Correo electrónico<input name="email" type="email" autocomplete="username" maxlength="254" required></label>
+    <label>Contraseña<input name="password" type="password" autocomplete="current-password" minlength="10" maxlength="128" required></label>
+    <button class="cart-button" type="submit">Iniciar sesión</button>
+  </form>
+  <form id="register-form" action="/auth/register" method="post" hidden>
+    <label>Nombre y apellido<input name="name" autocomplete="name" minlength="2" maxlength="80" required></label>
+    <label>Teléfono de contacto<input name="phone" type="tel" autocomplete="tel" minlength="8" maxlength="24" required></label>
+    <label>Correo electrónico<input name="email" type="email" autocomplete="username" maxlength="254" required></label>
+    <label>Contraseña<input name="password" type="password" autocomplete="new-password" minlength="10" maxlength="128" aria-describedby="password-help" required></label>
+    <small id="password-help">Usá al menos 10 caracteres.</small>
+    <button class="cart-button" type="submit">Crear cuenta</button>
+  </form>
+</main>
+<script type="module">
+const params = new URLSearchParams(location.search);
+const register = params.get('modo') === 'registro';
+document.querySelector('#login-form').hidden = register;
+document.querySelector('#register-form').hidden = !register;
+document.querySelector('[data-mode=' + (register ? 'register' : 'login') + ']').setAttribute('aria-current', 'page');
+const error = document.querySelector('#account-error');
+const messages = new Map([
+  ['datos', 'Revisá los datos ingresados e intentá de nuevo.'],
+  ['intentos', 'Hubo varios intentos. Volvé a probar en unos minutos.'],
+  ['cuenta', register ? 'No pudimos crear la cuenta. Si ya te registraste, probá iniciar sesión.' : 'El correo o la contraseña son incorrectos.'],
+  ['servicio', 'El acceso está temporalmente indisponible. Volvé a intentar en unos minutos.']
+]);
+error.textContent = messages.get(params.get('error')) ?? '';
+error.hidden = !error.textContent;
+</script>
+</body></html>
