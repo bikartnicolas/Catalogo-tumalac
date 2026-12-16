@@ -21,7 +21,6 @@ PDF = 'Catalogo_TUMALAC_CON_PRECIOS.pdf'
 RETRY_WAITS = (130, 200, 300)  # espera (s) ante 429/5xx/corte de red si Chess no indica Retry-After
 CALL_GAP = 130                # a 100 s Chess rechazaba ~1 de cada 3 consultas: se hace una cada 130 s
 PAGE_GAP = CALL_GAP
-ARTICLES_MAX_AGE = 24 * 3600  # los datos de artículo (pesable/anulado) se refrescan una vez por día
 ARTICLES_SEED = ROOT / 'data/chess/articulos.json'  # copia inicial versionada, por si la caché está vacía
 REPLACEMENTS = {
     48: (424840,), 391: (), 582: (428401, 428755), 601: (430100,),
@@ -91,9 +90,9 @@ class Chess:
     def prices(self, retry=True):
         return self.request('listaPrecios/', {'Lista': 1}, retry=retry)['dsListaPreciosApi']['eListaPrecios']
 
-    def article(self, code):
+    def article(self, code, retry=False):
         """Ficha de un solo artículo (para códigos nuevos que todavía no están en la caché)."""
-        result = self.request('articulos/', {'artículo': code}, retry=False)
+        result = self.request('articulos/', {'artículo': code}, retry=retry)
         rows = (result.get('Articulos') or {}).get('eArticulos') or []
         return {
             str(row['idArticulo']): {'anulado': flag(row['anulado']), 'pesable': flag(row['pesable'])}
@@ -243,100 +242,92 @@ def write_json(path, value):
 
 
 class Articulos:
-    """Mantiene pesable/anulado de los artículos sin frenar la actualización de precios.
-
-    Chess admite ~1 consulta cada 2 minutos, y la lista completa son decenas de lotes.
-    Se baja de a un lote por vuelta, guardando el avance en disco: si el proceso se corta o
-    Chess responde 429, se retoma desde el último lote guardado. Mientras tanto se usa la última
-    lista completa (o la copia inicial del repositorio).
+    """Fichas de AR526. Usar CHESS_ARTICLES_DIR para compartir una carpeta privada
+    persistente entre ejecuciones con distintas rutas de --cache.
     """
 
     def __init__(self, cache):
-        self.file = cache / 'articulos.json'
-        self.partial_file = cache / 'articulos_parcial.json'
-        saved = read_json(self.file) or read_json(ARTICLES_SEED) or {}
-        self.data = saved.get('articulos')
-        self.fetched_at = float(saved.get('fecha', 0))
-        self.partial = read_json(self.partial_file) or None
-        self.last_call = 0
-        self.unknown = set()  # códigos que Chess no devolvió al consultarlos de a uno
+        # En Codex la carpeta de trabajo del catálogo puede cambiar entre pedidos.
+        workspace = Path('/workspace/work')
+        default = workspace / 'chess-entregas/cache' if cache.resolve().is_relative_to(workspace) else cache
+        directory = Path(os.environ.get('CHESS_ARTICLES_DIR') or default)
+        directory.mkdir(parents=True, exist_ok=True)
+        self.file = directory / 'articulos.json'
+        self.partial_file = directory / 'articulos_parcial.json'
+        self.data = {}
+        for path in dict.fromkeys([ARTICLES_SEED, cache / 'articulos.json', self.file]):
+            saved = read_json(path)
+            if saved and saved.get('articulos'):
+                self.data.update(saved['articulos'])
+        self.partial = read_json(self.partial_file) or read_json(cache / 'articulos_parcial.json')
+        if self.data:
+            if self.partial:
+                self.data = {**self.partial['articulos'], **self.data}
+            if (read_json(self.file) or {}).get('articulos') != self.data:
+                self.save()
+            self.partial = None
+            self.partial_file.unlink(missing_ok=True)
+        self.unknown = {}
+
+    def save(self):
+        write_json(self.file, {'fecha': time.time(), 'articulos': self.data})
 
     def missing(self, rows):
-        """Códigos del catálogo con precio en Chess pero sin ficha en la caché (artículos nuevos)."""
         _, codes = catalog_codes()
-        priced = {str(r['id_articulo']) for r in rows if not r['Anulado']}
-        return sorted((codes & priced) - set(self.data or {}) - self.unknown)
+        priced = {str(r['id_articulo']) for r in rows
+                  if r['id_lista_precios'] == 1 and not flag(r['Anulado'])
+                  and Decimal(r['Precio_Final']) > 0 and r['Unidades_Bulto'] > 0}
+        known = self.data or (self.partial or {}).get('articulos', {})
+        now = time.monotonic()
+        return sorted(c for c in (codes & priced) - set(known) if self.unknown.get(c, 0) <= now)
 
-    def work(self, chess, rows):
-        """Una sola consulta a Chess: primero fichas de artículos nuevos, si no, un lote de la descarga diaria."""
-        pending = self.missing(rows) if self.data is not None else []
+    def finish_initial(self):
+        self.data = self.partial['articulos']
+        self.save()
+        self.partial_file.unlink(missing_ok=True)
+        self.partial = None
+
+    def work(self, chess, rows, retry=False):
+        """Una consulta por paso. Solo la primera carga necesita paginación."""
+        pending = self.missing(rows)
         if not pending:
-            return self.step(chess)
-        code = pending[0]
-        self.last_call = time.monotonic()
-        try:
-            found = chess.article(code)
-        except ChessNoDisponible as error:
-            logging.info('Ficha del artículo %s pendiente (%s).', code, error)
-            return False
-        if not found:
-            self.unknown.add(code)
-            logging.warning('Chess no devolvió la ficha del artículo %s.', code)
-            return False
-        self.data.update(found)
-        write_json(self.file, {'fecha': self.fetched_at, 'articulos': self.data})
-        logging.info('Ficha del artículo nuevo %s agregada.', code)
-        return True
+            if self.partial and not self.data:
+                self.finish_initial()
+            return
+        if self.data:
+            code = pending[0]
+            found = chess.article(code, retry=retry)
+            if code not in found:
+                self.unknown[code] = time.monotonic() + 86400
+                logging.warning('Chess no devolvió la ficha %s. Se posterga su consulta.', code)
+                return
+            self.data[code] = found[code]
+            self.save()
+            logging.info('Ficha nueva guardada: %s', code)
+            return
 
-    def pending_work(self, rows):
-        return self.due() or bool(self.data is not None and self.missing(rows))
-
-    def due(self):
-        return self.partial is not None or time.time() - self.fetched_at >= ARTICLES_MAX_AGE
-
-    def step(self, chess):
-        """Pide como mucho un lote. Devuelve True cuando completó una lista nueva."""
-        if not self.due() or time.monotonic() - self.last_call < PAGE_GAP and self.last_call:
-            return False
         if self.partial is None:
             self.partial = {'siguiente': 1, 'articulos': {}}
         page = self.partial['siguiente']
-        self.last_call = time.monotonic()
-        try:
-            rows, count = chess.article_page(page, retry=False)
-        except ChessNoDisponible as error:
-            logging.info('Lote %s de artículos pendiente (%s). Se reintenta en %s s.', page, error, PAGE_GAP)
-            return False
-        if rows and set(rows) <= set(self.partial['articulos']):
-            logging.warning('Chess repitió el lote %s de artículos. Se reinicia la descarga.', page)
-            self.partial = None
-            self.partial_file.unlink(missing_ok=True)
-            return False
-        self.partial['articulos'].update(rows)
-        logging.info('Lote %s de artículos: %s', page, count)
-        if count < 100 or page >= 500:
-            # Los lotes traen solo artículos vigentes. Los anulados que se consultaron de a uno se
-            # conservan para no volver a pedirlos cada día; el resto se reemplaza por la lista nueva.
-            fresh = self.partial['articulos']
-            kept = {c: v for c, v in (self.data or {}).items() if v['anulado'] and c not in fresh}
-            self.data = {**kept, **fresh}
-            self.fetched_at = time.time()
-            write_json(self.file, {'fecha': self.fetched_at, 'articulos': self.data})
-            self.partial = None
-            self.partial_file.unlink(missing_ok=True)
-            logging.info('Artículos actualizados desde Chess (%s)', len(self.data))
-            return True
+        batch, count = chess.article_page(page, retry=retry)
+        if not batch and page == 1:
+            raise ChessNoDisponible('Primer lote de artículos vacío')
+        if batch and set(batch) <= self.partial['articulos'].keys():
+            raise ChessNoDisponible(f'Lote repetido: {page}. Se conserva el avance.')
+        self.partial['articulos'].update(batch)
         self.partial['siguiente'] = page + 1
-        write_json(self.partial_file, self.partial)
-        return False
+        logging.info('Lote inicial %s: %s fichas', page, count)
+        if count < 100 or not self.missing(rows):
+            self.finish_initial()
+        else:
+            write_json(self.partial_file, self.partial)
 
-    def complete(self, chess):
-        """Para --una-vez sin ninguna copia: baja la lista entera respetando el límite."""
-        self.last_call = self.last_call or time.monotonic()  # recién se consultaron los precios
-        while self.data is None:
-            self.step(chess)
-            if self.data is None:
-                time.sleep(5)
+    def complete(self, chess, rows):
+        while self.missing(rows):
+            time.sleep(PAGE_GAP)
+            self.work(chess, rows, retry=True)
+        if self.partial and not self.data:
+            self.finish_initial()
 
 
 def run(chess, cache, download, once=False):
@@ -348,25 +339,22 @@ def run(chess, cache, download, once=False):
     articles = Articulos(cache)
     rows = None
     articles_turn = False
-    waiting_articles = False
     while True:
         try:
-            # Una sola consulta por vuelta: Chess corta con 429 si se le pide más de ~1 cada 2 minutos.
-            # Se alterna precios y artículos solo mientras haya artículos por bajar; si no, siempre precios.
-            if not once and rows is not None and articles_turn and articles.pending_work(rows):
+            if articles_turn and rows is not None and articles.missing(rows):
                 articles.work(chess, rows)
+                articles_turn = False
             else:
                 rows = chess.prices(retry=once)
-            articles_turn = not articles_turn
+                articles_turn = True
             if once:
-                articles.complete(chess)
-            if articles.data is None:
-                if not waiting_articles:
-                    logging.info('Todavía no hay datos de artículos: se descargan de a un lote. '
-                                 'El primer PDF sale cuando termine.')
-                    waiting_articles = True
-                time.sleep(CALL_GAP)
-                continue
+                articles.complete(chess, rows)
+            elif not articles.data:
+                if articles.partial and not articles.missing(rows):
+                    articles.finish_initial()
+                elif articles.missing(rows):
+                    time.sleep(CALL_GAP)
+                    continue
             data = json.dumps(snapshot(rows, articles.data), sort_keys=True, ensure_ascii=False).encode()
             digest = hashlib.sha256(data)
             for path in sorted((ROOT / 'data').glob('*.json')):
