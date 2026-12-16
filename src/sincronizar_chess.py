@@ -241,17 +241,22 @@ def write_json(path, value):
     os.replace(staging, path)
 
 
+def article_directory(cache):
+    # En Codex la carpeta de trabajo del catálogo puede cambiar entre pedidos.
+    workspace = Path('/workspace/work')
+    default = workspace / 'chess-entregas/cache' if cache.resolve().is_relative_to(workspace) else cache
+    directory = Path(os.environ.get('CHESS_ARTICLES_DIR') or default)
+    directory.mkdir(parents=True, exist_ok=True)
+    return directory
+
+
 class Articulos:
     """Fichas de AR526. Usar CHESS_ARTICLES_DIR para compartir una carpeta privada
     persistente entre ejecuciones con distintas rutas de --cache.
     """
 
     def __init__(self, cache):
-        # En Codex la carpeta de trabajo del catálogo puede cambiar entre pedidos.
-        workspace = Path('/workspace/work')
-        default = workspace / 'chess-entregas/cache' if cache.resolve().is_relative_to(workspace) else cache
-        directory = Path(os.environ.get('CHESS_ARTICLES_DIR') or default)
-        directory.mkdir(parents=True, exist_ok=True)
+        directory = article_directory(cache)
         self.file = directory / 'articulos.json'
         self.partial_file = directory / 'articulos_parcial.json'
         self.data = {}
@@ -331,6 +336,23 @@ class Articulos:
 
 
 def run(chess, cache, download, once=False):
+    """Reservar la caché antes de leerla. El SO libera el bloqueo al terminar."""
+    lock = article_directory(cache) / 'sincronizador.lock'
+    with lock.open('a+b') as handle:
+        try:
+            if os.name == 'nt':
+                import msvcrt
+                handle.seek(0)
+                msvcrt.locking(handle.fileno(), msvcrt.LK_NBLCK, 1)
+            else:
+                import fcntl
+                fcntl.flock(handle, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except (BlockingIOError, PermissionError) as error:
+            raise ChessNoDisponible('Caché ocupada o sin permiso de bloqueo. Se omite esta ejecución.') from error
+        return _run(chess, cache, download, once)
+
+
+def _run(chess, cache, download, once=False):
     cache.mkdir(parents=True, exist_ok=True)
     last_pdf = cache / PDF
     fingerprint = cache / 'precios.sha256'
