@@ -1,4 +1,4 @@
-import { categoryFor, compareCategories, departmentFor } from './categories.mjs?v=2';
+import { categoryFor, compareCategories, departmentFor } from './categories.mjs?v=3';
 import { offerProducts, showOfferCatalog } from './offers.mjs?v=9';
 import { readPdf } from './parse.mjs';
 import { addProduct, setCartProducts, setCartAccount } from './cart.mjs?v=5';
@@ -20,10 +20,11 @@ const more = document.querySelector('#more');
 const template = document.querySelector('#card');
 const normalize = value => value.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
 const pageSize = 60;
-const excludedCodes = new Set(["424840","430089","430102","428401","428755"]);
+const excludedCodes = new Set(["424840","430089","430102","428401","428755","424952"]);
 let limit = pageSize;
 let catalog;
 let lasBrisasUnit;
+let supplementalProducts = [];
 const newManfrey = {
   code: '40101', brand: 'MANFREY', name: 'DULCE DE LECHE MANFREY 200 G',
   price: '1.323,13', unit: 'unidad'
@@ -111,7 +112,7 @@ function render() {
       card.querySelector('.code').textContent = 'Cód. ' + product.code;
       card.querySelector('h4').textContent = product.name;
       card.querySelector('strong').textContent = product.price ? '$ ' + product.price : 'Precio a confirmar';
-      card.querySelector('.price span').textContent = product.price ? 'x ' + product.unit : '';
+      card.querySelector('.price span').textContent = product.price ? (product.unit === 'presentación a confirmar' ? product.unit : 'x ' + product.unit) : '';
       const favorite = card.querySelector('.favorite-product');
       favorite.setAttribute('aria-label', 'Favorito: ' + product.name);
       paintFavorite(favorite, product.code);
@@ -145,6 +146,8 @@ function useCatalog(next) {
       price: sourceJuice?.price ?? lasBrisasUnit.price
     });
   }
+  const listedCodes = new Set(products.map(product => product.code));
+  products.push(...supplementalProducts.filter(product => !listedCodes.has(product.code)));
   const manfreyIndex = products.findIndex(product => product.code === newManfrey.code);
   if (manfreyIndex < 0) {
     const lastManfrey = products.findLastIndex(product => product.brand === newManfrey.brand &&
@@ -247,9 +250,11 @@ more.addEventListener('click', () => { limit += pageSize; render(); });
 
 try {
   const [initial, images, account] = await Promise.all([
-    json('/catalog.json?v=2'), json('/photos.json?v=3').catch(() => ({})), json('/api/account')
+    json('/catalog.json?v=4'), json('/photos.json?v=5').catch(() => ({})), json('/api/account')
   ]);
   lasBrisasUnit = initial.products.find(product => product.code === '43010');
+  const supplementalCodes = new Set(initial.supplementalCodes);
+  supplementalProducts = initial.products.filter(product => supplementalCodes.has(product.code));
   readFavorites(account);
   setCartAccount(account);
   photos = images;
