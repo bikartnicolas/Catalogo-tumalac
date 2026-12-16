@@ -1,0 +1,28 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/auto-sync.sh\" traer",
+            "timeout": 60,
+            "statusMessage": "Trayendo cambios del compañero..."
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/auto-sync.sh\" guardar",
+            "timeout": 90,
+            "statusMessage": "Guardando y subiendo cambios..."
+          }
+        ]
+      }
+    ]
+  }
+}
