@@ -101,7 +101,7 @@ def render(x, dest):
                 "desc_excel": x[str(c)][1],
                 "_titulo_chess": s.PRODUCT_TITLES.get(str(c)),
                 "_sin_foto_chess": order not in range(106, 113)
-                and (order, str(c)) not in s.REPLACEMENTS_WITH_ORIGINAL_PHOTO,
+                and (order, str(c)) not in {(369, "430088"), (601, "430100")},
             }
             for c in codeset
         ]
