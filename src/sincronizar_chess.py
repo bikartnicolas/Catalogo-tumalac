@@ -99,15 +99,6 @@ class Chess:
             for row in rows if str(row['idArticulo']) == str(code)
         }
 
-    def article_page(self, page, retry=True):
-        """Un lote de 100 artículos, solo con los campos que usa el catálogo."""
-        result = self.request('articulos/', {'nroLote': page, 'anulado': 'false'}, retry=retry)
-        rows = (result.get('Articulos') or {}).get('eArticulos') or []
-        return {
-            str(row['idArticulo']): {'anulado': flag(row['anulado']), 'pesable': flag(row['pesable'])}
-            for row in rows
-        }, len(rows)
-
 
 class ChessNoDisponible(ValueError):
     pass
@@ -143,7 +134,7 @@ def snapshot(rows, articles):
     products, codes = catalog_codes()
     for row in rows:
         code = str(row['id_articulo'])
-        if code not in codes or row['id_lista_precios'] != 1 or row['Anulado']:
+        if code not in codes or row['id_lista_precios'] != 1 or flag(row['Anulado']):
             continue
         value, quantity = Decimal(row['Precio_Final']), row['Unidades_Bulto']
         if not value.is_finite() or value <= 0 or quantity <= 0:
@@ -264,13 +255,11 @@ class Articulos:
             saved = read_json(path)
             if saved and saved.get('articulos'):
                 self.data.update(saved['articulos'])
-        self.partial = read_json(self.partial_file) or read_json(cache / 'articulos_parcial.json')
-        if self.data:
-            if self.partial:
-                self.data = {**self.partial['articulos'], **self.data}
+        partial = read_json(self.partial_file) or read_json(cache / 'articulos_parcial.json')
+        if partial and partial.get('articulos'):
+            self.data = {**partial['articulos'], **self.data}
             if (read_json(self.file) or {}).get('articulos') != self.data:
                 self.save()
-            self.partial = None
             self.partial_file.unlink(missing_ok=True)
         self.unknown = {}
 
@@ -282,57 +271,28 @@ class Articulos:
         priced = {str(r['id_articulo']) for r in rows
                   if r['id_lista_precios'] == 1 and not flag(r['Anulado'])
                   and Decimal(r['Precio_Final']) > 0 and r['Unidades_Bulto'] > 0}
-        known = self.data or (self.partial or {}).get('articulos', {})
         now = time.monotonic()
-        return sorted(c for c in (codes & priced) - set(known) if self.unknown.get(c, 0) <= now)
-
-    def finish_initial(self):
-        self.data = self.partial['articulos']
-        self.save()
-        self.partial_file.unlink(missing_ok=True)
-        self.partial = None
+        return sorted(c for c in (codes & priced) - set(self.data) if self.unknown.get(c, 0) <= now)
 
     def work(self, chess, rows, retry=False):
-        """Una consulta por paso. Solo la primera carga necesita paginación."""
+        """Consulta la ficha de un código del catálogo que tiene precio vigente."""
         pending = self.missing(rows)
         if not pending:
-            if self.partial and not self.data:
-                self.finish_initial()
             return
-        if self.data:
-            code = pending[0]
-            found = chess.article(code, retry=retry)
-            if code not in found:
-                self.unknown[code] = time.monotonic() + 86400
-                logging.warning('Chess no devolvió la ficha %s. Se posterga su consulta.', code)
-                return
-            self.data[code] = found[code]
-            self.save()
-            logging.info('Ficha nueva guardada: %s', code)
+        code = pending[0]
+        found = chess.article(code, retry=retry)
+        if code not in found:
+            self.unknown[code] = time.monotonic() + 86400
+            logging.warning('Chess no devolvió la ficha %s. Se posterga su consulta.', code)
             return
-
-        if self.partial is None:
-            self.partial = {'siguiente': 1, 'articulos': {}}
-        page = self.partial['siguiente']
-        batch, count = chess.article_page(page, retry=retry)
-        if not batch and page == 1:
-            raise ChessNoDisponible('Primer lote de artículos vacío')
-        if batch and set(batch) <= self.partial['articulos'].keys():
-            raise ChessNoDisponible(f'Lote repetido: {page}. Se conserva el avance.')
-        self.partial['articulos'].update(batch)
-        self.partial['siguiente'] = page + 1
-        logging.info('Lote inicial %s: %s fichas', page, count)
-        if count < 100 or not self.missing(rows):
-            self.finish_initial()
-        else:
-            write_json(self.partial_file, self.partial)
+        self.data[code] = found[code]
+        self.save()
+        logging.info('Ficha nueva guardada: %s', code)
 
     def complete(self, chess, rows):
         while self.missing(rows):
             time.sleep(PAGE_GAP)
             self.work(chess, rows, retry=True)
-        if self.partial and not self.data:
-            self.finish_initial()
 
 
 def run(chess, cache, download, once=False):
@@ -371,12 +331,9 @@ def _run(chess, cache, download, once=False):
                 articles_turn = True
             if once:
                 articles.complete(chess, rows)
-            elif not articles.data:
-                if articles.partial and not articles.missing(rows):
-                    articles.finish_initial()
-                elif articles.missing(rows):
-                    time.sleep(CALL_GAP)
-                    continue
+            elif articles.missing(rows):
+                time.sleep(CALL_GAP)
+                continue
             data = json.dumps(snapshot(rows, articles.data), sort_keys=True, ensure_ascii=False).encode()
             digest = hashlib.sha256(data)
             for path in sorted((ROOT / 'data').glob('*.json')):
