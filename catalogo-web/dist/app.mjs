@@ -250,7 +250,7 @@ more.addEventListener('click', () => { limit += pageSize; render(); });
 
 try {
   const [initial, images, account] = await Promise.all([
-    json('/catalog.json?v=5'), json('/photos.json?v=5').catch(() => ({})), json('/api/account')
+    json('/catalog.json?v=5'), json('/photos.json?v=6').catch(() => ({})), json('/api/account')
   ]);
   lasBrisasUnit = initial.products.find(product => product.code === '43010');
   const supplementalCodes = new Set(initial.supplementalCodes);
