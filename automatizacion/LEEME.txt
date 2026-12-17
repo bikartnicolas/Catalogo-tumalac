@@ -1,0 +1,36 @@
+TUMALAC | Windows 10/11 de 64 bits
+
+1. Extraé todo en una carpeta local permanente, por ejemplo C:\Tumalac.
+   Instalá Python 3.12 de python.org para Windows con el lanzador py.
+   Configurá la zona horaria de Buenos Aires y el reloj automático.
+2. Preparación de Google (una vez, con el administrador si corresponde)
+   En https://console.cloud.google.com/ elegí un proyecto y habilitá Google Drive API.
+   En Google Auth Platform configurá Marca, Público y Acceso a datos.
+   Agregá el alcance https://www.googleapis.com/auth/drive. Creá un cliente
+   OAuth de tipo Aplicación de escritorio y descargá el JSON a una carpeta privada.
+   Usá una cuenta con permiso para subir y retirar el PDF de la carpeta de TUMALAC.
+   Drive concede acceso amplio para leer y retirar el PDF previo creado por otra
+   aplicación. Conviene una cuenta dedicada con acceso solo a esa carpeta.
+   En modo de prueba externo agregá tu usuario de prueba. Google puede exigir
+   renovar el permiso a los siete días. Para uso continuo consultá al administrador
+   sobre una aplicación interna o en producción. No compartas el JSON ni el perfil.
+3. Abrí automatizacion\Instalar.cmd. Elegí el JSON y autorizá Drive en Google.
+   En la ventana nueva de Chess entrá con la cuenta indicada de MAGIO OLAVARRIA,
+   marcá Permanecer conectado y dejá el menú abierto. Tenés cinco minutos.
+   El programa intenta exportar por columnas la Lista 1, conservar Por código
+   y publicar solo si detecta cambios. Verificá la primera corrida delante de la PC.
+   Si falla, no se instala una nueva tarea. Si cambió el PDF de referencia,
+   no borres ni renombres archivos para forzar la carga.
+4. Tras una prueba correcta, Windows ejecuta TumalacLista1 cada hora en punto
+   con tu sesión de Windows abierta y la PC encendida, despierta y con Internet.
+   No dejes otro publicador activo para la misma carpeta. Antes de instalar,
+   pausá la tarea de ChatGPT si sigue habilitada. No muevas la carpeta.
+   El programa usa el padrón incluido. Las altas posteriores requieren actualizarlo.
+   Los códigos nuevos de Chess fuera del padrón se informan desde la segunda lectura.
+5. Para ver resultados pegá %LOCALAPPDATA%\TumalacLista1 en el Explorador y
+   abrí registro.log. Si caduca Chess o Google, repetí Instalar.cmd.
+   Para detenerlo deshabilitá TumalacLista1 en el Programador de tareas.
+   Para desinstalar eliminá esa tarea, revocá la autorización en Google,
+   cerrá la sesión de Chess y eliminá las dos carpetas locales de la aplicación.
+   Si aparece pendiente.json, verificá la carga en Drive antes de intervenir.
+   Nunca subas archivos de configuración ni datos locales a GitHub.
