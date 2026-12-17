@@ -20,7 +20,7 @@ const more = document.querySelector('#more');
 const template = document.querySelector('#card');
 const normalize = value => value.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
 const pageSize = 60;
-const excludedCodes = new Set(["424840","430089","430102","428401","428755","424952"]);
+const excludedCodes = new Set(["430102","424952"]);
 let limit = pageSize;
 let catalog;
 let lasBrisasUnit;
@@ -250,7 +250,7 @@ more.addEventListener('click', () => { limit += pageSize; render(); });
 
 try {
   const [initial, images, account] = await Promise.all([
-    json('/catalog.json?v=4'), json('/photos.json?v=5').catch(() => ({})), json('/api/account')
+    json('/catalog.json?v=5'), json('/photos.json?v=5').catch(() => ({})), json('/api/account')
   ]);
   lasBrisasUnit = initial.products.find(product => product.code === '43010');
   const supplementalCodes = new Set(initial.supplementalCodes);
