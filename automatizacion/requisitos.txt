@@ -1,0 +1,10 @@
+playwright>=1.51,<2
+pywin32>=308
+google-api-python-client>=2.150,<3
+google-auth-oauthlib>=1.2,<2
+tzdata
+pymupdf>=1.24,<2
+openpyxl>=3.1,<4
+reportlab>=4,<5
+pillow>=10
+pypdf>=5
