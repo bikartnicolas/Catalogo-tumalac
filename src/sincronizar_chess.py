@@ -132,7 +132,8 @@ def cents(value):
 
 
 def catalog_codes():
-    products = json.loads((ROOT / 'data/productos.json').read_text(encoding='utf-8'))
+    from productos_catalogo import cargar_productos
+    products = cargar_productos(ROOT)
     codes = {p['codigo'].strip() for p in products}
     codes.update(str(c) for values in REPLACEMENTS.values() for c in values)
     return products, codes

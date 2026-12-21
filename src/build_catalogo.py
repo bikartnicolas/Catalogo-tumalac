@@ -61,7 +61,8 @@ def dibujar_logo(c, x, y, w, h, alpha=1.0):
         c.setFillColor(col); c.drawPath(path, stroke=0, fill=1, fillMode=0); c.restoreState()
 LW, LH = Image.open(ROOT / 'assets/logo/logo_tumalac.png').size
 
-datos = json.loads((ROOT / 'data/productos.json').read_text(encoding='utf-8'))
+from productos_catalogo import cargar_productos
+datos = cargar_productos(ROOT)
 # Productos quitados del catálogo a pedido (data/productos_excluidos.json: lista de códigos)
 _px = ROOT / 'data/productos_excluidos.json'
 if _px.exists():
