@@ -1,4 +1,4 @@
-import { categoryFor, compareCategories, departmentFor } from './categories.mjs?v=3';
+import { categoryFor, compareCategories, departmentFor } from './categories.mjs?v=4';
 import { offerProducts, showOfferCatalog } from './offers.mjs?v=9';
 import { readPdf } from './parse.mjs';
 import { addProduct, setCartProducts, setCartAccount } from './cart.mjs?v=5';
@@ -250,7 +250,7 @@ more.addEventListener('click', () => { limit += pageSize; render(); });
 
 try {
   const [initial, images, account] = await Promise.all([
-    json('/catalog.json?v=6'), json('/photos.json?v=8').catch(() => ({})), json('/api/account')
+    json('/catalog.json?v=7'), json('/photos.json?v=9').catch(() => ({})), json('/api/account')
   ]);
   lasBrisasUnit = initial.products.find(product => product.code === '43010');
   const supplementalCodes = new Set(initial.supplementalCodes);
