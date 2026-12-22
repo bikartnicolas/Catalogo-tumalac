@@ -14,6 +14,22 @@ const flyerPhotos = {
   'oferta-sardo-herbal': '/photos/oferta-sardo-herbal.webp'
 };
 const groups = [
+  ['Agua Aguafiel', [
+    ['aguafiel-5l-bulto', 'Agua sin gas Aguafiel Frutafiel 5 L', 4800, 'bulto de 2 unidades', ['429303']]
+  ]],
+  ['Cerveza Golden Saft', [
+    ['saft-1l-bulto', 'Cerveza Golden Saft 1 L', 11000, 'bulto de 6 unidades', ['429836']]
+  ]],
+  ['Gaseosas Frutafiel', [
+    ...[['Pomelo', '429300'], ['Cola', '429302'], ['Naranja', '429301']].map(([flavor, code]) =>
+      ['frutafiel-3l-bulto-' + code, 'Gaseosa Frutafiel ' + flavor + ' 3 L', 9800, 'bulto de 6 unidades', [code]])
+  ]],
+  ['Pastas El Sol por próximo vencimiento', [
+    ['el-sol-noquis-1kg', 'Ñoquis con papa El Sol 1 kg', 3301.86, 'unidad', ['429945'], 'Por próximo vencimiento. Antes $4.127,33.'],
+    ['el-sol-noquis-500g', 'Ñoquis con papa El Sol 500 g', 1845.42, 'unidad', ['429946'], 'Por próximo vencimiento. Antes $2.306,78.'],
+    ['el-sol-fideos-huevo', 'Fideos al huevo El Sol 500 g', 2134.91, 'unidad', ['429942'], 'Por próximo vencimiento. Antes $2.583,24.'],
+    ['el-sol-capelletini', 'Capelletini de jamón y queso El Sol 500 g', 2228.83, 'unidad', [], 'Por próximo vencimiento. Antes $2.786,04.']
+  ]],
   ['Bebidas', [
     ['fernet', 'Fernet F-3 1 L', 1088, 'unidad'],
     ['saft', 'Cerveza Golden Saft 1 L', 2011, 'unidad', ['429836']],
@@ -60,10 +76,6 @@ const groups = [
     ['cayfar-10', 'Tomate triturado Cayfar', 116560, 'lote de 10 latas', ['40'], '10 latas de 8 kg a $11.656 cada una'],
     ['cayfar-cerdo', 'Tomate Cayfar + fiambre de cerdo cocido Don Alejandro', 52963, 'combo', ['40','428063']],
     ['cayfar-pollo', 'Tomate Cayfar + fiambre cocido de pollo para emparedados Don Alejandro', 34055, 'combo', ['40','427765']]
-  ]],
-  ['Cremoso Mediterráneo', [
-    ...[[2,7808,5],[4,7397,10],[10,6575,20]].map(([hormas, rate, discount]) =>
-      ['cremoso-' + hormas, 'Cremoso Mediterráneo · ' + hormas + ' hormas', rate, 'lote', ['429269'], discount + '% de descuento · total según peso', { byWeight: true }])
   ]],
   ['Pancetas Buenas Sierras', [
     ['panceta-salada', 'Panceta salada Buenas Sierras', 19585, 'kg', ['430116']],
