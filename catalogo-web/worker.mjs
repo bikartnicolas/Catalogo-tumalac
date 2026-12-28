@@ -19,7 +19,14 @@ async function list() {
     signal: AbortSignal.timeout(10000)
   });
   if (!upstream.ok) throw new Error('drive-' + upstream.status);
-  const entries = listCatalogs(await upstream.text());
+  const html = await upstream.text();
+  const entries = listCatalogs(html);
+  if (!entries.length) {
+    const { filename, sourceFilename, dateOnly } = JSON.parse(assets['/catalog.json'][1]);
+    if (dateOnly && html.includes('class="flip-entry-title">' + sourceFilename + '</div>')) {
+      entries.push({ filename });
+    }
+  }
   if (!entries.length) throw new Error('empty-list');
   cached = entries;
   expiresAt = Date.now() + 180000;
@@ -70,7 +77,7 @@ export default {
         });
       }
       const entry = entries.find(item => item.filename === url.searchParams.get('file'));
-      if (!entry) return new Response(null, { status: 404 });
+      if (!entry?.id) return new Response(null, { status: 404 });
       const target = new URL('https://drive.usercontent.google.com/download');
       target.search = new URLSearchParams({ id: entry.id, export: 'download', confirm: 't' });
       const upstream = await fetch(target, { signal: AbortSignal.timeout(25000) });

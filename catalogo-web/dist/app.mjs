@@ -179,9 +179,9 @@ function useCatalog(next) {
   const [, date, hour, minute] = next.filename.match(/(\d{4}-\d{2}-\d{2})_(\d{2})(\d{2})/);
   const timestamp = new Date(date + 'T' + hour + ':' + minute + ':00-03:00');
   const formatted = new Intl.DateTimeFormat('es-AR', {
-    dateStyle: 'medium', timeStyle: 'short', timeZone: 'America/Argentina/Buenos_Aires'
+    dateStyle: 'medium', timeStyle: next.dateOnly ? undefined : 'short', timeZone: 'America/Argentina/Buenos_Aires'
   }).format(timestamp);
-  updated.textContent = 'Último catálogo · ' + formatted + ' h';
+  updated.textContent = 'Último catálogo · ' + formatted + (next.dateOnly ? '' : ' h');
   render();
 }
 
@@ -250,7 +250,7 @@ more.addEventListener('click', () => { limit += pageSize; render(); });
 
 try {
   const [initial, images, account] = await Promise.all([
-    json('/catalog.json?v=8'), json('/photos.json?v=9').catch(() => ({})), json('/api/account')
+    json('/catalog.json?v=9'), json('/photos.json?v=10').catch(() => ({})), json('/api/account')
   ]);
   lasBrisasUnit = initial.products.find(product => product.code === '43010');
   const supplementalCodes = new Set(initial.supplementalCodes);
