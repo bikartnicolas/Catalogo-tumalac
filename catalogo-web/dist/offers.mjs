@@ -12,6 +12,15 @@ const flyerPhotos = {
   'oferta-chicos-3': '/photos/oferta-maple-chico.webp',
 };
 const groups = [
+  ['Papel higiénico Sulleg', [
+    ['sulleg-6-rollos-bulto', 'Papel higiénico Sulleg Extra', 23970, 'bulto de 12 paquetes', ['430070'], '6 rollos por paquete.']
+  ]],
+  ['Mayonesa Livian', [
+    ['livian-500-caja', 'Mayonesa original Livian 500 cm³', 28976, 'caja de 15 unidades', ['428605'], '15 doypacks de 500 cm³.']
+  ]],
+  ['Papel higiénico Felpita', [
+    ['felpita-80m-bulto', 'Papel higiénico Felpita Blanquísimo Large', 34624, 'bulto de 10 paquetes', [], '4 rollos de 80 metros por paquete.']
+  ]],
   ['Agua Aguafiel', [
     ['aguafiel-5l-bulto', 'Agua sin gas Aguafiel Frutafiel 5 L', 4800, 'bulto de 2 unidades', ['429303']]
   ]],
