@@ -78,10 +78,12 @@ async function accountPost(request, url, db) {
   const password = form.get('password') ?? '';
   const name = (form.get('name') ?? '').trim();
   const phone = (form.get('phone') ?? '').trim();
+  const address = (form.get('address') ?? '').trim();
+  const validAddress = address.length > 0 && address.length <= 200 && !/[\x00-\x1f\x7f]/.test(address);
   const validPhone = /^[+\d ().-]{8,24}$/.test(phone) && phone.replace(/\D/g, '').length >= 8;
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 254 ||
       password.length < 10 || password.length > 128 ||
-      (register && (name.length < 2 || name.length > 80 || /[\x00-\x1f\x7f]/.test(name) || !validPhone))) {
+      (register && (name.length < 2 || name.length > 80 || /[\x00-\x1f\x7f]/.test(name) || !validPhone || !validAddress))) {
     return redirect(formPath + 'datos');
   }
 
@@ -94,8 +96,8 @@ async function accountPost(request, url, db) {
     id = crypto.randomUUID();
     const salt = randomHex(16);
     const result = await db.prepare(
-      'INSERT INTO customers (id, email, name, phone, salt, password_hash) VALUES (?, ?, ?, ?, ?, ?) ON CONFLICT(email) DO NOTHING'
-    ).bind(id, email, name, phone, salt, await passwordHash(password, salt)).run();
+      'INSERT INTO customers (id, email, name, phone, address, salt, password_hash) VALUES (?, ?, ?, ?, ?, ?, ?) ON CONFLICT(email) DO NOTHING'
+    ).bind(id, email, name, phone, address, salt, await passwordHash(password, salt)).run();
     if (!result.meta.changes) return redirect(formPath + 'cuenta');
   } else {
     const account = await db.prepare('SELECT id, salt, password_hash FROM customers WHERE email = ?').bind(email).first();

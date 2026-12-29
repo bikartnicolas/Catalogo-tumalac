@@ -24,6 +24,7 @@
   <form id="register-form" action="/auth/register" method="post" hidden>
     <label>Nombre y apellido<input name="name" autocomplete="name" minlength="2" maxlength="80" required></label>
     <label>Teléfono de contacto<input name="phone" type="tel" autocomplete="tel" minlength="8" maxlength="24" required></label>
+    <label>Dirección<input name="address" type="text" autocomplete="street-address" maxlength="200" required></label>
     <label>Correo electrónico<input name="email" type="email" autocomplete="username" maxlength="254" required></label>
     <label>Contraseña<input name="password" type="password" autocomplete="new-password" minlength="10" maxlength="128" aria-describedby="password-help" required></label>
     <small id="password-help">Usá al menos 10 caracteres.</small>
