@@ -3,16 +3,13 @@ import { addProduct } from './cart.mjs?v=5';
 const money = new Intl.NumberFormat('es-AR', { style: 'currency', currency: 'ARS' });
 const decimal = new Intl.NumberFormat('es-AR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 const flyerPhotos = {
-  'oferta-el-sol-capelletini': '/photos/oferta-el-sol-capelletini.webp',
   'oferta-smudis-naranja-500ml': '/photos/oferta-smudis-naranja-500ml.webp',
-  'oferta-fernet': '/photos/oferta-fernet-f3.webp',
   'oferta-medianos-blancos-1': '/photos/oferta-maple-blanco.webp',
   'oferta-medianos-blancos-2': '/photos/oferta-maple-blanco.webp',
   'oferta-medianos-castanos-1': '/photos/oferta-maple-castano.webp',
   'oferta-medianos-castanos-2': '/photos/oferta-maple-castano.webp',
   'oferta-chicos-2': '/photos/oferta-maple-chico.webp',
   'oferta-chicos-3': '/photos/oferta-maple-chico.webp',
-  'oferta-sardo-herbal': '/photos/oferta-sardo-herbal.webp'
 };
 const groups = [
   ['Agua Aguafiel', [
@@ -24,18 +21,6 @@ const groups = [
   ['Gaseosas Frutafiel', [
     ...[['Pomelo', '429300'], ['Cola', '429302'], ['Naranja', '429301']].map(([flavor, code]) =>
       ['frutafiel-3l-bulto-' + code, 'Gaseosa Frutafiel ' + flavor + ' 3 L', 9800, 'bulto de 6 unidades', [code]])
-  ]],
-  ['Pastas El Sol por próximo vencimiento', [
-    ['el-sol-noquis-1kg', 'Ñoquis con papa El Sol 1 kg', 3301.86, 'unidad', ['429945'], 'Por próximo vencimiento. Antes $4.127,33.'],
-    ['el-sol-noquis-500g', 'Ñoquis con papa El Sol 500 g', 1845.42, 'unidad', ['429946'], 'Por próximo vencimiento. Antes $2.306,78.'],
-    ['el-sol-fideos-huevo', 'Fideos al huevo El Sol 500 g', 2134.91, 'unidad', ['429942'], 'Por próximo vencimiento. Antes $2.583,24.'],
-    ['el-sol-capelletini', 'Capelletini de jamón y queso El Sol 500 g', 2228.83, 'unidad', [], 'Por próximo vencimiento. Antes $2.786,04.']
-  ]],
-  ['Bebidas', [
-    ['fernet', 'Fernet F-3 1 L', 1088, 'unidad'],
-    ['saft', 'Cerveza Golden Saft 1 L', 2011, 'unidad', ['429836']],
-    ...[['Cola','429302'],['Pomelo','429300'],['Lima limón','429299'],['Naranja','429301']].map(([flavor, code]) =>
-      ['frutafiel-' + code, 'Frutafiel ' + flavor + ' 3 L', 1860, 'unidad', [code]])
   ]],
   ['Leche Manfrey', [
     ['manfrey-entera-1l', 'Leche Manfrey entera 1 L', 1336, 'sachet', ['30110']],
@@ -87,11 +72,6 @@ const groups = [
     ['medianos-blancos-2', 'Huevos medianos blancos', 10000, 'lote de 2 maples'],
     ['medianos-castanos-1', 'Huevos medianos castaños', 6000, 'maple'],
     ['medianos-castanos-2', 'Huevos medianos castaños', 11000, 'lote de 2 maples']
-  ]],
-  ['Quesos sardos', [
-    ['sardo-pintado', 'Sardo Gauchito pintado', 17735, 'kg', ['166']],
-    ['sardo-sin-pintar', 'Sardo Gauchito sin pintar', 17735, 'kg', ['167']],
-    ['sardo-herbal', 'Sardo Herbal', 13842, 'kg']
   ]],
   ['Huevos chicos', [
     ['chicos-2', 'Huevos chicos · 30 unidades por maple', 9000, 'lote de 2 maples', [], 'Hasta 6 maples por persona', { maples: 2 }],
