@@ -1,5 +1,5 @@
 import { categoryFor, compareCategories, departmentFor } from './categories.mjs?v=4';
-import { offerProducts, showOfferCatalog } from './offers.mjs?v=14';
+import { offerProducts, showOfferCatalog } from './offers.mjs?v=15';
 import { readPdf } from './parse.mjs';
 import { addProduct, setCartProducts, setCartAccount } from './cart.mjs?v=5';
 

@@ -3,6 +3,7 @@ import { addProduct } from './cart.mjs?v=5';
 const money = new Intl.NumberFormat('es-AR', { style: 'currency', currency: 'ARS' });
 const decimal = new Intl.NumberFormat('es-AR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 const flyerPhotos = {
+  "oferta-felpita-80m-bulto": "/photos/oferta-felpita-80m.webp",
   'oferta-smudis-naranja-500ml': '/photos/oferta-smudis-naranja-500ml.webp',
   'oferta-medianos-blancos-1': '/photos/oferta-maple-blanco.webp',
   'oferta-medianos-blancos-2': '/photos/oferta-maple-blanco.webp',
